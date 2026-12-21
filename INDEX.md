@@ -1,0 +1,1248 @@
+# فهرس كود Soccer Manager 2021 (Unity / IL2CPP)
+
+- عدد الأنواع: **11,805** · الملفات: **11,805** · المصدر: `dump.cs` (582,945 سطر)
+
+## الشاشات والبانلات
+
+- `AdGlobalSettingsContainer` (class) — `code/_global/AdGlobalSettingsContainer.cs`
+- `AnimationPreviewUpdateCallback` (class) — `code/UnityEngine.Timeline/AnimationPreviewUpdateCallback.cs`
+- `ArrayList.ArrayListDebugView` (class) — `code/_global/ArrayList.ArrayListDebugView.cs`
+- `AwardsContainer` (class) — `code/_global/AwardsContainer.cs`
+- `AwardsContainerList` (class) — `code/_global/AwardsContainerList.cs`
+- `BoardScreen` (class) — `code/_global/BoardScreen.cs`
+- `BoardScreen.<>c__DisplayClass35_0` (class) — `code/_global/BoardScreen.<>c__DisplayClass35_0.cs`
+- `BoardScreen.<>c__DisplayClass35_1` (class) — `code/_global/BoardScreen.<>c__DisplayClass35_1.cs`
+- `BoardScreen.TabView` (enum) — `code/_global/BoardScreen.TabView.cs`
+- `CalendarScreen` (class) — `code/_global/CalendarScreen.cs`
+- `CalendarScreen.<>c__DisplayClass40_0` (class) — `code/_global/CalendarScreen.<>c__DisplayClass40_0.cs`
+- `CalendarScreen.<>c__DisplayClass43_0` (class) — `code/_global/CalendarScreen.<>c__DisplayClass43_0.cs`
+- `CalendarScreen.<>c__DisplayClass46_0` (class) — `code/_global/CalendarScreen.<>c__DisplayClass46_0.cs`
+- `CalendarScreen.<>c__DisplayClass47_0` (class) — `code/_global/CalendarScreen.<>c__DisplayClass47_0.cs`
+- `CameraViewportOffsetter` (class) — `code/_global/CameraViewportOffsetter.cs`
+- `CanvasScaler.ScreenMatchMode` (enum) — `code/_global/CanvasScaler.ScreenMatchMode.cs`
+- `ChallengeCategoryScreen` (class) — `code/_global/ChallengeCategoryScreen.cs`
+- `ChallengeCategoryScreen.<>c__DisplayClass4_0` (class) — `code/_global/ChallengeCategoryScreen.<>c__DisplayClass4_0.cs`
+- `ChallengeFailedModal` (class) — `code/_global/ChallengeFailedModal.cs`
+- `ChallengeResultModal` (class) — `code/_global/ChallengeResultModal.cs`
+- `ChallengeResultModal.<>c__DisplayClass13_0` (class) — `code/_global/ChallengeResultModal.<>c__DisplayClass13_0.cs`
+- `ChallengeResultModal.<UnloadChallengeReturnToMainMenu>d__13` (class) — `code/_global/ChallengeResultModal.<UnloadChallengeReturnToMainMenu>d__13.cs`
+- `ChallengeScreen` (class) — `code/_global/ChallengeScreen.cs`
+- `ChallengeScreen.<>c` (class) — `code/_global/ChallengeScreen.<>c.cs`
+- `ChallengeScreen.RewardType` (enum) — `code/_global/ChallengeScreen.RewardType.cs`
+- `ChallengeSelectScreen` (class) — `code/_global/ChallengeSelectScreen.cs`
+- `ChallengeSelectScreen.<>c` (class) — `code/_global/ChallengeSelectScreen.<>c.cs`
+- `ChallengeSelectScreen.<>c__DisplayClass25_0` (class) — `code/_global/ChallengeSelectScreen.<>c__DisplayClass25_0.cs`
+- `ChallengeSelectScreen.<>c__DisplayClass26_0` (class) — `code/_global/ChallengeSelectScreen.<>c__DisplayClass26_0.cs`
+- `ChallengeSelectScreen.<>c__DisplayClass26_1` (class) — `code/_global/ChallengeSelectScreen.<>c__DisplayClass26_1.cs`
+- `ChallengeSelectScreen.<>c__DisplayClass27_0` (class) — `code/_global/ChallengeSelectScreen.<>c__DisplayClass27_0.cs`
+- `ChallengeSelectScreen.<>c__DisplayClass34_0` (class) — `code/_global/ChallengeSelectScreen.<>c__DisplayClass34_0.cs`
+- `ChallengeSelectScreen.<StartChallenge>d__32` (class) — `code/_global/ChallengeSelectScreen.<StartChallenge>d__32.cs`
+- `ChallengeSelectScreen.ChallengeSelectView` (enum) — `code/_global/ChallengeSelectScreen.ChallengeSelectView.cs`
+- `ChallengeSuccessModal` (class) — `code/_global/ChallengeSuccessModal.cs`
+- `ChallengeSuccessModal.<>c` (class) — `code/_global/ChallengeSuccessModal.<>c.cs`
+- `ChangeNameModal` (class) — `code/_global/ChangeNameModal.cs`
+- `ChangeNameModal.<>c` (class) — `code/_global/ChangeNameModal.<>c.cs`
+- `ChangeScreenCommand` (class) — `code/_global/ChangeScreenCommand.cs`
+- `ChangeScreenContinentalDrawCommand` (class) — `code/_global/ChangeScreenContinentalDrawCommand.cs`
+- `ChangeScreenCupDrawCommand` (class) — `code/_global/ChangeScreenCupDrawCommand.cs`
+- `ChangeScreenEndSeasonCommand` (class) — `code/_global/ChangeScreenEndSeasonCommand.cs`
+- `ChangeScreenFixturesCommand` (class) — `code/_global/ChangeScreenFixturesCommand.cs`
+- `ChangeScreenFixturesCommand_Delay` (class) — `code/_global/ChangeScreenFixturesCommand_Delay.cs`
+- `ChangeScreenGenericCommand` (class) — `code/_global/ChangeScreenGenericCommand.cs`
+- `ChangeScreenMatchPreviewCommand` (class) — `code/_global/ChangeScreenMatchPreviewCommand.cs`
+- `ChangeScreenPreMatchBoostCommand` (class) — `code/_global/ChangeScreenPreMatchBoostCommand.cs`
+- `ChangeScreenResultsCommand` (class) — `code/_global/ChangeScreenResultsCommand.cs`
+- `ChangeScreenResultsCommand_Delay` (class) — `code/_global/ChangeScreenResultsCommand_Delay.cs`
+- `ChangeScreenSackingModalCommand` (class) — `code/_global/ChangeScreenSackingModalCommand.cs`
+- `ChangeScreenSquadNumbersCommand` (class) — `code/_global/ChangeScreenSquadNumbersCommand.cs`
+- `ClubListScreen` (class) — `code/_global/ClubListScreen.cs`
+- `ClubListScreen.<>c__DisplayClass0_0` (class) — `code/_global/ClubListScreen.<>c__DisplayClass0_0.cs`
+- `ClubPickerModal` (class) — `code/_global/ClubPickerModal.cs`
+- `ClubPickerScreen` (class) — `code/_global/ClubPickerScreen.cs`
+- `ClubPickerScreen.<>c` (class) — `code/_global/ClubPickerScreen.<>c.cs`
+- `ClubPickerScreen.<>c__DisplayClass44_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass44_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass44_1` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass44_1.cs`
+- `ClubPickerScreen.<>c__DisplayClass46_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass46_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass48_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass48_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass48_1` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass48_1.cs`
+- `ClubPickerScreen.<>c__DisplayClass49_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass49_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass53_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass53_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass55_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass55_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass57_0` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass57_0.cs`
+- `ClubPickerScreen.<>c__DisplayClass57_1` (class) — `code/_global/ClubPickerScreen.<>c__DisplayClass57_1.cs`
+- `ClubPickerScreen.<GrabImagesThenShowClubPicker>d__40` (class) — `code/_global/ClubPickerScreen.<GrabImagesThenShowClubPicker>d__40.cs`
+- `ClubPickerScreen.<PickClub>d__64` (class) — `code/_global/ClubPickerScreen.<PickClub>d__64.cs`
+- `ClubPickerScreen.CountryBoxInfo` (class) — `code/_global/ClubPickerScreen.CountryBoxInfo.cs`
+- `ClubPickerScreen.OptionsButtons` (enum) — `code/_global/ClubPickerScreen.OptionsButtons.cs`
+- `ClubProfileScreen` (class) — `code/_global/ClubProfileScreen.cs`
+- `ClubProfileScreen.<>c` (class) — `code/_global/ClubProfileScreen.<>c.cs`
+- `ClubProfileScreen.<>c__DisplayClass12_0` (class) — `code/_global/ClubProfileScreen.<>c__DisplayClass12_0.cs`
+- `ClubProfileScreen.<>c__DisplayClass12_1` (class) — `code/_global/ClubProfileScreen.<>c__DisplayClass12_1.cs`
+- `ClubProfileScreen.<>c__DisplayClass13_0` (class) — `code/_global/ClubProfileScreen.<>c__DisplayClass13_0.cs`
+- `ClubProfileScreen.<>c__DisplayClass14_0` (class) — `code/_global/ClubProfileScreen.<>c__DisplayClass14_0.cs`
+- `ClubProfileScreen.<>c__DisplayClass14_1` (class) — `code/_global/ClubProfileScreen.<>c__DisplayClass14_1.cs`
+- `ClubProfileScreen.ClubTabs` (enum) — `code/_global/ClubProfileScreen.ClubTabs.cs`
+- `ClubSearchScreen` (class) — `code/_global/ClubSearchScreen.cs`
+- `ClubSearchScreen.<>c` (class) — `code/_global/ClubSearchScreen.<>c.cs`
+- `ClubSearchScreen.<>c__DisplayClass25_0` (class) — `code/_global/ClubSearchScreen.<>c__DisplayClass25_0.cs`
+- `ClubSearchScreen.<>c__DisplayClass46_0` (class) — `code/_global/ClubSearchScreen.<>c__DisplayClass46_0.cs`
+- `ClubSearchScreen.<>c__DisplayClass46_1` (class) — `code/_global/ClubSearchScreen.<>c__DisplayClass46_1.cs`
+- `ClubSearchScreen.<>c__DisplayClass46_2` (class) — `code/_global/ClubSearchScreen.<>c__DisplayClass46_2.cs`
+- `ClubSearchScreen.<>c__DisplayClass47_0` (class) — `code/_global/ClubSearchScreen.<>c__DisplayClass47_0.cs`
+- `ClubSearchScreen.<>c__DisplayClass47_1` (class) — `code/_global/ClubSearchScreen.<>c__DisplayClass47_1.cs`
+- `ClubSearchScreen.<DelaySideBarSearch>d__23` (class) — `code/_global/ClubSearchScreen.<DelaySideBarSearch>d__23.cs`
+- `ClubSearchScreen.<QuickSearch>d__43` (class) — `code/_global/ClubSearchScreen.<QuickSearch>d__43.cs`
+- `ClubSearchScreen.<getCombinedResults>d__44` (class) — `code/_global/ClubSearchScreen.<getCombinedResults>d__44.cs`
+- `ClubSearchScreen.<getResults>d__45` (class) — `code/_global/ClubSearchScreen.<getResults>d__45.cs`
+- `ClubSearchScreen.<search>d__42` (class) — `code/_global/ClubSearchScreen.<search>d__42.cs`
+- `ClubSearchScreen.Column` (enum) — `code/_global/ClubSearchScreen.Column.cs`
+- `ClubTransfersScreen` (class) — `code/_global/ClubTransfersScreen.cs`
+- `ClubTransfersScreen.<>c__DisplayClass16_0` (class) — `code/_global/ClubTransfersScreen.<>c__DisplayClass16_0.cs`
+- `ClubTransfersScreen.<>c__DisplayClass17_0` (class) — `code/_global/ClubTransfersScreen.<>c__DisplayClass17_0.cs`
+- `ClubTransfersScreen.ClubTransfersTabs` (enum) — `code/_global/ClubTransfersScreen.ClubTransfersTabs.cs`
+- `ClubWorldScreen` (class) — `code/_global/ClubWorldScreen.cs`
+- `ClubWorldScreen.<>c` (class) — `code/_global/ClubWorldScreen.<>c.cs`
+- `ClubWorldScreen.<>c__DisplayClass12_0` (class) — `code/_global/ClubWorldScreen.<>c__DisplayClass12_0.cs`
+- `ClubWorldScreen.<>c__DisplayClass17_0` (class) — `code/_global/ClubWorldScreen.<>c__DisplayClass17_0.cs`
+- `ClubWorldScreen.<>c__DisplayClass18_0` (class) — `code/_global/ClubWorldScreen.<>c__DisplayClass18_0.cs`
+- `ClubWorldScreen.<>c__DisplayClass18_1` (class) — `code/_global/ClubWorldScreen.<>c__DisplayClass18_1.cs`
+- `ClubWorldScreen.<>c__DisplayClass21_0` (class) — `code/_global/ClubWorldScreen.<>c__DisplayClass21_0.cs`
+- `ClubZoneActionScreen` (class) — `code/_global/ClubZoneActionScreen.cs`
+- `ClubZoneReportScreen` (class) — `code/_global/ClubZoneReportScreen.cs`
+- `ClubZoneReportScreen.<>c__DisplayClass5_0` (class) — `code/_global/ClubZoneReportScreen.<>c__DisplayClass5_0.cs`
+- `ClubZoneReportScreen.<>c__DisplayClass7_0` (class) — `code/_global/ClubZoneReportScreen.<>c__DisplayClass7_0.cs`
+- `ClubZoneReportScreen.<ReSetAnimators>d__14` (class) — `code/_global/ClubZoneReportScreen.<ReSetAnimators>d__14.cs`
+- `CollectionUtils.EmptyArrayContainer<T>` (class) — `code/_global/CollectionUtils.EmptyArrayContainer<T>.cs`
+- `CompetitionScreenInternationalScreenStackOpts` (class) — `code/_global/CompetitionScreenInternationalScreenStackOpts.cs`
+- `CompetitionStatsContainer` (class) — `code/_global/CompetitionStatsContainer.cs`
+- `Console.WindowsConsole` (class) — `code/_global/Console.WindowsConsole.cs`
+- `Console.WindowsConsole.WindowsCancelHandler` (class) — `code/_global/Console.WindowsConsole.WindowsCancelHandler.cs`
+- `ConsoleScreenBufferInfo` (struct) — `code/System/ConsoleScreenBufferInfo.cs`
+- `Constants.ScreenBottomBars` (enum) — `code/_global/Constants.ScreenBottomBars.cs`
+- `Constants.eScreenGroup` (enum) — `code/_global/Constants.eScreenGroup.cs`
+- `ContinentalCompScreenStackOpts` (class) — `code/_global/ContinentalCompScreenStackOpts.cs`
+- `ContinentalHistoryScreen` (class) — `code/_global/ContinentalHistoryScreen.cs`
+- `ContinentalHistoryScreen.<>c` (class) — `code/_global/ContinentalHistoryScreen.<>c.cs`
+- `ContinentalHistoryScreen.<>c__DisplayClass15_0` (class) — `code/_global/ContinentalHistoryScreen.<>c__DisplayClass15_0.cs`
+- `ContinentalScheduleScreen` (class) — `code/_global/ContinentalScheduleScreen.cs`
+- `ContinentalScheduleScreen.<>c__DisplayClass33_0` (class) — `code/_global/ContinentalScheduleScreen.<>c__DisplayClass33_0.cs`
+- `ContinentalScreenController` (class) — `code/_global/ContinentalScreenController.cs`
+- `ContinentalStatsScreen` (class) — `code/_global/ContinentalStatsScreen.cs`
+- `ContinentalStatsScreen.<>c` (class) — `code/_global/ContinentalStatsScreen.<>c.cs`
+- `ContinentalTableScreen` (class) — `code/_global/ContinentalTableScreen.cs`
+- `ContinentalTableScreen.<>c__DisplayClass34_0` (class) — `code/_global/ContinentalTableScreen.<>c__DisplayClass34_0.cs`
+- `ContinentalTableScreen.<>c__DisplayClass37_0` (class) — `code/_global/ContinentalTableScreen.<>c__DisplayClass37_0.cs`
+- `ContinentalTableScreen.<>c__DisplayClass40_0` (class) — `code/_global/ContinentalTableScreen.<>c__DisplayClass40_0.cs`
+- `ContinetalPickerScreen` (class) — `code/_global/ContinetalPickerScreen.cs`
+- `CookieContainer` (class) — `code/System.Net/CookieContainer.cs`
+- `CreateDataPackModal` (class) — `code/_global/CreateDataPackModal.cs`
+- `CreateDataPackModal.<>c` (class) — `code/_global/CreateDataPackModal.<>c.cs`
+- `CspKeyContainerInfo` (class) — `code/System.Security.Cryptography/CspKeyContainerInfo.cs`
+- `CupDrawScreen` (class) — `code/_global/CupDrawScreen.cs`
+- `CupDrawScreen.<>c__DisplayClass10_0` (class) — `code/_global/CupDrawScreen.<>c__DisplayClass10_0.cs`
+- `CupDrawScreen.<>c__DisplayClass11_0` (class) — `code/_global/CupDrawScreen.<>c__DisplayClass11_0.cs`
+- `CupScreenStackOpts` (class) — `code/_global/CupScreenStackOpts.cs`
+- `CustomerDataController.<SaveUserManagerprofileLoadingScreen>d__23` (struct) — `code/_global/CustomerDataController.<SaveUserManagerprofileLoadingScreen>d__23.cs`
+- `CustomerDataControllerDupe.<SaveUserManagerprofileLoadingScreen>d__23` (struct) — `code/_global/CustomerDataControllerDupe.<SaveUserManagerprofileLoadingScreen>d__23.cs`
+- `DailyLoginModal` (class) — `code/_global/DailyLoginModal.cs`
+- `DailyLoginModal.<>c` (class) — `code/_global/DailyLoginModal.<>c.cs`
+- `DataPackContainer` (class) — `code/_global/DataPackContainer.cs`
+- `DataPackModal` (class) — `code/_global/DataPackModal.cs`
+- `DataPackModal.<>c` (class) — `code/_global/DataPackModal.<>c.cs`
+- `DataPackModal.<>c__DisplayClass32_0` (class) — `code/_global/DataPackModal.<>c__DisplayClass32_0.cs`
+- `DataPackModal.<>c__DisplayClass33_0` (class) — `code/_global/DataPackModal.<>c__DisplayClass33_0.cs`
+- `DataPackModal.<DrawDataPackListRow>d__33` (class) — `code/_global/DataPackModal.<DrawDataPackListRow>d__33.cs`
+- `DataRowView` (class) — `code/System.Data/DataRowView.cs`
+- `DataView` (class) — `code/System.Data/DataView.cs`
+- `DataView.DataRowReferenceComparer` (class) — `code/_global/DataView.DataRowReferenceComparer.cs`
+- `DataViewListener` (class) — `code/System.Data/DataViewListener.cs`
+- `DataViewManager` (class) — `code/System.Data/DataViewManager.cs`
+- `DataViewRowState` (enum) — `code/System.Data/DataViewRowState.cs`
+- `DataViewSetting` (class) — `code/System.Data/DataViewSetting.cs`
+- `DataViewSettingCollection` (class) — `code/System.Data/DataViewSettingCollection.cs`
+- `DebugScreenCapture` (struct) — `code/UnityEngine.Profiling.Experimental/DebugScreenCapture.cs`
+- `DebugUI.Container` (class) — `code/_global/DebugUI.Container.cs`
+- `DebugUI.IContainer` (interface) — `code/_global/DebugUI.IContainer.cs`
+- `DebugUI.Panel` (class) — `code/_global/DebugUI.Panel.cs`
+- `DebugUI.Panel.<>c` (class) — `code/_global/DebugUI.Panel.<>c.cs`
+- `DebugUIHandlerContainer` (class) — `code/UnityEngine.Rendering.UI/DebugUIHandlerContainer.cs`
+- `DebugUIHandlerContainer.<>c__DisplayClass3_0` (class) — `code/_global/DebugUIHandlerContainer.<>c__DisplayClass3_0.cs`
+- `DebugUIHandlerPanel` (class) — `code/UnityEngine.Rendering.UI/DebugUIHandlerPanel.cs`
+- `DictionaryKeyCollectionDebugView<TKey` (class) — `code/System.Collections.Generic/DictionaryKeyCollectionDebugView<TKey.cs`
+- `DictionaryValueCollectionDebugView<TKey` (class) — `code/System.Collections.Generic/DictionaryValueCollectionDebugView<TKey.cs`
+- `DomesticCupHistoryScreen` (class) — `code/_global/DomesticCupHistoryScreen.cs`
+- `DomesticCupHistoryScreen.<>c` (class) — `code/_global/DomesticCupHistoryScreen.<>c.cs`
+- `DomesticCupHistoryScreen.<>c__DisplayClass20_0` (class) — `code/_global/DomesticCupHistoryScreen.<>c__DisplayClass20_0.cs`
+- `DomesticCupResultsScreen` (class) — `code/_global/DomesticCupResultsScreen.cs`
+- `DomesticCupResultsScreen.<>c__DisplayClass29_0` (class) — `code/_global/DomesticCupResultsScreen.<>c__DisplayClass29_0.cs`
+- `DomesticCupScheduleScreen` (class) — `code/_global/DomesticCupScheduleScreen.cs`
+- `DomesticCupScheduleScreen.<>c__DisplayClass29_0` (class) — `code/_global/DomesticCupScheduleScreen.<>c__DisplayClass29_0.cs`
+- `DomesticCupScheduleScreen.<>c__DisplayClass31_0` (class) — `code/_global/DomesticCupScheduleScreen.<>c__DisplayClass31_0.cs`
+- `DomesticCupStatsScreen` (class) — `code/_global/DomesticCupStatsScreen.cs`
+- `DomesticCupStatsScreen.<>c` (class) — `code/_global/DomesticCupStatsScreen.<>c.cs`
+- `DomesticScreenController` (class) — `code/_global/DomesticScreenController.cs`
+- `ES2EditorWindowStyle` (class) — `code/_global/ES2EditorWindowStyle.cs`
+- `ES2UserType_CompetitionStatsContainer` (class) — `code/_global/ES2UserType_CompetitionStatsContainer.cs`
+- `ES2UserType_MonthlyPlayerAwardsContainer` (class) — `code/_global/ES2UserType_MonthlyPlayerAwardsContainer.cs`
+- `ES2UserType_SeasonStatsContainer` (class) — `code/_global/ES2UserType_SeasonStatsContainer.cs`
+- `ES2UserType_StatContainer` (class) — `code/_global/ES2UserType_StatContainer.cs`
+- `EarlyUpdate.ProcessMouseInWindow` (struct) — `code/_global/EarlyUpdate.ProcessMouseInWindow.cs`
+- `EarlyUpdate.UpdateMainGameViewRect` (struct) — `code/_global/EarlyUpdate.UpdateMainGameViewRect.cs`
+- `EndOfSeasonScreen` (class) — `code/_global/EndOfSeasonScreen.cs`
+- `EndOfSeasonScreen.<>c` (class) — `code/_global/EndOfSeasonScreen.<>c.cs`
+- `EndOfSeasonScreen.<>c__DisplayClass35_0` (class) — `code/_global/EndOfSeasonScreen.<>c__DisplayClass35_0.cs`
+- `EndOfSeasonScreen.<>c__DisplayClass39_0` (class) — `code/_global/EndOfSeasonScreen.<>c__DisplayClass39_0.cs`
+- `EndOfSeasonScreen.<>c__DisplayClass41_0` (class) — `code/_global/EndOfSeasonScreen.<>c__DisplayClass41_0.cs`
+- `EndOfSeasonScreen.<>c__DisplayClass46_0` (class) — `code/_global/EndOfSeasonScreen.<>c__DisplayClass46_0.cs`
+- `EndOfSeasonScreen.Tabs` (enum) — `code/_global/EndOfSeasonScreen.Tabs.cs`
+- `ExpandoObject.KeyCollectionDebugView` (class) — `code/_global/ExpandoObject.KeyCollectionDebugView.cs`
+- `ExpandoObject.ValueCollectionDebugView` (class) — `code/_global/ExpandoObject.ValueCollectionDebugView.cs`
+- `Facilities3D.<ChangeScreenAfterTime>d__79` (class) — `code/_global/Facilities3D.<ChangeScreenAfterTime>d__79.cs`
+- `Facilities3D.<ChangeScreenAfterTime>d__80` (class) — `code/_global/Facilities3D.<ChangeScreenAfterTime>d__80.cs`
+- `FacilitiesOverviewScreen` (class) — `code/_global/FacilitiesOverviewScreen.cs`
+- `FacilitiesOverviewScreen.<>c` (class) — `code/_global/FacilitiesOverviewScreen.<>c.cs`
+- `FacilitiesOverviewScreen.<>c__DisplayClass10_0` (class) — `code/_global/FacilitiesOverviewScreen.<>c__DisplayClass10_0.cs`
+- `FacilitiesOverviewScreen.<>c__DisplayClass13_0` (class) — `code/_global/FacilitiesOverviewScreen.<>c__DisplayClass13_0.cs`
+- `FacilityScreenStackOpts` (class) — `code/_global/FacilityScreenStackOpts.cs`
+- `FastEncoderWindow` (class) — `code/Unity.IO.Compression/FastEncoderWindow.cs`
+- `FastEncoderWindow` (class) — `code/System.IO.Compression/FastEncoderWindow.cs`
+- `FinanceOverview` (class) — `code/_global/FinanceOverview.cs`
+- `FinanceOverview.<>c` (class) — `code/_global/FinanceOverview.<>c.cs`
+- `FinanceOverview.Tabs` (enum) — `code/_global/FinanceOverview.Tabs.cs`
+- `FinanceScreen` (class) — `code/_global/FinanceScreen.cs`
+- `FinanceScreen.<>c` (class) — `code/_global/FinanceScreen.<>c.cs`
+- `FinanceScreen.FinanceTabs` (enum) — `code/_global/FinanceScreen.FinanceTabs.cs`
+- `FirebaseController.<ByPassLoadScreenTimeOut>d__50` (class) — `code/_global/FirebaseController.<ByPassLoadScreenTimeOut>d__50.cs`
+- `FirebaseControllerDupe.<ByPassLoadScreenTimeOut>d__48` (class) — `code/_global/FirebaseControllerDupe.<ByPassLoadScreenTimeOut>d__48.cs`
+- `FreeBonusScreen` (class) — `code/_global/FreeBonusScreen.cs`
+- `FullScreenMode` (enum) — `code/UnityEngine/FullScreenMode.cs`
+- `GUI.WindowFunction` (class) — `code/_global/GUI.WindowFunction.cs`
+- `Game.<DelayLoadingScreen>d__3` (class) — `code/_global/Game.<DelayLoadingScreen>d__3.cs`
+- `Game.<WaitAndShowChangeNameModal>d__717` (class) — `code/_global/Game.<WaitAndShowChangeNameModal>d__717.cs`
+- `Game.<WaitAndShowChinaAndroidStartModal>d__719` (class) — `code/_global/Game.<WaitAndShowChinaAndroidStartModal>d__719.cs`
+- `Game.<WaitAndShowTermsModal>d__718` (class) — `code/_global/Game.<WaitAndShowTermsModal>d__718.cs`
+- `Game.<delayedShowMaintenenceModal>d__710` (class) — `code/_global/Game.<delayedShowMaintenenceModal>d__710.cs`
+- `Game.<setupScreenAftermatch>d__821` (class) — `code/_global/Game.<setupScreenAftermatch>d__821.cs`
+- `GaussianWindow1D_CameraRotation` (class) — `code/Cinemachine.Utility/GaussianWindow1D_CameraRotation.cs`
+- `GaussianWindow1D_Quaternion` (class) — `code/Cinemachine.Utility/GaussianWindow1D_Quaternion.cs`
+- `GaussianWindow1D_Vector3` (class) — `code/Cinemachine.Utility/GaussianWindow1D_Vector3.cs`
+- `GaussianWindow1d<T>` (class) — `code/Cinemachine.Utility/GaussianWindow1d<T>.cs`
+- `Hashtable.HashtableDebugView` (class) — `code/_global/Hashtable.HashtableDebugView.cs`
+- `HelpSubmitBugView` (class) — `code/_global/HelpSubmitBugView.cs`
+- `HelpSupportTicketView` (class) — `code/_global/HelpSupportTicketView.cs`
+- `HelpSupportTicketView.<>c` (class) — `code/_global/HelpSupportTicketView.<>c.cs`
+- `IAnimationWindowPreview` (interface) — `code/UnityEngine.Experimental.Animations/IAnimationWindowPreview.cs`
+- `ICollectionDebugView<T>` (class) — `code/System.Collections.Generic/ICollectionDebugView<T>.cs`
+- `IContainer` (interface) — `code/System.ComponentModel/IContainer.cs`
+- `IDictionaryDebugView<K` (class) — `code/System.Collections.Generic/IDictionaryDebugView<K.cs`
+- `IDictionaryDebugView<K` (class) — `code/System.Collections.Concurrent/IDictionaryDebugView<K.cs`
+- `IPropertyPreview` (interface) — `code/UnityEngine.Timeline/IPropertyPreview.cs`
+- `IWindowsIAP` (interface) — `code/UnityEngine.Purchasing.Default/IWindowsIAP.cs`
+- `IWindowsIAPCallback` (interface) — `code/UnityEngine.Purchasing.Default/IWindowsIAPCallback.cs`
+- `ImageEffectAllowedInSceneView` (class) — `code/UnityEngine/ImageEffectAllowedInSceneView.cs`
+- `InGameItemsContainer` (class) — `code/_global/InGameItemsContainer.cs`
+- `InboxScreen` (class) — `code/_global/InboxScreen.cs`
+- `InboxScreen.<>c` (class) — `code/_global/InboxScreen.<>c.cs`
+- `InboxScreen.<>c__DisplayClass105_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass105_0.cs`
+- `InboxScreen.<>c__DisplayClass108_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass108_0.cs`
+- `InboxScreen.<>c__DisplayClass110_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass110_0.cs`
+- `InboxScreen.<>c__DisplayClass77_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass77_0.cs`
+- `InboxScreen.<>c__DisplayClass79_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass79_0.cs`
+- `InboxScreen.<>c__DisplayClass84_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass84_0.cs`
+- `InboxScreen.<>c__DisplayClass84_1` (class) — `code/_global/InboxScreen.<>c__DisplayClass84_1.cs`
+- `InboxScreen.<>c__DisplayClass88_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass88_0.cs`
+- `InboxScreen.<>c__DisplayClass91_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass91_0.cs`
+- `InboxScreen.<>c__DisplayClass95_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass95_0.cs`
+- `InboxScreen.<>c__DisplayClass97_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass97_0.cs`
+- `InboxScreen.<>c__DisplayClass99_0` (class) — `code/_global/InboxScreen.<>c__DisplayClass99_0.cs`
+- `InboxScreen.<>c__DisplayClass99_1` (class) — `code/_global/InboxScreen.<>c__DisplayClass99_1.cs`
+- `InboxScreen.<HideInBoxAnimation>d__93` (class) — `code/_global/InboxScreen.<HideInBoxAnimation>d__93.cs`
+- `InboxScreen.<ShowInBoxMessage>d__94` (class) — `code/_global/InboxScreen.<ShowInBoxMessage>d__94.cs`
+- `InboxScreen.BarType` (enum) — `code/_global/InboxScreen.BarType.cs`
+- `InboxScreenStackOpts` (class) — `code/_global/InboxScreenStackOpts.cs`
+- `InitGameSplashScreen` (class) — `code/_global/InitGameSplashScreen.cs`
+- `InitGameSplashScreen.InitialiseFlag` (class) — `code/_global/InitGameSplashScreen.InitialiseFlag.cs`
+- `InitGameSplashScreenDupe` (class) — `code/_global/InitGameSplashScreenDupe.cs`
+- `InitGameSplashScreenDupe.InitialiseFlag` (class) — `code/_global/InitGameSplashScreenDupe.InitialiseFlag.cs`
+- `InstructionArray.DebugView` (class) — `code/_global/InstructionArray.DebugView.cs`
+- `InstructionList.DebugView` (class) — `code/_global/InstructionList.DebugView.cs`
+- `JContainer` (class) — `code/Newtonsoft.Json.Linq/JContainer.cs`
+- `JContainer.<GetDescendants>d__36` (class) — `code/_global/JContainer.<GetDescendants>d__36.cs`
+- `JSONContainerType` (enum) — `code/SimpleJSON/JSONContainerType.cs`
+- `JsonContainerAttribute` (class) — `code/Newtonsoft.Json/JsonContainerAttribute.cs`
+- `JsonContainerContract` (class) — `code/Newtonsoft.Json.Serialization/JsonContainerContract.cs`
+- `JsonContainerType` (enum) — `code/Newtonsoft.Json/JsonContainerType.cs`
+- `LeagueHistoryScreen` (class) — `code/_global/LeagueHistoryScreen.cs`
+- `LeagueHistoryScreen.<>c` (class) — `code/_global/LeagueHistoryScreen.<>c.cs`
+- `LeagueHistoryScreen.<>c__DisplayClass23_0` (class) — `code/_global/LeagueHistoryScreen.<>c__DisplayClass23_0.cs`
+- `LeagueHistoryScreen.<>c__DisplayClass26_0` (class) — `code/_global/LeagueHistoryScreen.<>c__DisplayClass26_0.cs`
+- `LeagueHistoryScreen.<>c__DisplayClass26_1` (class) — `code/_global/LeagueHistoryScreen.<>c__DisplayClass26_1.cs`
+- `LeagueHistoryScreen.<>c__DisplayClass27_0` (class) — `code/_global/LeagueHistoryScreen.<>c__DisplayClass27_0.cs`
+- `LeagueScheduleScreen` (class) — `code/_global/LeagueScheduleScreen.cs`
+- `LeagueScheduleScreen.<>c__DisplayClass27_0` (class) — `code/_global/LeagueScheduleScreen.<>c__DisplayClass27_0.cs`
+- `LeagueScheduleScreen.<>c__DisplayClass36_0` (class) — `code/_global/LeagueScheduleScreen.<>c__DisplayClass36_0.cs`
+- `LeagueScreenController` (class) — `code/_global/LeagueScreenController.cs`
+- `LeagueStatsScreen` (class) — `code/_global/LeagueStatsScreen.cs`
+- `LeagueStatsScreen.<>c` (class) — `code/_global/LeagueStatsScreen.<>c.cs`
+- `LeagueStatsScreen.<>c__DisplayClass24_0` (class) — `code/_global/LeagueStatsScreen.<>c__DisplayClass24_0.cs`
+- `LeagueStatsScreen.<>c__DisplayClass31_0` (class) — `code/_global/LeagueStatsScreen.<>c__DisplayClass31_0.cs`
+- `LeagueStatsScreen.<>c__DisplayClass32_0` (class) — `code/_global/LeagueStatsScreen.<>c__DisplayClass32_0.cs`
+- `LeagueTableScreen` (class) — `code/_global/LeagueTableScreen.cs`
+- `LeagueTableScreen.<>c__DisplayClass32_0` (class) — `code/_global/LeagueTableScreen.<>c__DisplayClass32_0.cs`
+- `LeagueTableScreen.<>c__DisplayClass38_0` (class) — `code/_global/LeagueTableScreen.<>c__DisplayClass38_0.cs`
+- `LeagueTableScreen.DetailedStat` (class) — `code/_global/LeagueTableScreen.DetailedStat.cs`
+- `LeagueTableScreen.ViewOption` (enum) — `code/_global/LeagueTableScreen.ViewOption.cs`
+- `LeagueTableScreenOpts` (class) — `code/_global/LeagueTableScreenOpts.cs`
+- `LevelUpScreen` (class) — `code/_global/LevelUpScreen.cs`
+- `LevelUpScreen.<StartRewardClips>d__13` (class) — `code/_global/LevelUpScreen.<StartRewardClips>d__13.cs`
+- `LimitedTimeShopOfferModal` (class) — `code/_global/LimitedTimeShopOfferModal.cs`
+- `LimitedTimeShopOfferModal.<>c` (class) — `code/_global/LimitedTimeShopOfferModal.<>c.cs`
+- `ManagerScreen` (class) — `code/_global/ManagerScreen.cs`
+- `ManagerScreen.ScreenTypes` (enum) — `code/_global/ManagerScreen.ScreenTypes.cs`
+- `ManagerStatsScreen` (class) — `code/_global/ManagerStatsScreen.cs`
+- `ManagerStatsScreen.TabView` (enum) — `code/_global/ManagerStatsScreen.TabView.cs`
+- `ManagerTraitContainer` (class) — `code/_global/ManagerTraitContainer.cs`
+- `MatchOverlay.MatchPreviewTeam` (enum) — `code/_global/MatchOverlay.MatchPreviewTeam.cs`
+- `MatchPreviewScreen` (class) — `code/_global/MatchPreviewScreen.cs`
+- `MatchPreviewScreen.<>c__DisplayClass16_0` (class) — `code/_global/MatchPreviewScreen.<>c__DisplayClass16_0.cs`
+- `MatchPreviewScreen.<>c__DisplayClass16_1` (class) — `code/_global/MatchPreviewScreen.<>c__DisplayClass16_1.cs`
+- `MatchPreviewScreen.<DelayActivateButtons>d__15` (class) — `code/_global/MatchPreviewScreen.<DelayActivateButtons>d__15.cs`
+- `MatchPreviewScreen.MatchPreviewTeam` (enum) — `code/_global/MatchPreviewScreen.MatchPreviewTeam.cs`
+- `MatchPreviewScreenStackOpts` (class) — `code/_global/MatchPreviewScreenStackOpts.cs`
+- `MatchReportScreen` (class) — `code/_global/MatchReportScreen.cs`
+- `MatchReportScreen.<>c` (class) — `code/_global/MatchReportScreen.<>c.cs`
+- `MatchReportScreen.<>c__DisplayClass38_0` (class) — `code/_global/MatchReportScreen.<>c__DisplayClass38_0.cs`
+- `MatchReportScreen.<>c__DisplayClass38_1` (class) — `code/_global/MatchReportScreen.<>c__DisplayClass38_1.cs`
+- `MatchReportScreen.<>c__DisplayClass43_0` (class) — `code/_global/MatchReportScreen.<>c__DisplayClass43_0.cs`
+- `MatchReportScreen.<>c__DisplayClass44_0` (class) — `code/_global/MatchReportScreen.<>c__DisplayClass44_0.cs`
+- `MatchReportScreen.<>c__DisplayClass45_0` (class) — `code/_global/MatchReportScreen.<>c__DisplayClass45_0.cs`
+- `MatchReportScreen.<>c__DisplayClass47_0` (class) — `code/_global/MatchReportScreen.<>c__DisplayClass47_0.cs`
+- `MatchReportScreen.MatchEventType` (enum) — `code/_global/MatchReportScreen.MatchEventType.cs`
+- `MatchReportScreen.MatchReportTabs` (enum) — `code/_global/MatchReportScreen.MatchReportTabs.cs`
+- `MatchReportScreen.MatchReportTeam` (enum) — `code/_global/MatchReportScreen.MatchReportTeam.cs`
+- `MatchReportScreenStackOpts` (class) — `code/_global/MatchReportScreenStackOpts.cs`
+- `MatchdayBoostModal` (class) — `code/_global/MatchdayBoostModal.cs`
+- `MatchdayBoostModal.<>c__DisplayClass32_0` (class) — `code/_global/MatchdayBoostModal.<>c__DisplayClass32_0.cs`
+- `MatchdayBoostModal.<>c__DisplayClass33_0` (class) — `code/_global/MatchdayBoostModal.<>c__DisplayClass33_0.cs`
+- `MatchdayBoostModal.<PauseAnimating>d__21` (class) — `code/_global/MatchdayBoostModal.<PauseAnimating>d__21.cs`
+- `MatchdayResultsFixturesScreen` (class) — `code/_global/MatchdayResultsFixturesScreen.cs`
+- `MatchdayResultsFixturesScreen.<>c` (class) — `code/_global/MatchdayResultsFixturesScreen.<>c.cs`
+- `MatchdayResultsFixturesScreen.<>c__DisplayClass0_0` (class) — `code/_global/MatchdayResultsFixturesScreen.<>c__DisplayClass0_0.cs`
+- `MatchdayResultsFixturesScreen.<>c__DisplayClass0_1` (class) — `code/_global/MatchdayResultsFixturesScreen.<>c__DisplayClass0_1.cs`
+- `MatchdayResultsFixturesScreenStackOpts` (class) — `code/_global/MatchdayResultsFixturesScreenStackOpts.cs`
+- `MessagePanel` (class) — `code/_global/MessagePanel.cs`
+- `MessagePanel.<>c__DisplayClass4_0` (class) — `code/_global/MessagePanel.<>c__DisplayClass4_0.cs`
+- `MetaDataContainer` (class) — `code/_global/MetaDataContainer.cs`
+- `MixedSeriesData.CategoryChartView` (class) — `code/_global/MixedSeriesData.CategoryChartView.cs`
+- `ModalController` (class) — `code/_global/ModalController.cs`
+- `ModalController.<>c` (class) — `code/_global/ModalController.<>c.cs`
+- `ModalController.<>c__DisplayClass101_0` (class) — `code/_global/ModalController.<>c__DisplayClass101_0.cs`
+- `ModalController.<>c__DisplayClass105_0` (class) — `code/_global/ModalController.<>c__DisplayClass105_0.cs`
+- `ModalController.<>c__DisplayClass105_1` (class) — `code/_global/ModalController.<>c__DisplayClass105_1.cs`
+- `ModalController.<>c__DisplayClass129_0` (class) — `code/_global/ModalController.<>c__DisplayClass129_0.cs`
+- `ModalController.<>c__DisplayClass132_0` (class) — `code/_global/ModalController.<>c__DisplayClass132_0.cs`
+- `ModalController.<>c__DisplayClass132_1` (class) — `code/_global/ModalController.<>c__DisplayClass132_1.cs`
+- `ModalController.<>c__DisplayClass132_2` (class) — `code/_global/ModalController.<>c__DisplayClass132_2.cs`
+- `ModalController.<>c__DisplayClass133_0` (class) — `code/_global/ModalController.<>c__DisplayClass133_0.cs`
+- `ModalController.<>c__DisplayClass135_0` (class) — `code/_global/ModalController.<>c__DisplayClass135_0.cs`
+- `ModalController.<>c__DisplayClass136_0` (class) — `code/_global/ModalController.<>c__DisplayClass136_0.cs`
+- `ModalController.<>c__DisplayClass137_0` (class) — `code/_global/ModalController.<>c__DisplayClass137_0.cs`
+- `ModalController.<>c__DisplayClass156_0` (class) — `code/_global/ModalController.<>c__DisplayClass156_0.cs`
+- `ModalController.<>c__DisplayClass157_0` (class) — `code/_global/ModalController.<>c__DisplayClass157_0.cs`
+- `ModalController.<>c__DisplayClass161_0` (class) — `code/_global/ModalController.<>c__DisplayClass161_0.cs`
+- `ModalController.<>c__DisplayClass161_1` (class) — `code/_global/ModalController.<>c__DisplayClass161_1.cs`
+- `ModalController.<>c__DisplayClass162_0` (class) — `code/_global/ModalController.<>c__DisplayClass162_0.cs`
+- `ModalController.<>c__DisplayClass162_1` (class) — `code/_global/ModalController.<>c__DisplayClass162_1.cs`
+- `ModalController.<>c__DisplayClass163_0` (class) — `code/_global/ModalController.<>c__DisplayClass163_0.cs`
+- `ModalController.<>c__DisplayClass164_0` (class) — `code/_global/ModalController.<>c__DisplayClass164_0.cs`
+- `ModalController.<>c__DisplayClass170_0` (class) — `code/_global/ModalController.<>c__DisplayClass170_0.cs`
+- `ModalController.<>c__DisplayClass170_1` (class) — `code/_global/ModalController.<>c__DisplayClass170_1.cs`
+- `ModalController.<>c__DisplayClass171_0` (class) — `code/_global/ModalController.<>c__DisplayClass171_0.cs`
+- `ModalController.<>c__DisplayClass172_0` (class) — `code/_global/ModalController.<>c__DisplayClass172_0.cs`
+- `ModalController.<>c__DisplayClass173_0` (class) — `code/_global/ModalController.<>c__DisplayClass173_0.cs`
+- `ModalController.<>c__DisplayClass181_0` (class) — `code/_global/ModalController.<>c__DisplayClass181_0.cs`
+- `ModalController.<>c__DisplayClass181_1` (class) — `code/_global/ModalController.<>c__DisplayClass181_1.cs`
+- `ModalController.<>c__DisplayClass182_0` (class) — `code/_global/ModalController.<>c__DisplayClass182_0.cs`
+- `ModalController.<>c__DisplayClass187_0` (class) — `code/_global/ModalController.<>c__DisplayClass187_0.cs`
+- `ModalController.<>c__DisplayClass188_0` (class) — `code/_global/ModalController.<>c__DisplayClass188_0.cs`
+- `ModalController.<>c__DisplayClass190_0` (class) — `code/_global/ModalController.<>c__DisplayClass190_0.cs`
+- `ModalController.<>c__DisplayClass193_0` (class) — `code/_global/ModalController.<>c__DisplayClass193_0.cs`
+- `ModalController.<>c__DisplayClass194_0` (class) — `code/_global/ModalController.<>c__DisplayClass194_0.cs`
+- `ModalController.<>c__DisplayClass196_0` (class) — `code/_global/ModalController.<>c__DisplayClass196_0.cs`
+- `ModalController.<>c__DisplayClass216_0` (class) — `code/_global/ModalController.<>c__DisplayClass216_0.cs`
+- `ModalController.<>c__DisplayClass217_0` (class) — `code/_global/ModalController.<>c__DisplayClass217_0.cs`
+- `ModalController.<>c__DisplayClass52_0` (class) — `code/_global/ModalController.<>c__DisplayClass52_0.cs`
+- `ModalController.<>c__DisplayClass53_0` (class) — `code/_global/ModalController.<>c__DisplayClass53_0.cs`
+- `ModalController.<>c__DisplayClass58_0` (class) — `code/_global/ModalController.<>c__DisplayClass58_0.cs`
+- `ModalController.<>c__DisplayClass59_0` (class) — `code/_global/ModalController.<>c__DisplayClass59_0.cs`
+- `ModalController.<>c__DisplayClass60_0` (class) — `code/_global/ModalController.<>c__DisplayClass60_0.cs`
+- `ModalController.<>c__DisplayClass65_0` (class) — `code/_global/ModalController.<>c__DisplayClass65_0.cs`
+- `ModalController.<>c__DisplayClass66_0` (class) — `code/_global/ModalController.<>c__DisplayClass66_0.cs`
+- `ModalController.<>c__DisplayClass67_0` (class) — `code/_global/ModalController.<>c__DisplayClass67_0.cs`
+- `ModalController.<>c__DisplayClass68_0` (class) — `code/_global/ModalController.<>c__DisplayClass68_0.cs`
+- `ModalController.<>c__DisplayClass69_0` (class) — `code/_global/ModalController.<>c__DisplayClass69_0.cs`
+- `ModalController.<>c__DisplayClass70_0` (class) — `code/_global/ModalController.<>c__DisplayClass70_0.cs`
+- `ModalController.<>c__DisplayClass71_0` (class) — `code/_global/ModalController.<>c__DisplayClass71_0.cs`
+- `ModalController.<>c__DisplayClass72_0` (class) — `code/_global/ModalController.<>c__DisplayClass72_0.cs`
+- `ModalController.<>c__DisplayClass73_0` (class) — `code/_global/ModalController.<>c__DisplayClass73_0.cs`
+- `ModalController.<>c__DisplayClass84_0` (class) — `code/_global/ModalController.<>c__DisplayClass84_0.cs`
+- `ModalController.<>c__DisplayClass90_0` (class) — `code/_global/ModalController.<>c__DisplayClass90_0.cs`
+- `ModalController.<>c__DisplayClass90_1` (class) — `code/_global/ModalController.<>c__DisplayClass90_1.cs`
+- `ModalController.<>c__DisplayClass99_0` (class) — `code/_global/ModalController.<>c__DisplayClass99_0.cs`
+- `ModalController.<DelayedShowPreorderModal>d__140` (class) — `code/_global/ModalController.<DelayedShowPreorderModal>d__140.cs`
+- `ModalController.<ExecuteChangeLanguage>d__63` (class) — `code/_global/ModalController.<ExecuteChangeLanguage>d__63.cs`
+- `ModalController.<ExecuteExitCode>d__97` (class) — `code/_global/ModalController.<ExecuteExitCode>d__97.cs`
+- `ModalController.<ForceAjaxFinished31>d__139` (class) — `code/_global/ModalController.<ForceAjaxFinished31>d__139.cs`
+- `ModalController.<ForceAjaxFinished>d__138` (class) — `code/_global/ModalController.<ForceAjaxFinished>d__138.cs`
+- `ModalController.<OpenBall>d__149` (class) — `code/_global/ModalController.<OpenBall>d__149.cs`
+- `ModalController.<OpenBallRewardedVideo>d__150` (class) — `code/_global/ModalController.<OpenBallRewardedVideo>d__150.cs`
+- `ModalController.<OpenModalAnimation>d__42` (class) — `code/_global/ModalController.<OpenModalAnimation>d__42.cs`
+- `ModalController.<ReloadScene>d__64` (class) — `code/_global/ModalController.<ReloadScene>d__64.cs`
+- `ModalController.<SetMessageHeight>d__112` (class) — `code/_global/ModalController.<SetMessageHeight>d__112.cs`
+- `ModalController.<SetTextHeight>d__113` (class) — `code/_global/ModalController.<SetTextHeight>d__113.cs`
+- `ModalController.<ShowDifferentLeague>d__165` (class) — `code/_global/ModalController.<ShowDifferentLeague>d__165.cs`
+- `ModalController.<ShowRequiredOverviewScreenModalAutomatically>d__48` (class) — `code/_global/ModalController.<ShowRequiredOverviewScreenModalAutomatically>d__48.cs`
+- `ModalController.<closeModalAfterTime>d__215` (class) — `code/_global/ModalController.<closeModalAfterTime>d__215.cs`
+- `ModalController.<getImage>d__111` (class) — `code/_global/ModalController.<getImage>d__111.cs`
+- `MonthlyPlayerAwardsContainer` (class) — `code/_global/MonthlyPlayerAwardsContainer.cs`
+- `Mscorlib_CollectionDebugView<T>` (class) — `code/System.Collections.Generic/Mscorlib_CollectionDebugView<T>.cs`
+- `Mscorlib_DictionaryDebugView<K` (class) — `code/System.Collections.Generic/Mscorlib_DictionaryDebugView<K.cs`
+- `Mscorlib_KeyedCollectionDebugView<K` (class) — `code/System.Collections.Generic/Mscorlib_KeyedCollectionDebugView<K.cs`
+- `NativeArrayDebugView<T>` (class) — `code/Unity.Collections/NativeArrayDebugView<T>.cs`
+- `NativeContainerAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerAttribute.cs`
+- `NativeContainerIsAtomicWriteOnlyAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerIsAtomicWriteOnlyAttribute.cs`
+- `NativeContainerIsReadOnlyAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerIsReadOnlyAttribute.cs`
+- `NativeContainerNeedsThreadIndexAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerNeedsThreadIndexAttribute.cs`
+- `NativeContainerSupportsDeallocateOnJobCompletionAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerSupportsDeallocateOnJobCompletionAttribute.cs`
+- `NativeContainerSupportsDeferredConvertListToArray` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerSupportsDeferredConvertListToArray.cs`
+- `NativeContainerSupportsMinMaxWriteRestrictionAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeContainerSupportsMinMaxWriteRestrictionAttribute.cs`
+- `NativeDisableContainerSafetyRestrictionAttribute` (class) — `code/Unity.Collections.LowLevel.Unsafe/NativeDisableContainerSafetyRestrictionAttribute.cs`
+- `ObiDistanceFieldContainer` (class) — `code/Obi/ObiDistanceFieldContainer.cs`
+- `ObiEdgeMeshContainer` (class) — `code/Obi/ObiEdgeMeshContainer.cs`
+- `ObiEdgeMeshContainer.<>c` (class) — `code/_global/ObiEdgeMeshContainer.<>c.cs`
+- `ObiHeightFieldContainer` (class) — `code/Obi/ObiHeightFieldContainer.cs`
+- `ObiTriangleMeshContainer` (class) — `code/Obi/ObiTriangleMeshContainer.cs`
+- `ObiTriangleMeshContainer.<>c` (class) — `code/_global/ObiTriangleMeshContainer.<>c.cs`
+- `OutputWindow` (class) — `code/Unity.IO.Compression/OutputWindow.cs`
+- `OutputWindow` (class) — `code/System.IO.Compression/OutputWindow.cs`
+- `OverviewScreen` (class) — `code/_global/OverviewScreen.cs`
+- `OverviewScreen.<>c` (class) — `code/_global/OverviewScreen.<>c.cs`
+- `OverviewScreen.<>c__DisplayClass42_0` (class) — `code/_global/OverviewScreen.<>c__DisplayClass42_0.cs`
+- `OverviewScreen.<>c__DisplayClass42_1` (class) — `code/_global/OverviewScreen.<>c__DisplayClass42_1.cs`
+- `OverviewScreen.<>c__DisplayClass50_0` (class) — `code/_global/OverviewScreen.<>c__DisplayClass50_0.cs`
+- `OverviewScreen.<>c__DisplayClass51_0` (class) — `code/_global/OverviewScreen.<>c__DisplayClass51_0.cs`
+- `OverviewScreen.<>c__DisplayClass52_0` (class) — `code/_global/OverviewScreen.<>c__DisplayClass52_0.cs`
+- `OverviewScreen.<>c__DisplayClass53_0` (class) — `code/_global/OverviewScreen.<>c__DisplayClass53_0.cs`
+- `OverviewScreen.<>c__DisplayClass53_1` (class) — `code/_global/OverviewScreen.<>c__DisplayClass53_1.cs`
+- `OverviewScreen.<>c__DisplayClass70_0` (class) — `code/_global/OverviewScreen.<>c__DisplayClass70_0.cs`
+- `OverviewScreen.FacilitiesView` (enum) — `code/_global/OverviewScreen.FacilitiesView.cs`
+- `PlayerAwardContainer` (class) — `code/_global/PlayerAwardContainer.cs`
+- `PlayerAwardContainerListHelper` (class) — `code/_global/PlayerAwardContainerListHelper.cs`
+- `PlayerAwardContainerListHelper.<>c__DisplayClass0_0` (class) — `code/_global/PlayerAwardContainerListHelper.<>c__DisplayClass0_0.cs`
+- `PlayerCompareScreen` (class) — `code/_global/PlayerCompareScreen.cs`
+- `PlayerProfileContractScreen` (class) — `code/_global/PlayerProfileContractScreen.cs`
+- `PlayerProfileContractScreen.<>c` (class) — `code/_global/PlayerProfileContractScreen.<>c.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass74_0` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass74_0.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass75_0` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass75_0.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass77_0` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass77_0.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass81_0` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass81_0.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass88_0` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass88_0.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass88_1` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass88_1.cs`
+- `PlayerProfileContractScreen.<>c__DisplayClass88_2` (class) — `code/_global/PlayerProfileContractScreen.<>c__DisplayClass88_2.cs`
+- `PlayerProfileContractScreen.ContractScreens` (enum) — `code/_global/PlayerProfileContractScreen.ContractScreens.cs`
+- `PlayerProfileContractScreen.OfferTypes` (enum) — `code/_global/PlayerProfileContractScreen.OfferTypes.cs`
+- `PlayerProfileScreen` (class) — `code/_global/PlayerProfileScreen.cs`
+- `PlayerProfileScreen.<>c` (class) — `code/_global/PlayerProfileScreen.<>c.cs`
+- `PlayerProfileScreen.<>c__DisplayClass141_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass141_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass141_1` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass141_1.cs`
+- `PlayerProfileScreen.<>c__DisplayClass48_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass48_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass53_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass53_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass66_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass66_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass67_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass67_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass68_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass68_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass69_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass69_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass69_1` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass69_1.cs`
+- `PlayerProfileScreen.<>c__DisplayClass70_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass70_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass70_1` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass70_1.cs`
+- `PlayerProfileScreen.<>c__DisplayClass70_2` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass70_2.cs`
+- `PlayerProfileScreen.<>c__DisplayClass81_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass81_0.cs`
+- `PlayerProfileScreen.<>c__DisplayClass81_1` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass81_1.cs`
+- `PlayerProfileScreen.<>c__DisplayClass93_0` (class) — `code/_global/PlayerProfileScreen.<>c__DisplayClass93_0.cs`
+- `PlayerProfileScreen.BonusActions` (enum) — `code/_global/PlayerProfileScreen.BonusActions.cs`
+- `PlayerProfileScreen.CoachReportStatus` (enum) — `code/_global/PlayerProfileScreen.CoachReportStatus.cs`
+- `PlayerProfileScreen.PlayerActions` (enum) — `code/_global/PlayerProfileScreen.PlayerActions.cs`
+- `PlayerProfileScreen.PlayerTabs` (enum) — `code/_global/PlayerProfileScreen.PlayerTabs.cs`
+- `PlayerProfileScreen.StatsTabs` (enum) — `code/_global/PlayerProfileScreen.StatsTabs.cs`
+- `PlayerScreenStackOpts` (class) — `code/_global/PlayerScreenStackOpts.cs`
+- `PostLateUpdate.UpdateCaptureScreenshot` (struct) — `code/_global/PostLateUpdate.UpdateCaptureScreenshot.cs`
+- `PreviewNextMatchModal` (class) — `code/_global/PreviewNextMatchModal.cs`
+- `PreviewNextMatchModal.<>c` (class) — `code/_global/PreviewNextMatchModal.<>c.cs`
+- `PreviewNextMatchModal.<>c__DisplayClass13_0` (class) — `code/_global/PreviewNextMatchModal.<>c__DisplayClass13_0.cs`
+- `PreviewNextMatchModal.<>c__DisplayClass14_0` (class) — `code/_global/PreviewNextMatchModal.<>c__DisplayClass14_0.cs`
+- `PromiseSquadStatusNotNeeded.<DrawPlayerModal>d__4` (class) — `code/_global/PromiseSquadStatusNotNeeded.<DrawPlayerModal>d__4.cs`
+- `PromoAdvertModal` (class) — `code/_global/PromoAdvertModal.cs`
+- `PromoAdvertModal.<>c__DisplayClass11_0` (class) — `code/_global/PromoAdvertModal.<>c__DisplayClass11_0.cs`
+- `Queue.QueueDebugView` (class) — `code/_global/Queue.QueueDebugView.cs`
+- `QueueDebugView<T>` (class) — `code/System.Collections.Generic/QueueDebugView<T>.cs`
+- `RelatedView` (class) — `code/System.Data/RelatedView.cs`
+- `Reporter.DetailView` (enum) — `code/_global/Reporter.DetailView.cs`
+- `Reporter.ReportView` (enum) — `code/_global/Reporter.ReportView.cs`
+- `ReviewController` (class) — `code/_global/ReviewController.cs`
+- `SM22Modal` (class) — `code/_global/SM22Modal.cs`
+- `SM22Modal.<>c` (class) — `code/_global/SM22Modal.<>c.cs`
+- `SaveLoadChallengeModal` (class) — `code/_global/SaveLoadChallengeModal.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass32_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass32_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass42_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass42_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass44_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass44_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass47_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass47_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass50_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass50_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass51_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass51_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass54_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass54_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass56_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass56_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass57_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass57_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass57_1` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass57_1.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass59_0` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass59_0.cs`
+- `SaveLoadChallengeModal.<>c__DisplayClass59_1` (class) — `code/_global/SaveLoadChallengeModal.<>c__DisplayClass59_1.cs`
+- `SaveLoadChallengeModal.<RepositionSaveSlotsToTop>d__34` (class) — `code/_global/SaveLoadChallengeModal.<RepositionSaveSlotsToTop>d__34.cs`
+- `SaveLoadChallengeModal.Tabs` (enum) — `code/_global/SaveLoadChallengeModal.Tabs.cs`
+- `SaveLoadScreen` (class) — `code/_global/SaveLoadScreen.cs`
+- `SaveLoadScreen.<>c` (class) — `code/_global/SaveLoadScreen.<>c.cs`
+- `SaveLoadScreen.<>c__DisplayClass32_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass32_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass41_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass41_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass43_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass43_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass46_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass46_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass49_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass49_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass50_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass50_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass53_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass53_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass55_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass55_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass56_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass56_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass56_1` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass56_1.cs`
+- `SaveLoadScreen.<>c__DisplayClass58_0` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass58_0.cs`
+- `SaveLoadScreen.<>c__DisplayClass58_1` (class) — `code/_global/SaveLoadScreen.<>c__DisplayClass58_1.cs`
+- `SaveLoadScreen.<RepositionSaveSlotsToTop>d__34` (class) — `code/_global/SaveLoadScreen.<RepositionSaveSlotsToTop>d__34.cs`
+- `SaveLoadScreen.Tabs` (enum) — `code/_global/SaveLoadScreen.Tabs.cs`
+- `SceneViewDepthCopyPass` (class) — `code/UnityEngine.Rendering.Universal/SceneViewDepthCopyPass.cs`
+- `ScheduleDebugScreen` (class) — `code/_global/ScheduleDebugScreen.cs`
+- `ScheduleDebugScreen.<>c` (class) — `code/_global/ScheduleDebugScreen.<>c.cs`
+- `ScheduleDebugScreen.<>c__DisplayClass6_0` (class) — `code/_global/ScheduleDebugScreen.<>c__DisplayClass6_0.cs`
+- `ScheduleScreen` (class) — `code/_global/ScheduleScreen.cs`
+- `ScheduleScreen.<>c__DisplayClass8_0` (class) — `code/_global/ScheduleScreen.<>c__DisplayClass8_0.cs`
+- `ScheduleScreen.<>c__DisplayClass9_0` (class) — `code/_global/ScheduleScreen.<>c__DisplayClass9_0.cs`
+- `ScheduleScreen.<SetScrollPosition>d__7` (class) — `code/_global/ScheduleScreen.<SetScrollPosition>d__7.cs`
+- `ScoutActionScreen` (class) — `code/_global/ScoutActionScreen.cs`
+- `ScoutActionScreen.<>c` (class) — `code/_global/ScoutActionScreen.<>c.cs`
+- `ScoutActionScreen.<>c__DisplayClass10_0` (class) — `code/_global/ScoutActionScreen.<>c__DisplayClass10_0.cs`
+- `ScoutActionScreen.<>c__DisplayClass14_0` (class) — `code/_global/ScoutActionScreen.<>c__DisplayClass14_0.cs`
+- `ScoutActionScreen.<>c__DisplayClass9_0` (class) — `code/_global/ScoutActionScreen.<>c__DisplayClass9_0.cs`
+- `ScoutReportScreen` (class) — `code/_global/ScoutReportScreen.cs`
+- `ScoutReportScreen.<>c__DisplayClass14_0` (class) — `code/_global/ScoutReportScreen.<>c__DisplayClass14_0.cs`
+- `ScoutReportScreen.<>c__DisplayClass16_0` (class) — `code/_global/ScoutReportScreen.<>c__DisplayClass16_0.cs`
+- `ScoutReportScreen.<>c__DisplayClass9_0` (class) — `code/_global/ScoutReportScreen.<>c__DisplayClass9_0.cs`
+- `ScoutReportScreen.FilterType` (enum) — `code/_global/ScoutReportScreen.FilterType.cs`
+- `ScoutStartAssignmentModal` (class) — `code/_global/ScoutStartAssignmentModal.cs`
+- `ScoutStartAssignmentModal.<>c` (class) — `code/_global/ScoutStartAssignmentModal.<>c.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass28_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass28_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass28_1` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass28_1.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass32_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass32_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass32_1` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass32_1.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass35_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass35_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass38_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass38_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass40_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass40_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass42_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass42_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass48_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass48_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass51_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass51_0.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass51_1` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass51_1.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass51_2` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass51_2.cs`
+- `ScoutStartAssignmentModal.<>c__DisplayClass53_0` (class) — `code/_global/ScoutStartAssignmentModal.<>c__DisplayClass53_0.cs`
+- `ScoutStartAssignmentModal.ScoutAssignmentParameter` (enum) — `code/_global/ScoutStartAssignmentModal.ScoutAssignmentParameter.cs`
+- `Screen` (class) — `code/UnityEngine/Screen.cs`
+- `ScreenGroupHorizontal` (class) — `code/_global/ScreenGroupHorizontal.cs`
+- `ScreenGroupInput` (class) — `code/_global/ScreenGroupInput.cs`
+- `ScreenOrientation` (enum) — `code/UnityEngine/ScreenOrientation.cs`
+- `ScreenSpaceShadowResolvePass` (class) — `code/UnityEngine.Rendering.Universal.Internal/ScreenSpaceShadowResolvePass.cs`
+- `ScreenStackOpts` (class) — `code/_global/ScreenStackOpts.cs`
+- `ScrollViewState` (class) — `code/UnityEngine/ScrollViewState.cs`
+- `SeController.<ResizeDesktopScreen>d__453` (class) — `code/_global/SeController.<ResizeDesktopScreen>d__453.cs`
+- `SeController.MatchView` (enum) — `code/_global/SeController.MatchView.cs`
+- `SeController.MatchViewType` (enum) — `code/_global/SeController.MatchViewType.cs`
+- `SeController.StatsView` (enum) — `code/_global/SeController.StatsView.cs`
+- `SearchClubScreen` (class) — `code/_global/SearchClubScreen.cs`
+- `SearchClubScreen.<>c` (class) — `code/_global/SearchClubScreen.<>c.cs`
+- `SearchClubScreen.<>c__DisplayClass18_0` (class) — `code/_global/SearchClubScreen.<>c__DisplayClass18_0.cs`
+- `SearchClubScreen.<>c__DisplayClass19_0` (class) — `code/_global/SearchClubScreen.<>c__DisplayClass19_0.cs`
+- `SearchClubScreen.<GetResults>d__18` (class) — `code/_global/SearchClubScreen.<GetResults>d__18.cs`
+- `SearchClubScreen.<Search>d__17` (class) — `code/_global/SearchClubScreen.<Search>d__17.cs`
+- `SeasonStatsContainer` (class) — `code/_global/SeasonStatsContainer.cs`
+- `SelectionPanel` (class) — `code/_global/SelectionPanel.cs`
+- `ServerRequestController.<ShowLoginErrorHandlerModalDelayed>d__26` (class) — `code/_global/ServerRequestController.<ShowLoginErrorHandlerModalDelayed>d__26.cs`
+- `ServerRequestController.<ShowSavingPanel>d__24` (class) — `code/_global/ServerRequestController.<ShowSavingPanel>d__24.cs`
+- `ServerRequestControllerDupe.<ShowLoginErrorHandlerModalDelayed>d__26` (class) — `code/_global/ServerRequestControllerDupe.<ShowLoginErrorHandlerModalDelayed>d__26.cs`
+- `ServerRequestControllerDupe.<ShowSavingPanel>d__24` (class) — `code/_global/ServerRequestControllerDupe.<ShowSavingPanel>d__24.cs`
+- `SettingsContainer` (class) — `code/_global/SettingsContainer.cs`
+- `ShopScreen` (class) — `code/_global/ShopScreen.cs`
+- `ShopScreen.<>c` (class) — `code/_global/ShopScreen.<>c.cs`
+- `ShopScreen.<>c__DisplayClass368_0` (class) — `code/_global/ShopScreen.<>c__DisplayClass368_0.cs`
+- `ShopScreen.<>c__DisplayClass368_1` (class) — `code/_global/ShopScreen.<>c__DisplayClass368_1.cs`
+- `ShopScreen.<>c__DisplayClass369_0` (class) — `code/_global/ShopScreen.<>c__DisplayClass369_0.cs`
+- `ShopScreen.<>c__DisplayClass369_1` (class) — `code/_global/ShopScreen.<>c__DisplayClass369_1.cs`
+- `ShopScreen.<OnDrawActions>d__335` (class) — `code/_global/ShopScreen.<OnDrawActions>d__335.cs`
+- `ShopScreen.<ResetAllAnimatorsState>d__376` (class) — `code/_global/ShopScreen.<ResetAllAnimatorsState>d__376.cs`
+- `ShopScreen.BoostTabs` (enum) — `code/_global/ShopScreen.BoostTabs.cs`
+- `ShopScreen.PlayerCardScreens` (enum) — `code/_global/ShopScreen.PlayerCardScreens.cs`
+- `ShopScreen.ScreenTypes` (enum) — `code/_global/ShopScreen.ScreenTypes.cs`
+- `SortedList.SortedListDebugView` (class) — `code/_global/SortedList.SortedListDebugView.cs`
+- `SpanDebugView<T>` (class) — `code/System/SpanDebugView<T>.cs`
+- `SpinLock.SystemThreading_SpinLockDebugView` (class) — `code/_global/SpinLock.SystemThreading_SpinLockDebugView.cs`
+- `SplashController.<LoadingScreenLoadMainScene>d__8` (class) — `code/_global/SplashController.<LoadingScreenLoadMainScene>d__8.cs`
+- `SplashControllerDupe.<LoadingScreenLoadMainScene>d__8` (class) — `code/_global/SplashControllerDupe.<LoadingScreenLoadMainScene>d__8.cs`
+- `SplashLoadingScreen` (class) — `code/_global/SplashLoadingScreen.cs`
+- `SplashLoadingScreen.<>c` (class) — `code/_global/SplashLoadingScreen.<>c.cs`
+- `SplashLoadingScreen.<>c__DisplayClass46_0` (class) — `code/_global/SplashLoadingScreen.<>c__DisplayClass46_0.cs`
+- `SplashLoadingScreen.<>c__DisplayClass46_1` (class) — `code/_global/SplashLoadingScreen.<>c__DisplayClass46_1.cs`
+- `SplashLoadingScreen.<displayManagerModel>d__48` (class) — `code/_global/SplashLoadingScreen.<displayManagerModel>d__48.cs`
+- `SquadNumberModal` (class) — `code/_global/SquadNumberModal.cs`
+- `SquadNumberModal.<>c` (class) — `code/_global/SquadNumberModal.<>c.cs`
+- `SquadNumberModal.<>c__DisplayClass11_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass11_0.cs`
+- `SquadNumberModal.<>c__DisplayClass12_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass12_0.cs`
+- `SquadNumberModal.<>c__DisplayClass12_1` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass12_1.cs`
+- `SquadNumberModal.<>c__DisplayClass12_2` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass12_2.cs`
+- `SquadNumberModal.<>c__DisplayClass14_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass14_0.cs`
+- `SquadNumberModal.<>c__DisplayClass14_1` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass14_1.cs`
+- `SquadNumberModal.<>c__DisplayClass14_2` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass14_2.cs`
+- `SquadNumberModal.<>c__DisplayClass17_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass17_0.cs`
+- `SquadNumberModal.<>c__DisplayClass17_1` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass17_1.cs`
+- `SquadNumberModal.<>c__DisplayClass17_2` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass17_2.cs`
+- `SquadNumberModal.<>c__DisplayClass18_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass18_0.cs`
+- `SquadNumberModal.<>c__DisplayClass18_1` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass18_1.cs`
+- `SquadNumberModal.<>c__DisplayClass18_2` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass18_2.cs`
+- `SquadNumberModal.<>c__DisplayClass6_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass6_0.cs`
+- `SquadNumberModal.<>c__DisplayClass6_1` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass6_1.cs`
+- `SquadNumberModal.<>c__DisplayClass6_2` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass6_2.cs`
+- `SquadNumberModal.<>c__DisplayClass8_0` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass8_0.cs`
+- `SquadNumberModal.<>c__DisplayClass8_1` (class) — `code/_global/SquadNumberModal.<>c__DisplayClass8_1.cs`
+- `SquadScreenStackOpts` (class) — `code/_global/SquadScreenStackOpts.cs`
+- `Stack.StackDebugView` (class) — `code/_global/Stack.StackDebugView.cs`
+- `StackDebugView<T>` (class) — `code/System.Collections.Generic/StackDebugView<T>.cs`
+- `StadiumScreen` (class) — `code/_global/StadiumScreen.cs`
+- `StadiumScreen.<>c` (class) — `code/_global/StadiumScreen.<>c.cs`
+- `StadiumScreen.<>c__DisplayClass31_0` (class) — `code/_global/StadiumScreen.<>c__DisplayClass31_0.cs`
+- `StadiumScreen.<>c__DisplayClass31_1` (class) — `code/_global/StadiumScreen.<>c__DisplayClass31_1.cs`
+- `StadiumScreen.<>c__DisplayClass49_0` (class) — `code/_global/StadiumScreen.<>c__DisplayClass49_0.cs`
+- `StadiumScreenStackOpts` (class) — `code/_global/StadiumScreenStackOpts.cs`
+- `StatContainer` (class) — `code/_global/StatContainer.cs`
+- `StatsDisplayModalController` (class) — `code/_global/StatsDisplayModalController.cs`
+- `StatsViews` (enum) — `code/_global/StatsViews.cs`
+- `SystemThreadingTasks_FutureDebugView<TResult>` (class) — `code/System.Threading.Tasks/SystemThreadingTasks_FutureDebugView<TResult>.cs`
+- `SystemThreadingTasks_TaskDebugView` (class) — `code/System.Threading.Tasks/SystemThreadingTasks_TaskDebugView.cs`
+- `System_LazyDebugView<T>` (class) — `code/System/System_LazyDebugView<T>.cs`
+- `TMP_InputField.TouchScreenKeyboardEvent` (class) — `code/_global/TMP_InputField.TouchScreenKeyboardEvent.cs`
+- `TacticsBoostModal` (class) — `code/_global/TacticsBoostModal.cs`
+- `TacticsInstructionsScreen` (class) — `code/_global/TacticsInstructionsScreen.cs`
+- `TacticsInstructionsScreen.TeamInstructionTabs` (enum) — `code/_global/TacticsInstructionsScreen.TeamInstructionTabs.cs`
+- `TacticsScreen` (class) — `code/_global/TacticsScreen.cs`
+- `TacticsScreen.<>c__DisplayClass47_0` (class) — `code/_global/TacticsScreen.<>c__DisplayClass47_0.cs`
+- `TacticsScreen.<>c__DisplayClass48_0` (class) — `code/_global/TacticsScreen.<>c__DisplayClass48_0.cs`
+- `TacticsScreen.<>c__DisplayClass51_0` (class) — `code/_global/TacticsScreen.<>c__DisplayClass51_0.cs`
+- `TacticsScreen.<>c__DisplayClass51_1` (class) — `code/_global/TacticsScreen.<>c__DisplayClass51_1.cs`
+- `TacticsScreen.BoostType` (enum) — `code/_global/TacticsScreen.BoostType.cs`
+- `TaskScheduler.SystemThreadingTasks_TaskSchedulerDebugView` (class) — `code/_global/TaskScheduler.SystemThreadingTasks_TaskSchedulerDebugView.cs`
+- `TeamOfTheDurationModal` (class) — `code/_global/TeamOfTheDurationModal.cs`
+- `TeamOfTheDurationModal.<>c` (class) — `code/_global/TeamOfTheDurationModal.<>c.cs`
+- `TeamOfTheDurationModal.<>c__DisplayClass7_0` (class) — `code/_global/TeamOfTheDurationModal.<>c__DisplayClass7_0.cs`
+- `TextContainer` (class) — `code/TMPro/TextContainer.cs`
+- `TextContainerAnchors` (enum) — `code/TMPro/TextContainerAnchors.cs`
+- `TouchScreenKeyboard` (class) — `code/UnityEngine/TouchScreenKeyboard.cs`
+- `TouchScreenKeyboard.Status` (enum) — `code/_global/TouchScreenKeyboard.Status.cs`
+- `TouchScreenKeyboardType` (enum) — `code/UnityEngine/TouchScreenKeyboardType.cs`
+- `TouchScreenKeyboard_InternalConstructorHelperArguments` (struct) — `code/UnityEngine/TouchScreenKeyboard_InternalConstructorHelperArguments.cs`
+- `TrainingDrillScreen` (class) — `code/_global/TrainingDrillScreen.cs`
+- `TrainingDrillScreen.<>c` (class) — `code/_global/TrainingDrillScreen.<>c.cs`
+- `TrainingDrillScreen.<>c__DisplayClass26_0` (class) — `code/_global/TrainingDrillScreen.<>c__DisplayClass26_0.cs`
+- `TrainingDrillScreen.<>c__DisplayClass35_0` (class) — `code/_global/TrainingDrillScreen.<>c__DisplayClass35_0.cs`
+- `TrainingDrillScreen.<ProcessTraining>d__28` (class) — `code/_global/TrainingDrillScreen.<ProcessTraining>d__28.cs`
+- `TrainingReportScreen` (class) — `code/_global/TrainingReportScreen.cs`
+- `TrainingReportScreen.<>c` (class) — `code/_global/TrainingReportScreen.<>c.cs`
+- `TrainingReportScreen.<IncreaseProgressBar>d__37` (class) — `code/_global/TrainingReportScreen.<IncreaseProgressBar>d__37.cs`
+- `TrainingReportScreen.<UpdatePlayerRatings>d__30` (class) — `code/_global/TrainingReportScreen.<UpdatePlayerRatings>d__30.cs`
+- `TrainingScreen` (class) — `code/_global/TrainingScreen.cs`
+- `TrainingScreen.<>c` (class) — `code/_global/TrainingScreen.<>c.cs`
+- `TrainingScreen.<>c__DisplayClass31_0` (class) — `code/_global/TrainingScreen.<>c__DisplayClass31_0.cs`
+- `TrainingScreen.<>c__DisplayClass32_0` (class) — `code/_global/TrainingScreen.<>c__DisplayClass32_0.cs`
+- `TrainingScreen.<>c__DisplayClass32_1` (class) — `code/_global/TrainingScreen.<>c__DisplayClass32_1.cs`
+- `TrainingScreen.<>c__DisplayClass33_0` (class) — `code/_global/TrainingScreen.<>c__DisplayClass33_0.cs`
+- `TrainingScreen.<>c__DisplayClass33_1` (class) — `code/_global/TrainingScreen.<>c__DisplayClass33_1.cs`
+- `TrainingScreen.<>c__DisplayClass38_0` (class) — `code/_global/TrainingScreen.<>c__DisplayClass38_0.cs`
+- `TrainingScreen.<>c__DisplayClass38_1` (class) — `code/_global/TrainingScreen.<>c__DisplayClass38_1.cs`
+- `TrainingScreen.ScreenMode` (enum) — `code/_global/TrainingScreen.ScreenMode.cs`
+- `TransferScreen` (class) — `code/_global/TransferScreen.cs`
+- `TransferScreen.<>c` (class) — `code/_global/TransferScreen.<>c.cs`
+- `TransferScreen.<>c__DisplayClass14_0` (class) — `code/_global/TransferScreen.<>c__DisplayClass14_0.cs`
+- `TransferScreen.<>c__DisplayClass15_0` (class) — `code/_global/TransferScreen.<>c__DisplayClass15_0.cs`
+- `TransferScreen.<>c__DisplayClass16_0` (class) — `code/_global/TransferScreen.<>c__DisplayClass16_0.cs`
+- `TransferScreen.<>c__DisplayClass17_0` (class) — `code/_global/TransferScreen.<>c__DisplayClass17_0.cs`
+- `TransferScreen.<>c__DisplayClass17_1` (class) — `code/_global/TransferScreen.<>c__DisplayClass17_1.cs`
+- `TransferScreen.<>c__DisplayClass19_0` (class) — `code/_global/TransferScreen.<>c__DisplayClass19_0.cs`
+- `TransferScreen.<>c__DisplayClass20_0` (class) — `code/_global/TransferScreen.<>c__DisplayClass20_0.cs`
+- `TransferScreen.<DrawFreeAgentSearchResults>d__14` (class) — `code/_global/TransferScreen.<DrawFreeAgentSearchResults>d__14.cs`
+- `TransferScreen.<search>d__13` (class) — `code/_global/TransferScreen.<search>d__13.cs`
+- `TransferScreen.ScreenTypes` (enum) — `code/_global/TransferScreen.ScreenTypes.cs`
+- `TransferWindow` (class) — `code/_global/TransferWindow.cs`
+- `TransferWindowHandler` (class) — `code/_global/TransferWindowHandler.cs`
+- `TransferWindowHandler.<>c` (class) — `code/_global/TransferWindowHandler.<>c.cs`
+- `TransferWindowLogRec` (class) — `code/_global/TransferWindowLogRec.cs`
+- `TransferWindowLogTbl` (class) — `code/_global/TransferWindowLogTbl.cs`
+- `TransferWindowRec` (class) — `code/_global/TransferWindowRec.cs`
+- `TransferWindowTbl` (class) — `code/_global/TransferWindowTbl.cs`
+- `TrophyCabinetScreen` (class) — `code/_global/TrophyCabinetScreen.cs`
+- `TrophyInfoModal` (class) — `code/_global/TrophyInfoModal.cs`
+- `TutorialHolderPanel` (class) — `code/_global/TutorialHolderPanel.cs`
+- `TutorialHolderPanel.<>c__DisplayClass5_0` (class) — `code/_global/TutorialHolderPanel.<>c__DisplayClass5_0.cs`
+- `UI.<ChangeScreenSizeForDesktop>d__252` (class) — `code/_global/UI.<ChangeScreenSizeForDesktop>d__252.cs`
+- `UI.<ResizeDesktopScreen>d__185` (class) — `code/_global/UI.<ResizeDesktopScreen>d__185.cs`
+- `UI.<SlideScreen>d__262` (class) — `code/_global/UI.<SlideScreen>d__262.cs`
+- `UI.<SlideScreenTransition>d__197` (class) — `code/_global/UI.<SlideScreenTransition>d__197.cs`
+- `UI.ShopScreenOption` (enum) — `code/_global/UI.ShopScreenOption.cs`
+- `UserDataContainer` (class) — `code/_global/UserDataContainer.cs`
+- `UserManagerProfileContainer` (class) — `code/_global/UserManagerProfileContainer.cs`
+- `UserManagerProfileScreen` (class) — `code/_global/UserManagerProfileScreen.cs`
+- `UserManagerProfileScreen.<>c__DisplayClass33_0` (class) — `code/_global/UserManagerProfileScreen.<>c__DisplayClass33_0.cs`
+- `UserManagerProfileScreen.<>c__DisplayClass33_1` (class) — `code/_global/UserManagerProfileScreen.<>c__DisplayClass33_1.cs`
+- `UserManagerProfileScreen.<InitManagerModel>d__37` (class) — `code/_global/UserManagerProfileScreen.<InitManagerModel>d__37.cs`
+- `UserManagerProfileScreen.<ReSetAnimators>d__39` (class) — `code/_global/UserManagerProfileScreen.<ReSetAnimators>d__39.cs`
+- `UserProfileCreateModal` (class) — `code/_global/UserProfileCreateModal.cs`
+- `UserProfileCreateModal.<>c` (class) — `code/_global/UserProfileCreateModal.<>c.cs`
+- `UserProfileCreateModal.<HideSplashScreen>d__50` (class) — `code/_global/UserProfileCreateModal.<HideSplashScreen>d__50.cs`
+- `UserProfileCreateModal.<StartPickSuitManager>d__43` (class) — `code/_global/UserProfileCreateModal.<StartPickSuitManager>d__43.cs`
+- `UserProfileCreateModal.<StartPickTacticalManager>d__45` (class) — `code/_global/UserProfileCreateModal.<StartPickTacticalManager>d__45.cs`
+- `UserProfileCreateModal.<StartPickTrainingManager>d__44` (class) — `code/_global/UserProfileCreateModal.<StartPickTrainingManager>d__44.cs`
+- `UserProfileCreateModal.<WaitTime>d__49` (class) — `code/_global/UserProfileCreateModal.<WaitTime>d__49.cs`
+- `UserProfileCreateModal.ManagerSelection` (enum) — `code/_global/UserProfileCreateModal.ManagerSelection.cs`
+- `UserProfileModal` (class) — `code/_global/UserProfileModal.cs`
+- `UserProfileModal.<>c` (class) — `code/_global/UserProfileModal.<>c.cs`
+- `UserProfileModal.<>c__DisplayClass47_0` (class) — `code/_global/UserProfileModal.<>c__DisplayClass47_0.cs`
+- `UserProfileModal.<>c__DisplayClass47_1` (class) — `code/_global/UserProfileModal.<>c__DisplayClass47_1.cs`
+- `UserProfileModal.<InitManagerModel>d__51` (class) — `code/_global/UserProfileModal.<InitManagerModel>d__51.cs`
+- `UserProfileModal.ManagerSection` (enum) — `code/_global/UserProfileModal.ManagerSection.cs`
+- `VersionContainer` (class) — `code/_global/VersionContainer.cs`
+- `Window` (class) — `code/_global/Window.cs`
+- `WindowHeader` (class) — `code/_global/WindowHeader.cs`
+- `WindowsAccountType` (enum) — `code/System.Security.Principal/WindowsAccountType.cs`
+- `WindowsConsoleDriver` (class) — `code/System/WindowsConsoleDriver.cs`
+- `WindowsIdentity` (class) — `code/System.Security.Principal/WindowsIdentity.cs`
+- `WindowsImpersonationContext` (class) — `code/System.Security.Principal/WindowsImpersonationContext.cs`
+- `WorldNewsScreen` (class) — `code/_global/WorldNewsScreen.cs`
+- `WorldNewsScreen.<>c` (class) — `code/_global/WorldNewsScreen.<>c.cs`
+- `WorldNewsScreen.<>c__DisplayClass20_0` (class) — `code/_global/WorldNewsScreen.<>c__DisplayClass20_0.cs`
+- `WorldNewsScreen.<>c__DisplayClass23_0` (class) — `code/_global/WorldNewsScreen.<>c__DisplayClass23_0.cs`
+- `WorldNewsScreen.<>c__DisplayClass23_1` (class) — `code/_global/WorldNewsScreen.<>c__DisplayClass23_1.cs`
+- `WorldNewsScreen.<>c__DisplayClass24_0` (class) — `code/_global/WorldNewsScreen.<>c__DisplayClass24_0.cs`
+- `WorldNewsScreen.<>c__DisplayClass31_0` (class) — `code/_global/WorldNewsScreen.<>c__DisplayClass31_0.cs`
+- `WorldNewsScreen.NewsFeedTabs` (enum) — `code/_global/WorldNewsScreen.NewsFeedTabs.cs`
+- `WorldTransfersScreen` (class) — `code/_global/WorldTransfersScreen.cs`
+- `WorldTransfersScreen.<>c` (class) — `code/_global/WorldTransfersScreen.<>c.cs`
+- `WorldTransfersScreen.<>c__DisplayClass36_0` (class) — `code/_global/WorldTransfersScreen.<>c__DisplayClass36_0.cs`
+- `WorldTransfersScreen.<>c__DisplayClass41_0` (class) — `code/_global/WorldTransfersScreen.<>c__DisplayClass41_0.cs`
+- `WorldTransfersScreen.Column` (enum) — `code/_global/WorldTransfersScreen.Column.cs`
+- `XContainer` (class) — `code/System.Xml.Linq/XContainer.cs`
+- `XContainer.<Nodes>d__18` (class) — `code/_global/XContainer.<Nodes>d__18.cs`
+- `XContainerWrapper` (class) — `code/Newtonsoft.Json.Converters/XContainerWrapper.cs`
+- `XRDisplaySubsystem.XRMirrorViewBlitDesc` (struct) — `code/_global/XRDisplaySubsystem.XRMirrorViewBlitDesc.cs`
+- `YouthActionScreen` (class) — `code/_global/YouthActionScreen.cs`
+- `YouthActionScreen.<>c` (class) — `code/_global/YouthActionScreen.<>c.cs`
+- `YouthActionScreen.<>c__DisplayClass6_0` (class) — `code/_global/YouthActionScreen.<>c__DisplayClass6_0.cs`
+- `YouthReportScreen` (class) — `code/_global/YouthReportScreen.cs`
+- `YouthReportScreen.<>c__DisplayClass5_0` (class) — `code/_global/YouthReportScreen.<>c__DisplayClass5_0.cs`
+
+## الأنظمة
+
+
+### محرك الماتش (493)
+
+- `APaymentHelper.ExitResult` — `code/_global/APaymentHelper.ExitResult.cs`
+- `APaymentHelper.LoginResult` — `code/_global/APaymentHelper.LoginResult.cs`
+- `APaymentHelper.PayResult` — `code/_global/APaymentHelper.PayResult.cs`
+- `AdvertisingResult` — `code/GooglePlayGames.BasicApi.Nearby/AdvertisingResult.cs`
+- `AggCastResult` — `code/Microsoft.CSharp.RuntimeBinder.Semantics/AggCastResult.cs`
+- `AmbiguousMatchException` — `code/System.Reflection/AmbiguousMatchException.cs`
+- `AnalyticsResult` — `code/UnityEngine.Analytics/AnalyticsResult.cs`
+- `AnalyzeTypeIsResult` — `code/System.Linq.Expressions/AnalyzeTypeIsResult.cs`
+- `AndroidClient.StatsResultCallback` — `code/_global/AndroidClient.StatsResultCallback.cs`
+- `AndroidTokenClient.ResultCallbackProxy` — `code/_global/AndroidTokenClient.ResultCallbackProxy.cs`
+- `ArrayTypeMismatchException` — `code/System/ArrayTypeMismatchException.cs`
+- `AsyncProtocolResult` — `code/Mono.Net.Security/AsyncProtocolResult.cs`
+- `AsyncResult` — `code/System.Runtime.Remoting.Messaging/AsyncResult.cs`
+- `AsyncTaskMethodBuilder<TResult>` — `code/System.Runtime.CompilerServices/AsyncTaskMethodBuilder<TResult>.cs`
+- `AttributeHelperEngine` — `code/UnityEngine/AttributeHelperEngine.cs`
+- `AttributeMatchState` — `code/System.Xml.Schema/AttributeMatchState.cs`
+- `AutoWebProxyScriptEngine` — `code/System.Net/AutoWebProxyScriptEngine.cs`
+- `AvatarIKGoal` — `code/UnityEngine/AvatarIKGoal.cs`
+- `BendGoal` — `code/RootMotion.Demos/BendGoal.cs`
+- `Builder.OnTurnBasedMatchEventCallback` — `code/_global/Builder.OnTurnBasedMatchEventCallback.cs`
+- `ByteMatcher` — `code/System/ByteMatcher.cs`
+- `CFNetwork.CFProxyAutoConfigurationResultCallback` — `code/_global/CFNetwork.CFProxyAutoConfigurationResultCallback.cs`
+- `CMemberLookupResults` — `code/Microsoft.CSharp.RuntimeBinder.Semantics/CMemberLookupResults.cs`
+- `CMemberLookupResults.CMethodIterator` — `code/_global/CMemberLookupResults.CMethodIterator.cs`
+- `CanvasScaler.ScreenMatchMode` — `code/_global/CanvasScaler.ScreenMatchMode.cs`
+- `ChallengeResultModal` — `code/_global/ChallengeResultModal.cs`
+- `ChallengeResultModal.<>c__DisplayClass13_0` — `code/_global/ChallengeResultModal.<>c__DisplayClass13_0.cs`
+- `ChallengeResultModal.<UnloadChallengeReturnToMainMenu>d__13` — `code/_global/ChallengeResultModal.<UnloadChallengeReturnToMainMenu>d__13.cs`
+- `ChangeScreenFixturesCommand` — `code/_global/ChangeScreenFixturesCommand.cs`
+- `ChangeScreenFixturesCommand_Delay` — `code/_global/ChangeScreenFixturesCommand_Delay.cs`
+- `ChangeScreenMatchPreviewCommand` — `code/_global/ChangeScreenMatchPreviewCommand.cs`
+- `ChangeScreenPreMatchBoostCommand` — `code/_global/ChangeScreenPreMatchBoostCommand.cs`
+- `ChangeScreenResultsCommand` — `code/_global/ChangeScreenResultsCommand.cs`
+- `ChangeScreenResultsCommand_Delay` — `code/_global/ChangeScreenResultsCommand_Delay.cs`
+- `ChosenLeague.ChangeFixtureDayInfo` — `code/_global/ChosenLeague.ChangeFixtureDayInfo.cs`
+- `Club.PlayedFixtureDetails` — `code/_global/Club.PlayedFixtureDetails.cs`
+- `ClubResultsConcernData` — `code/_global/ClubResultsConcernData.cs`
+- `ClubSearchScreen.<getCombinedResults>d__44` — `code/_global/ClubSearchScreen.<getCombinedResults>d__44.cs`
+- `ClubSearchScreen.<getResults>d__45` — `code/_global/ClubSearchScreen.<getResults>d__45.cs`
+- `ConcernReasonClubResults` — `code/_global/ConcernReasonClubResults.cs`
+- `ConcernsTriggerClubResults` — `code/_global/ConcernsTriggerClubResults.cs`
+- `ConfiguredTaskAwaitable.ConfiguredTaskAwaiter<TResult>` — `code/_global/ConfiguredTaskAwaitable.ConfiguredTaskAwaiter<TResult>.cs`
+- `ConfiguredTaskAwaitable<TResult>` — `code/System.Runtime.CompilerServices/ConfiguredTaskAwaitable<TResult>.cs`
+- `ConnectionResult` — `code/Com.Google.Android.Gms.Common/ConnectionResult.cs`
+- `ConstCastResult` — `code/Microsoft.CSharp.RuntimeBinder.Semantics/ConstCastResult.cs`
+- `Constants.MatchOutcome` — `code/_global/Constants.MatchOutcome.cs`
+- `Constants.TacticChange` — `code/_global/Constants.TacticChange.cs`
+- `ContinentalComp.ContinentalFixtureDetails` — `code/_global/ContinentalComp.ContinentalFixtureDetails.cs`
+- `ContinentalComp.ContinentalResultsList` — `code/_global/ContinentalComp.ContinentalResultsList.cs`
+- `ContinentalFixtureHelper` — `code/_global/ContinentalFixtureHelper.cs`
+- `ContinuationResultTaskFromResultTask<TAntecedentResult` — `code/System.Threading.Tasks/ContinuationResultTaskFromResultTask<TAntecedentResult.cs`
+- `ContinuationResultTaskFromTask<TResult>` — `code/System.Threading.Tasks/ContinuationResultTaskFromTask<TResult>.cs`
+- `ContinuationTaskFromResultTask<TAntecedentResult>` — `code/System.Threading.Tasks/ContinuationTaskFromResultTask<TAntecedentResult>.cs`
+- `ConvertUtils.ConvertResult` — `code/_global/ConvertUtils.ConvertResult.cs`
+- `CullingResults` — `code/UnityEngine.Rendering/CullingResults.cs`
+- `CupFixtureHelper` — `code/_global/CupFixtureHelper.cs`
+- `CutScenesController.<CO_StartPostMatchDraw>d__30` — `code/_global/CutScenesController.<CO_StartPostMatchDraw>d__30.cs`
+- `CutScenesController.<CO_StartPostMatchWin>d__28` — `code/_global/CutScenesController.<CO_StartPostMatchWin>d__28.cs`
+- `DateTimeParse.MatchNumberDelegate` — `code/_global/DateTimeParse.MatchNumberDelegate.cs`
+- `DateTimeResult` — `code/System/DateTimeResult.cs`
+- … و433 غيرهم
+
+### الفريق واللاعبين (1323)
+
+- `AllowNullAttribute` — `code/System.Diagnostics.CodeAnalysis/AllowNullAttribute.cs`
+- `AssemblyCompanyAttribute` — `code/System.Reflection/AssemblyCompanyAttribute.cs`
+- `AssemblyConfigurationAttribute` — `code/System.Reflection/AssemblyConfigurationAttribute.cs`
+- `AssemblyCopyrightAttribute` — `code/System.Reflection/AssemblyCopyrightAttribute.cs`
+- `AssemblyDefaultAliasAttribute` — `code/System.Reflection/AssemblyDefaultAliasAttribute.cs`
+- `AssemblyDelaySignAttribute` — `code/System.Reflection/AssemblyDelaySignAttribute.cs`
+- `AssemblyDescriptionAttribute` — `code/System.Reflection/AssemblyDescriptionAttribute.cs`
+- `AssemblyFileVersionAttribute` — `code/System.Reflection/AssemblyFileVersionAttribute.cs`
+- `AssemblyInformationalVersionAttribute` — `code/System.Reflection/AssemblyInformationalVersionAttribute.cs`
+- `AssemblyKeyFileAttribute` — `code/System.Reflection/AssemblyKeyFileAttribute.cs`
+- `AssemblyProductAttribute` — `code/System.Reflection/AssemblyProductAttribute.cs`
+- `AssemblyTitleAttribute` — `code/System.Reflection/AssemblyTitleAttribute.cs`
+- `AssemblyTrademarkAttribute` — `code/System.Reflection/AssemblyTrademarkAttribute.cs`
+- `AssetFileNameExtensionAttribute` — `code/UnityEngine/AssetFileNameExtensionAttribute.cs`
+- `AsyncStateMachineAttribute` — `code/System.Runtime.CompilerServices/AsyncStateMachineAttribute.cs`
+- `AttrPlayerStruct` — `code/_global/AttrPlayerStruct.cs`
+- `Attribute` — `code/System/Attribute.cs`
+- `AttributeCollection` — `code/System.ComponentModel/AttributeCollection.cs`
+- `AttributeCollection.AttributeEntry` — `code/_global/AttributeCollection.AttributeEntry.cs`
+- `AttributeDiscreteValue` — `code/_global/AttributeDiscreteValue.cs`
+- `AttributeHelperEngine` — `code/UnityEngine/AttributeHelperEngine.cs`
+- `AttributeMatchState` — `code/System.Xml.Schema/AttributeMatchState.cs`
+- `AttributePSVIInfo` — `code/System.Xml/AttributePSVIInfo.cs`
+- `AttributeProperties` — `code/System.Xml/AttributeProperties.cs`
+- `AttributeProviderAttribute` — `code/System.ComponentModel/AttributeProviderAttribute.cs`
+- `AttributeQuery` — `code/MS.Internal.Xml.XPath/AttributeQuery.cs`
+- `AttributeTargets` — `code/System/AttributeTargets.cs`
+- `AttributeUsageAttribute` — `code/System/AttributeUsageAttribute.cs`
+- `Attributes` — `code/_global/Attributes.cs`
+- `Attributes.<>c` — `code/_global/Attributes.<>c.cs`
+- `Attributes.<>c__DisplayClass29_0` — `code/_global/Attributes.<>c__DisplayClass29_0.cs`
+- `Attributes.<>c__DisplayClass45_0` — `code/_global/Attributes.<>c__DisplayClass45_0.cs`
+- `AttributesFunctions` — `code/_global/AttributesFunctions.cs`
+- `AutoIncrementAttribute` — `code/SQLite4Unity3d/AutoIncrementAttribute.cs`
+- `AverageClubSquadStatusConfig` — `code/_global/AverageClubSquadStatusConfig.cs`
+- `AxisStatePropertyAttribute` — `code/Cinemachine/AxisStatePropertyAttribute.cs`
+- `BestPlayer` — `code/_global/BestPlayer.cs`
+- `BestPlayerDictionary` — `code/_global/BestPlayerDictionary.cs`
+- `BigPlayers` — `code/_global/BigPlayers.cs`
+- `BigPlayers.<>c` — `code/_global/BigPlayers.<>c.cs`
+- `BrowsableAttribute` — `code/System.ComponentModel/BrowsableAttribute.cs`
+- `Builder.OnMultiplayerInvitationEventCallback` — `code/_global/Builder.OnMultiplayerInvitationEventCallback.cs`
+- `CLSCompliantAttribute` — `code/System/CLSCompliantAttribute.cs`
+- `CachedAttributeGetter<T>` — `code/Newtonsoft.Json.Serialization/CachedAttributeGetter<T>.cs`
+- `CallerMemberNameAttribute` — `code/System.Runtime.CompilerServices/CallerMemberNameAttribute.cs`
+- `CanvasAttribute` — `code/ChartAndGraph/CanvasAttribute.cs`
+- `ChallengeCutScenePlayerCreator` — `code/_global/ChallengeCutScenePlayerCreator.cs`
+- `ChangeScreenSquadNumbersCommand` — `code/_global/ChangeScreenSquadNumbersCommand.cs`
+- `ChartFillerEditorAttribute` — `code/ChartAndGraph/ChartFillerEditorAttribute.cs`
+- `CheckConstraintsFlags` — `code/Microsoft.CSharp.RuntimeBinder.Semantics/CheckConstraintsFlags.cs`
+- `ChildForeignKeyConstraintEnumerator` — `code/System.Data/ChildForeignKeyConstraintEnumerator.cs`
+- `ChosenLeague.ClubValue` — `code/_global/ChosenLeague.ClubValue.cs`
+- `CinemachineBlendDefinitionPropertyAttribute` — `code/Cinemachine/CinemachineBlendDefinitionPropertyAttribute.cs`
+- `CinemachineEmbeddedAssetPropertyAttribute` — `code/Cinemachine/CinemachineEmbeddedAssetPropertyAttribute.cs`
+- `CinemachineImpulseChannelPropertyAttribute` — `code/Cinemachine/CinemachineImpulseChannelPropertyAttribute.cs`
+- `CinemachineImpulseDefinitionPropertyAttribute` — `code/Cinemachine/CinemachineImpulseDefinitionPropertyAttribute.cs`
+- `CinemachineImpulseEnvelopePropertyAttribute` — `code/Cinemachine/CinemachineImpulseEnvelopePropertyAttribute.cs`
+- `ClassInterfaceAttribute` — `code/System.Runtime.InteropServices/ClassInterfaceAttribute.cs`
+- `Club` — `code/_global/Club.cs`
+- `Club.<>c` — `code/_global/Club.<>c.cs`
+- … و1263 غيرهم
+
+### السوق والانتقالات (142)
+
+- `AndroidAgent` — `code/_global/AndroidAgent.cs`
+- `BidRec` — `code/_global/BidRec.cs`
+- `BidStackData` — `code/_global/BidStackData.cs`
+- `BidStackResonse` — `code/_global/BidStackResonse.cs`
+- `BidStackSize` — `code/_global/BidStackSize.cs`
+- `BidTbl` — `code/_global/BidTbl.cs`
+- `BidiCategory` — `code/System.Globalization/BidiCategory.cs`
+- `BidirectionalDictionary<TFirst` — `code/Newtonsoft.Json.Utilities/BidirectionalDictionary<TFirst.cs`
+- `ClubTransfersScreen` — `code/_global/ClubTransfersScreen.cs`
+- `ClubTransfersScreen.<>c__DisplayClass16_0` — `code/_global/ClubTransfersScreen.<>c__DisplayClass16_0.cs`
+- `ClubTransfersScreen.<>c__DisplayClass17_0` — `code/_global/ClubTransfersScreen.<>c__DisplayClass17_0.cs`
+- `ClubTransfersScreen.ClubTransfersTabs` — `code/_global/ClubTransfersScreen.ClubTransfersTabs.cs`
+- `ConcernReasonContractWage` — `code/_global/ConcernReasonContractWage.cs`
+- `ConcernReasonContractWagePromiseBroken` — `code/_global/ConcernReasonContractWagePromiseBroken.cs`
+- `ConcernReasonTransferListedSquadStatus` — `code/_global/ConcernReasonTransferListedSquadStatus.cs`
+- `ConcernReasonTransferRequestPromiseBroken` — `code/_global/ConcernReasonTransferRequestPromiseBroken.cs`
+- `ConcernsContractWageLogRec` — `code/_global/ConcernsContractWageLogRec.cs`
+- `ConcernsContractWageLogTbl` — `code/_global/ConcernsContractWageLogTbl.cs`
+- `ConcernsTriggerContractWage` — `code/_global/ConcernsTriggerContractWage.cs`
+- `ES2UserType_ConcernsTriggerContractWage` — `code/_global/ES2UserType_ConcernsTriggerContractWage.cs`
+- `ES2UserType_LoanBid` — `code/_global/ES2UserType_LoanBid.cs`
+- `ES2UserType_PendingTransfer` — `code/_global/ES2UserType_PendingTransfer.cs`
+- `ES2UserType_PlayerConcernContractWage` — `code/_global/ES2UserType_PlayerConcernContractWage.cs`
+- `ES2UserType_PromiseContractWage` — `code/_global/ES2UserType_PromiseContractWage.cs`
+- `ES2UserType_PromiseTransferRequest` — `code/_global/ES2UserType_PromiseTransferRequest.cs`
+- `ES2UserType_Transfer` — `code/_global/ES2UserType_Transfer.cs`
+- `ES2UserType_TransferBid` — `code/_global/ES2UserType_TransferBid.cs`
+- `ES2UserType_Transfers` — `code/_global/ES2UserType_Transfers.cs`
+- `FreeAgent` — `code/_global/FreeAgent.cs`
+- `FreeAgentLogRec` — `code/_global/FreeAgentLogRec.cs`
+- `FreeAgentLogTbl` — `code/_global/FreeAgentLogTbl.cs`
+- `FreeAgentManager` — `code/_global/FreeAgentManager.cs`
+- `FreeAgentRec` — `code/_global/FreeAgentRec.cs`
+- `FreeAgentSignedRec` — `code/_global/FreeAgentSignedRec.cs`
+- `FreeAgentTbl` — `code/_global/FreeAgentTbl.cs`
+- `IronSourceIAgent` — `code/_global/IronSourceIAgent.cs`
+- `LimitedTimeShopOfferModal` — `code/_global/LimitedTimeShopOfferModal.cs`
+- `LimitedTimeShopOfferModal.<>c` — `code/_global/LimitedTimeShopOfferModal.<>c.cs`
+- `LoanBid` — `code/_global/LoanBid.cs`
+- `LoanManager` — `code/_global/LoanManager.cs`
+- `LoanProfile` — `code/_global/LoanProfile.cs`
+- `LoanProfileRec` — `code/_global/LoanProfileRec.cs`
+- `LoanProfileTbl` — `code/_global/LoanProfileTbl.cs`
+- `LoanSearch` — `code/_global/LoanSearch.cs`
+- `MatchBillboardController.<EndBidStackSession>d__55` — `code/_global/MatchBillboardController.<EndBidStackSession>d__55.cs`
+- `MatchBillboardController.<StartBidStackSession>d__53` — `code/_global/MatchBillboardController.<StartBidStackSession>d__53.cs`
+- `ObiDistanceConstraintsBatch` — `code/Obi/ObiDistanceConstraintsBatch.cs`
+- `ObiDistanceConstraintsData` — `code/Obi/ObiDistanceConstraintsData.cs`
+- `ObiDistanceField` — `code/Obi/ObiDistanceField.cs`
+- `ObiDistanceField.<Generate>d__16` — `code/_global/ObiDistanceField.<Generate>d__16.cs`
+- `ObiDistanceFieldContainer` — `code/Obi/ObiDistanceFieldContainer.cs`
+- `ObiDistanceFieldHandle` — `code/Obi/ObiDistanceFieldHandle.cs`
+- `ObiDistanceFieldRenderer` — `code/Obi/ObiDistanceFieldRenderer.cs`
+- `ObiDistanceFieldRenderer.Axis` — `code/_global/ObiDistanceFieldRenderer.Axis.cs`
+- `ObiDistanceFieldShapeTracker` — `code/Obi/ObiDistanceFieldShapeTracker.cs`
+- `OfferWallPlacement` — `code/_global/OfferWallPlacement.cs`
+- `PendingTransfer` — `code/_global/PendingTransfer.cs`
+- `PendingTransferList` — `code/_global/PendingTransferList.cs`
+- `PlayerConcernContractWage` — `code/_global/PlayerConcernContractWage.cs`
+- `PlayerContractWageConcernChangeDebug` — `code/_global/PlayerContractWageConcernChangeDebug.cs`
+- … و82 غيرهم
+
+### المالية والإدارة (120)
+
+- `Billboard` — `code/_global/Billboard.cs`
+- `Billboard.Axis` — `code/_global/Billboard.Axis.cs`
+- `BillboardText` — `code/_global/BillboardText.cs`
+- `Billboard_Trees` — `code/_global/Billboard_Trees.cs`
+- `BoardScreen` — `code/_global/BoardScreen.cs`
+- `BoardScreen.<>c__DisplayClass35_0` — `code/_global/BoardScreen.<>c__DisplayClass35_0.cs`
+- `BoardScreen.<>c__DisplayClass35_1` — `code/_global/BoardScreen.<>c__DisplayClass35_1.cs`
+- `BoardScreen.TabView` — `code/_global/BoardScreen.TabView.cs`
+- `BudgetMessageData` — `code/_global/BudgetMessageData.cs`
+- `CamFacingBillboard` — `code/_global/CamFacingBillboard.cs`
+- `CamFacingBillboard.Axis` — `code/_global/CamFacingBillboard.Axis.cs`
+- `CinemachineStoryboard` — `code/Cinemachine/CinemachineStoryboard.cs`
+- `CinemachineStoryboard.CanvasInfo` — `code/_global/CinemachineStoryboard.CanvasInfo.cs`
+- `CinemachineStoryboard.FillStrategy` — `code/_global/CinemachineStoryboard.FillStrategy.cs`
+- `ClubConfidence` — `code/_global/ClubConfidence.cs`
+- `ClubConfidence.<>c` — `code/_global/ClubConfidence.<>c.cs`
+- `ClubConfidenceConstants` — `code/_global/ClubConfidenceConstants.cs`
+- `ClubConfidenceConstants.ConfidenceHighlight` — `code/_global/ClubConfidenceConstants.ConfidenceHighlight.cs`
+- `CombineStadium` — `code/_global/CombineStadium.cs`
+- `ConfidenceFactor` — `code/Mono.Math.Prime/ConfidenceFactor.cs`
+- `CrashSubmit.<UploadTicketFile>d__8` — `code/_global/CrashSubmit.<UploadTicketFile>d__8.cs`
+- `CrashSubmitSilent.<UploadTicketFile>d__8` — `code/_global/CrashSubmitSilent.<UploadTicketFile>d__8.cs`
+- `DebugConfidenceData` — `code/_global/DebugConfidenceData.cs`
+- `ES2UserType_ClubConfidence` — `code/_global/ES2UserType_ClubConfidence.cs`
+- `ES2UserType_DebugConfidenceData` — `code/_global/ES2UserType_DebugConfidenceData.cs`
+- `ES2UserType_LeagueFinances` — `code/_global/ES2UserType_LeagueFinances.cs`
+- `ES2UserType_Sponsor` — `code/_global/ES2UserType_Sponsor.cs`
+- `ES2UserType_StadiumData` — `code/_global/ES2UserType_StadiumData.cs`
+- `ES2UserType_StadiumPiece` — `code/_global/ES2UserType_StadiumPiece.cs`
+- `FinanceConfig` — `code/_global/FinanceConfig.cs`
+- `FinanceGraphs` — `code/_global/FinanceGraphs.cs`
+- `FinanceOverview` — `code/_global/FinanceOverview.cs`
+- `FinanceOverview.<>c` — `code/_global/FinanceOverview.<>c.cs`
+- `FinanceOverview.Tabs` — `code/_global/FinanceOverview.Tabs.cs`
+- `FinanceReports` — `code/_global/FinanceReports.cs`
+- `FinanceReports.<>c` — `code/_global/FinanceReports.<>c.cs`
+- `FinanceScreen` — `code/_global/FinanceScreen.cs`
+- `FinanceScreen.<>c` — `code/_global/FinanceScreen.<>c.cs`
+- `FinanceScreen.FinanceTabs` — `code/_global/FinanceScreen.FinanceTabs.cs`
+- `HelpSupportTicketView` — `code/_global/HelpSupportTicketView.cs`
+- `HelpSupportTicketView.<>c` — `code/_global/HelpSupportTicketView.<>c.cs`
+- `ILeaderboard` — `code/UnityEngine.SocialPlatforms/ILeaderboard.cs`
+- `ISponsor` — `code/System.Runtime.Remoting.Lifetime/ISponsor.cs`
+- `Leaderboard` — `code/UnityEngine.SocialPlatforms.Impl/Leaderboard.cs`
+- `Leaderboard` — `code/GooglePlayGames.Native.Cwrapper/Leaderboard.cs`
+- `LeaderboardCollection` — `code/GooglePlayGames.BasicApi/LeaderboardCollection.cs`
+- `LeaderboardManager` — `code/GooglePlayGames.Native.PInvoke/LeaderboardManager.cs`
+- `LeaderboardManager` — `code/GooglePlayGames.Native.Cwrapper/LeaderboardManager.cs`
+- `LeaderboardManager.<>c__DisplayClass12_0` — `code/_global/LeaderboardManager.<>c__DisplayClass12_0.cs`
+- `LeaderboardManager.<>c__DisplayClass7_0` — `code/_global/LeaderboardManager.<>c__DisplayClass7_0.cs`
+- `LeaderboardManager.<>c__DisplayClass9_0` — `code/_global/LeaderboardManager.<>c__DisplayClass9_0.cs`
+- `LeaderboardManager.FetchAllCallback` — `code/_global/LeaderboardManager.FetchAllCallback.cs`
+- `LeaderboardManager.FetchAllScoreSummariesCallback` — `code/_global/LeaderboardManager.FetchAllScoreSummariesCallback.cs`
+- `LeaderboardManager.FetchCallback` — `code/_global/LeaderboardManager.FetchCallback.cs`
+- `LeaderboardManager.FetchScorePageCallback` — `code/_global/LeaderboardManager.FetchScorePageCallback.cs`
+- `LeaderboardManager.FetchScoreSummaryCallback` — `code/_global/LeaderboardManager.FetchScoreSummaryCallback.cs`
+- `LeaderboardManager.ShowAllUICallback` — `code/_global/LeaderboardManager.ShowAllUICallback.cs`
+- `LeaderboardManager.ShowUICallback` — `code/_global/LeaderboardManager.ShowUICallback.cs`
+- `LeaderboardScoreData` — `code/GooglePlayGames.BasicApi/LeaderboardScoreData.cs`
+- `LeaderboardStart` — `code/GooglePlayGames.BasicApi/LeaderboardStart.cs`
+- … و60 غيرهم
+
+### البيانات والحفظ (1110)
+
+- `AbstractChartData` — `code/ChartAndGraph/AbstractChartData.cs`
+- `AbstractChartData.<>c__DisplayClass2_0` — `code/_global/AbstractChartData.<>c__DisplayClass2_0.cs`
+- `AbstractChartData.<>c__DisplayClass3_0` — `code/_global/AbstractChartData.<>c__DisplayClass3_0.cs`
+- `AbstractChartData.<>c__DisplayClass4_0` — `code/_global/AbstractChartData.<>c__DisplayClass4_0.cs`
+- `AbstractChartData.Slider` — `code/_global/AbstractChartData.Slider.cs`
+- `AbstractEventData` — `code/UnityEngine.EventSystems/AbstractEventData.cs`
+- `AjaxRequest.DataTitles` — `code/_global/AjaxRequest.DataTitles.cs`
+- `AjaxRequestDupe.DataTitles` — `code/_global/AjaxRequestDupe.DataTitles.cs`
+- `AnimRecorder` — `code/_global/AnimRecorder.cs`
+- `AppleInAppPurchaseReceipt` — `code/UnityEngine.Purchasing.Security/AppleInAppPurchaseReceipt.cs`
+- `AppleReceipt` — `code/UnityEngine.Purchasing.Security/AppleReceipt.cs`
+- `AppleReceiptParser` — `code/UnityEngine.Purchasing.Security/AppleReceiptParser.cs`
+- `AsnEncodedData` — `code/System.Security.Cryptography/AsnEncodedData.cs`
+- `AvailableTrackingData` — `code/UnityEngine.XR/AvailableTrackingData.cs`
+- `AxisBase.TextData` — `code/_global/AxisBase.TextData.cs`
+- `AxisEventData` — `code/UnityEngine.EventSystems/AxisEventData.cs`
+- `AxisState.Recentering` — `code/_global/AxisState.Recentering.cs`
+- `BRECORD` — `code/System/BRECORD.cs`
+- `BarData` — `code/ChartAndGraph/BarData.cs`
+- `BarData.<>c` — `code/_global/BarData.<>c.cs`
+- `BarData.CategoryData` — `code/_global/BarData.CategoryData.cs`
+- `BarData.DataEntry` — `code/_global/BarData.DataEntry.cs`
+- `BaseEventData` — `code/UnityEngine.EventSystems/BaseEventData.cs`
+- `BaseScrollableCategoryData` — `code/ChartAndGraph/BaseScrollableCategoryData.cs`
+- `BaseTableQuery` — `code/SQLite4Unity3d/BaseTableQuery.cs`
+- `BaseTableQuery.Ordering` — `code/_global/BaseTableQuery.Ordering.cs`
+- `BestTeamAwardRec` — `code/_global/BestTeamAwardRec.cs`
+- `BestTeamAwardTbl` — `code/_global/BestTeamAwardTbl.cs`
+- `BestTeamAwardTbl.<>c__DisplayClass4_0` — `code/_global/BestTeamAwardTbl.<>c__DisplayClass4_0.cs`
+- `BestTeamAwardTbl.<>c__DisplayClass5_0` — `code/_global/BestTeamAwardTbl.<>c__DisplayClass5_0.cs`
+- `BidRec` — `code/_global/BidRec.cs`
+- `BidStackData` — `code/_global/BidStackData.cs`
+- `BidTbl` — `code/_global/BidTbl.cs`
+- `BidirectionalDictionary<TFirst` — `code/Newtonsoft.Json.Utilities/BidirectionalDictionary<TFirst.cs`
+- `BinaryNode.DataTypePrecedence` — `code/_global/BinaryNode.DataTypePrecedence.cs`
+- `BootConfigData` — `code/UnityEngine/BootConfigData.cs`
+- `BudgetMessageData` — `code/_global/BudgetMessageData.cs`
+- `CFNetwork.GetProxyData` — `code/_global/CFNetwork.GetProxyData.cs`
+- `CalendarData` — `code/System.Globalization/CalendarData.cs`
+- `CalendricalCalculationsHelper.CorrectionAlgorithm` — `code/_global/CalendricalCalculationsHelper.CorrectionAlgorithm.cs`
+- `CalendricalCalculationsHelper.EphemerisCorrectionAlgorithmMap` — `code/_global/CalendricalCalculationsHelper.EphemerisCorrectionAlgorithmMap.cs`
+- `CallContextRemotingData` — `code/System.Runtime.Remoting.Messaging/CallContextRemotingData.cs`
+- `CallContextSecurityData` — `code/System.Runtime.Remoting.Messaging/CallContextSecurityData.cs`
+- `CameraData` — `code/UnityEngine.Rendering.Universal/CameraData.cs`
+- `CandleChartData` — `code/ChartAndGraph/CandleChartData.cs`
+- `CandleChartData.<>c` — `code/_global/CandleChartData.<>c.cs`
+- `CandleChartData.CandleComparer` — `code/_global/CandleChartData.CandleComparer.cs`
+- `CandleChartData.CandleSettings` — `code/_global/CandleChartData.CandleSettings.cs`
+- `CandleChartData.CandleValue` — `code/_global/CandleChartData.CandleValue.cs`
+- `CandleChartData.CategoryData` — `code/_global/CandleChartData.CategoryData.cs`
+- `CandleChartData.SerializedCategory` — `code/_global/CandleChartData.SerializedCategory.cs`
+- `CandleChartData.Slider` — `code/_global/CandleChartData.Slider.cs`
+- `CapsuleDirection2D` — `code/UnityEngine/CapsuleDirection2D.cs`
+- `CaptureCollection` — `code/System.Text.RegularExpressions/CaptureCollection.cs`
+- `CareerItemRec` — `code/_global/CareerItemRec.cs`
+- `CareerItemTbl` — `code/_global/CareerItemTbl.cs`
+- `CareerItemTbl.<>c__DisplayClass3_0` — `code/_global/CareerItemTbl.<>c__DisplayClass3_0.cs`
+- `ChallengeData` — `code/_global/ChallengeData.cs`
+- `ChannelData` — `code/System.Runtime.Remoting/ChannelData.cs`
+- `ChartDataColumn` — `code/ChartAndGraph.DataSource/ChartDataColumn.cs`
+- … و1050 غيرهم
+
+### الواجهة والترجمة (687)
+
+- `ASDF.<Build>d__3` — `code/_global/ASDF.<Build>d__3.cs`
+- `AchievementManager.ShowAllUICallback` — `code/_global/AchievementManager.ShowAllUICallback.cs`
+- `AddInstruction.AddUInt16` — `code/_global/AddInstruction.AddUInt16.cs`
+- `AddInstruction.AddUInt32` — `code/_global/AddInstruction.AddUInt32.cs`
+- `AddInstruction.AddUInt64` — `code/_global/AddInstruction.AddUInt64.cs`
+- `AddOvfInstruction.AddOvfUInt16` — `code/_global/AddOvfInstruction.AddOvfUInt16.cs`
+- `AddOvfInstruction.AddOvfUInt32` — `code/_global/AddOvfInstruction.AddOvfUInt32.cs`
+- `AddOvfInstruction.AddOvfUInt64` — `code/_global/AddOvfInstruction.AddOvfUInt64.cs`
+- `AndInstruction.AndUInt16` — `code/_global/AndInstruction.AndUInt16.cs`
+- `AndInstruction.AndUInt32` — `code/_global/AndInstruction.AndUInt32.cs`
+- `AndInstruction.AndUInt64` — `code/_global/AndInstruction.AndUInt64.cs`
+- `AndroidChinaBuild` — `code/_global/AndroidChinaBuild.cs`
+- `AppContextSwitches` — `code/System/AppContextSwitches.cs`
+- `ApplicationQuit` — `code/RootMotion.Demos/ApplicationQuit.cs`
+- `Arabic_TMPro_3D` — `code/_global/Arabic_TMPro_3D.cs`
+- `Arabic_TMPro_UI` — `code/_global/Arabic_TMPro_UI.cs`
+- `Arabic_TextMesh` — `code/_global/Arabic_TextMesh.cs`
+- `Arabic_UGUI` — `code/_global/Arabic_UGUI.cs`
+- `Arabic_UGUI_InputField` — `code/_global/Arabic_UGUI_InputField.cs`
+- `ArrayBuilder<T>` — `code/System.Collections.Generic/ArrayBuilder<T>.cs`
+- `ArrayBuilderExtensions` — `code/System.Linq.Expressions/ArrayBuilderExtensions.cs`
+- `AssemblyBuilder` — `code/System.Reflection.Emit/AssemblyBuilder.cs`
+- `AssignLocalInstruction` — `code/System.Linq.Expressions.Interpreter/AssignLocalInstruction.cs`
+- `AsyncMethodBuilderCore` — `code/System.Runtime.CompilerServices/AsyncMethodBuilderCore.cs`
+- `AsyncMethodBuilderCore.<>c` — `code/_global/AsyncMethodBuilderCore.<>c.cs`
+- `AsyncMethodBuilderCore.<>c__DisplayClass4_0` — `code/_global/AsyncMethodBuilderCore.<>c__DisplayClass4_0.cs`
+- `AsyncMethodBuilderCore.ContinuationWrapper` — `code/_global/AsyncMethodBuilderCore.ContinuationWrapper.cs`
+- `AsyncMethodBuilderCore.MoveNextRunner` — `code/_global/AsyncMethodBuilderCore.MoveNextRunner.cs`
+- `AsyncTaskMethodBuilder` — `code/System.Runtime.CompilerServices/AsyncTaskMethodBuilder.cs`
+- `AsyncTaskMethodBuilder<TResult>` — `code/System.Runtime.CompilerServices/AsyncTaskMethodBuilder<TResult>.cs`
+- `AsyncVoidMethodBuilder` — `code/System.Runtime.CompilerServices/AsyncVoidMethodBuilder.cs`
+- `AxisBase.TextData` — `code/_global/AxisBase.TextData.cs`
+- `BatchCullingContext` — `code/UnityEngine.Rendering/BatchCullingContext.cs`
+- `BillboardText` — `code/_global/BillboardText.cs`
+- `BindingContext` — `code/Microsoft.CSharp.RuntimeBinder.Semantics/BindingContext.cs`
+- `BindingRestrictions.TestBuilder` — `code/_global/BindingRestrictions.TestBuilder.cs`
+- `BindingRestrictions.TestBuilder.AndNode` — `code/_global/BindingRestrictions.TestBuilder.AndNode.cs`
+- `BuildType` — `code/_global/BuildType.cs`
+- `Builder` — `code/GooglePlayGames.Native.Cwrapper/Builder.cs`
+- `Builder.OnAuthActionFinishedCallback` — `code/_global/Builder.OnAuthActionFinishedCallback.cs`
+- `Builder.OnAuthActionStartedCallback` — `code/_global/Builder.OnAuthActionStartedCallback.cs`
+- `Builder.OnLogCallback` — `code/_global/Builder.OnLogCallback.cs`
+- `Builder.OnMultiplayerInvitationEventCallback` — `code/_global/Builder.OnMultiplayerInvitationEventCallback.cs`
+- `Builder.OnQuestCompletedCallback` — `code/_global/Builder.OnQuestCompletedCallback.cs`
+- `Builder.OnTurnBasedMatchEventCallback` — `code/_global/Builder.OnTurnBasedMatchEventCallback.cs`
+- `BuiltinRenderTextureType` — `code/UnityEngine.Rendering/BuiltinRenderTextureType.cs`
+- `BuiltinRuntimeReflectionSystem` — `code/UnityEngine.Experimental.Rendering/BuiltinRuntimeReflectionSystem.cs`
+- `BuiltinShaderDefine` — `code/UnityEngine.Rendering/BuiltinShaderDefine.cs`
+- `CFStreamClientContext` — `code/Mono.Net/CFStreamClientContext.cs`
+- `CallContext` — `code/System.Runtime.Remoting.Messaging/CallContext.cs`
+- `CallContextRemotingData` — `code/System.Runtime.Remoting.Messaging/CallContextRemotingData.cs`
+- `CallContextSecurityData` — `code/System.Runtime.Remoting.Messaging/CallContextSecurityData.cs`
+- `Callbacks.ShowUICallbackInternal` — `code/_global/Callbacks.ShowUICallbackInternal.cs`
+- `ChartItemTextBlend` — `code/ChartAndGraph/ChartItemTextBlend.cs`
+- `ChartText` — `code/_global/ChartText.cs`
+- `CinemachineDebug.OnGUIDelegate` — `code/_global/CinemachineDebug.OnGUIDelegate.cs`
+- `CipherSuiteCode` — `code/Mono.Security.Interface/CipherSuiteCode.cs`
+- `ClientContextReplySink` — `code/System.Runtime.Remoting.Messaging/ClientContextReplySink.cs`
+- `ClientContextTerminatorSink` — `code/System.Runtime.Remoting.Messaging/ClientContextTerminatorSink.cs`
+- `ClubSearchScreen.<QuickSearch>d__43` — `code/_global/ClubSearchScreen.<QuickSearch>d__43.cs`
+- … و627 غيرهم
+
+### الإعلانات والدفع (1038)
+
+- `ADP` — `code/System.Data.Common/ADP.cs`
+- `AbstractPurchasingModule` — `code/UnityEngine.Purchasing.Extension/AbstractPurchasingModule.cs`
+- `AdGlobalSettingsContainer` — `code/_global/AdGlobalSettingsContainer.cs`
+- `AdGlobalSettingsOBJ` — `code/_global/AdGlobalSettingsOBJ.cs`
+- `AdGlobalSettingsOBJDesktop` — `code/_global/AdGlobalSettingsOBJDesktop.cs`
+- `AddComponentMenu` — `code/UnityEngine/AddComponentMenu.cs`
+- `AddInstruction` — `code/System.Linq.Expressions.Interpreter/AddInstruction.cs`
+- `AddInstruction.AddDouble` — `code/_global/AddInstruction.AddDouble.cs`
+- `AddInstruction.AddInt16` — `code/_global/AddInstruction.AddInt16.cs`
+- `AddInstruction.AddInt32` — `code/_global/AddInstruction.AddInt32.cs`
+- `AddInstruction.AddInt64` — `code/_global/AddInstruction.AddInt64.cs`
+- `AddInstruction.AddSingle` — `code/_global/AddInstruction.AddSingle.cs`
+- `AddInstruction.AddUInt16` — `code/_global/AddInstruction.AddUInt16.cs`
+- `AddInstruction.AddUInt32` — `code/_global/AddInstruction.AddUInt32.cs`
+- `AddInstruction.AddUInt64` — `code/_global/AddInstruction.AddUInt64.cs`
+- `AddOvfInstruction` — `code/System.Linq.Expressions.Interpreter/AddOvfInstruction.cs`
+- `AddOvfInstruction.AddOvfInt16` — `code/_global/AddOvfInstruction.AddOvfInt16.cs`
+- `AddOvfInstruction.AddOvfInt32` — `code/_global/AddOvfInstruction.AddOvfInt32.cs`
+- `AddOvfInstruction.AddOvfInt64` — `code/_global/AddOvfInstruction.AddOvfInt64.cs`
+- `AddOvfInstruction.AddOvfUInt16` — `code/_global/AddOvfInstruction.AddOvfUInt16.cs`
+- `AddOvfInstruction.AddOvfUInt32` — `code/_global/AddOvfInstruction.AddOvfUInt32.cs`
+- `AddOvfInstruction.AddOvfUInt64` — `code/_global/AddOvfInstruction.AddOvfUInt64.cs`
+- `AddingNewEventArgs` — `code/System.ComponentModel/AddingNewEventArgs.cs`
+- `AddingNewEventHandler` — `code/System.ComponentModel/AddingNewEventHandler.cs`
+- `AdditionalCanvasShaderChannels` — `code/UnityEngine/AdditionalCanvasShaderChannels.cs`
+- `AdditionalLightsShadowCasterPass` — `code/UnityEngine.Rendering.Universal.Internal/AdditionalLightsShadowCasterPass.cs`
+- `AdditionalLightsShadowCasterPass.AdditionalShadowsConstantBuffer` — `code/_global/AdditionalLightsShadowCasterPass.AdditionalShadowsConstantBuffer.cs`
+- `AdditionalUserInfo` — `code/Firebase.Auth/AdditionalUserInfo.cs`
+- `AddressFamily` — `code/System.Net.Sockets/AddressFamily.cs`
+- `AdsController` — `code/_global/AdsController.cs`
+- `AdsIPC` — `code/UnityEngine.Purchasing/AdsIPC.cs`
+- `AdvertisingResult` — `code/GooglePlayGames.BasicApi.Nearby/AdvertisingResult.cs`
+- `Analytics` — `code/UnityEngine.Analytics/Analytics.cs`
+- `Analytics.UserInfo` — `code/_global/Analytics.UserInfo.cs`
+- `AnalyticsReporter` — `code/UnityEngine.Purchasing/AnalyticsReporter.cs`
+- `AnalyticsResult` — `code/UnityEngine.Analytics/AnalyticsResult.cs`
+- `AnalyticsSessionInfo` — `code/UnityEngine.Analytics/AnalyticsSessionInfo.cs`
+- `AnalyticsSessionInfo.IdentityTokenChanged` — `code/_global/AnalyticsSessionInfo.IdentityTokenChanged.cs`
+- `AnalyticsSessionInfo.SessionStateChanged` — `code/_global/AnalyticsSessionInfo.SessionStateChanged.cs`
+- `AnalyticsSessionState` — `code/UnityEngine.Analytics/AnalyticsSessionState.cs`
+- `AnimationPlayableAsset.AnimationPlayableAssetUpgrade` — `code/_global/AnimationPlayableAsset.AnimationPlayableAssetUpgrade.cs`
+- `AnimationTrack.AnimationTrackUpgrade` — `code/_global/AnimationTrack.AnimationTrackUpgrade.cs`
+- `AppDomainUnloadedException` — `code/System/AppDomainUnloadedException.cs`
+- `AppleInAppPurchaseReceipt` — `code/UnityEngine.Purchasing.Security/AppleInAppPurchaseReceipt.cs`
+- `Application.AdvertisingIdentifierCallback` — `code/_global/Application.AdvertisingIdentifierCallback.cs`
+- `ArrayList.ReadOnlyArrayList` — `code/_global/ArrayList.ReadOnlyArrayList.cs`
+- `ArrayList.ReadOnlyList` — `code/_global/ArrayList.ReadOnlyList.cs`
+- `AssemblyLoadEventArgs` — `code/System/AssemblyLoadEventArgs.cs`
+- `AssemblyLoadEventHandler` — `code/System/AssemblyLoadEventHandler.cs`
+- `AssemblyTrademarkAttribute` — `code/System.Reflection/AssemblyTrademarkAttribute.cs`
+- `AsyncProtocolRequest.<InnerRead>d__25` — `code/_global/AsyncProtocolRequest.<InnerRead>d__25.cs`
+- `AsyncReadOrWriteRequest` — `code/Mono.Net.Security/AsyncReadOrWriteRequest.cs`
+- `AsyncReadRequest` — `code/Mono.Net.Security/AsyncReadRequest.cs`
+- `AudioClip.PCMReaderCallback` — `code/_global/AudioClip.PCMReaderCallback.cs`
+- `AudioController.<FadeOut>d__21` — `code/_global/AudioController.<FadeOut>d__21.cs`
+- `AuthenticationHeaderValue` — `code/System.Net.Http.Headers/AuthenticationHeaderValue.cs`
+- `AverageClubSquadStatusConfig` — `code/_global/AverageClubSquadStatusConfig.cs`
+- `BadFoulCutSceneController` — `code/_global/BadFoulCutSceneController.cs`
+- `BadImageFormatException` — `code/System/BadImageFormatException.cs`
+- `BillingClientResponseEnum` — `code/UnityEngine.Purchasing.Models/BillingClientResponseEnum.cs`
+- … و978 غيرهم
+
+## الأنواع حسب مساحة الأسماء
+
+- (global): 5674
+- UnityEngine: 387
+- System: 324
+- System.Xml.Schema: 253
+- UnityEngine.Rendering: 194
+- Obi: 188
+- System.Xml: 176
+- UnityEngine.Purchasing: 150
+- Microsoft.CSharp.RuntimeBinder.Semantics: 142
+- System.Data: 127
+- ChartAndGraph: 126
+- System.Linq.Expressions.Interpreter: 125
+- System.Linq.Expressions: 116
+- System.Security.Cryptography: 109
+- TMPro: 107
+- System.Net: 101
+- System.ComponentModel: 96
+- System.Reflection: 90
+- RootMotion.FinalIK: 88
+- UnityEngine.Rendering.Universal: 87
+- UnityEngine.Timeline: 79
+- System.Xml.Serialization: 77
+- System.Threading: 71
+- Cinemachine: 71
+- UnityEngine.UI: 69
+- System.Globalization: 68
+- MS.Internal.Xml.XPath: 65
+- RootMotion.Demos: 62
+- System.Runtime.CompilerServices: 59
+- GooglePlayGames.Native.PInvoke: 57
+- System.Runtime.Serialization.Formatters.Binary: 56
+- System.Collections.Generic: 56
+- System.IO: 52
+- Newtonsoft.Json: 51
+- System.Runtime.InteropServices: 50
+- GooglePlayGames.Native.Cwrapper: 48
+- System.Runtime.Serialization: 46
+- System.Runtime.Remoting.Messaging: 46
+- Newtonsoft.Json.Utilities: 44
+- System.IO.Compression: 43

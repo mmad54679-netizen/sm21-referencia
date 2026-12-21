@@ -1,0 +1,73 @@
+// namespace: Microsoft.CSharp.RuntimeBinder.Semantics
+// kind: enum
+// source: dump.cs lines 369812-369880
+
+internal enum EXPRFLAG // TypeDefIndex: 6557
+{
+	// Fields
+	public int value__; // 0x0
+	public const EXPRFLAG EXF_BINOP = 1;
+	public const EXPRFLAG EXF_CTOR = 2;
+	public const EXPRFLAG EXF_NEEDSRET = 2;
+	public const EXPRFLAG EXF_ASLEAVE = 2;
+	public const EXPRFLAG EXF_ISFAULT = 2;
+	public const EXPRFLAG EXF_HASHTABLESWITCH = 2;
+	public const EXPRFLAG EXF_BOX = 2;
+	public const EXPRFLAG EXF_ARRAYCONST = 2;
+	public const EXPRFLAG EXF_MEMBERSET = 2;
+	public const EXPRFLAG EXF_OPENTYPE = 2;
+	public const EXPRFLAG EXF_LABELREFERENCED = 2;
+	public const EXPRFLAG EXF_GENERATEDQMARK = 2;
+	public const EXPRFLAG EXF_INDEXER = 4;
+	public const EXPRFLAG EXF_GOTOCASE = 4;
+	public const EXPRFLAG EXF_REMOVEFINALLY = 4;
+	public const EXPRFLAG EXF_UNBOX = 4;
+	public const EXPRFLAG EXF_ARRAYALLCONST = 4;
+	public const EXPRFLAG EXF_CTORPREAMBLE = 4;
+	public const EXPRFLAG EXF_USERLABEL = 4;
+	public const EXPRFLAG EXF_OPERATOR = 8;
+	public const EXPRFLAG EXF_ISPOSTOP = 8;
+	public const EXPRFLAG EXF_FINALLYBLOCKED = 8;
+	public const EXPRFLAG EXF_REFCHECK = 8;
+	public const EXPRFLAG EXF_WRAPASTEMP = 8;
+	public const EXPRFLAG EXF_LITERALCONST = 16;
+	public const EXPRFLAG EXF_BADGOTO = 16;
+	public const EXPRFLAG EXF_RETURNISYIELD = 16;
+	public const EXPRFLAG EXF_ISFINALLY = 16;
+	public const EXPRFLAG EXF_NEWOBJCALL = 16;
+	public const EXPRFLAG EXF_INDEXEXPR = 16;
+	public const EXPRFLAG EXF_REPLACEWRAP = 16;
+	public const EXPRFLAG EXF_UNREALIZEDGOTO = 32;
+	public const EXPRFLAG EXF_CONSTRAINED = 32;
+	public const EXPRFLAG EXF_FORCE_BOX = 32;
+	public const EXPRFLAG EXF_SIMPLENAME = 32;
+	public const EXPRFLAG EXF_ASFINALLYLEAVE = 64;
+	public const EXPRFLAG EXF_BASECALL = 64;
+	public const EXPRFLAG EXF_FORCE_UNBOX = 64;
+	public const EXPRFLAG EXF_ADDRNOCONV = 64;
+	public const EXPRFLAG EXF_GOTONOTBLOCKED = 128;
+	public const EXPRFLAG EXF_DELEGATE = 128;
+	public const EXPRFLAG EXF_STATIC_CAST = 128;
+	public const EXPRFLAG EXF_USERCALLABLE = 256;
+	public const EXPRFLAG EXF_UNBOXRUNTIME = 256;
+	public const EXPRFLAG EXF_NEWSTRUCTASSG = 512;
+	public const EXPRFLAG EXF_GENERATEDSTMT = 512;
+	public const EXPRFLAG EXF_IMPLICITSTRUCTASSG = 1024;
+	public const EXPRFLAG EXF_MARKING = 1024;
+	public const EXPRFLAG EXF_UNREACHABLEBEGIN = 2048;
+	public const EXPRFLAG EXF_UNREACHABLEEND = 4096;
+	public const EXPRFLAG EXF_USEORIGDEBUGINFO = 8192;
+	public const EXPRFLAG EXF_LASTBRACEDEBUGINFO = 16384;
+	public const EXPRFLAG EXF_NODEBUGINFO = 32768;
+	public const EXPRFLAG EXF_IMPLICITTHIS = 65536;
+	public const EXPRFLAG EXF_CANTBENULL = 131072;
+	public const EXPRFLAG EXF_CHECKOVERFLOW = 262144;
+	public const EXPRFLAG EXF_PUSH_OP_FIRST = 1048576;
+	public const EXPRFLAG EXF_ASSGOP = 2097152;
+	public const EXPRFLAG EXF_LVALUE = 4194304;
+	public const EXPRFLAG EXF_SAMENAMETYPE = 8388608;
+	public const EXPRFLAG EXF_MASK_ANY = 16250880;
+	public const EXPRFLAG EXF_CAST_ALL = 254;
+}
+
+// Namespace: Microsoft.CSharp.RuntimeBinder.Semantics

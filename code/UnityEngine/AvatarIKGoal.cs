@@ -1,0 +1,15 @@
+// namespace: UnityEngine
+// kind: enum
+// source: dump.cs lines 285294-285304
+
+public enum AvatarIKGoal // TypeDefIndex: 4423
+{
+	// Fields
+	public int value__; // 0x0
+	public const AvatarIKGoal LeftFoot = 0;
+	public const AvatarIKGoal RightFoot = 1;
+	public const AvatarIKGoal LeftHand = 2;
+	public const AvatarIKGoal RightHand = 3;
+}
+
+// Namespace: UnityEngine

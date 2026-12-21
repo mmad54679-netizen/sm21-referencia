@@ -1,0 +1,33 @@
+// namespace: System.Xml.Schema
+// kind: class
+// source: dump.cs lines 199968-199996
+
+internal sealed class ValidationState // TypeDefIndex: 2279
+{
+	// Fields
+	public bool IsNill; // 0x10
+	public bool IsDefault; // 0x11
+	public bool NeedValidateChildren; // 0x12
+	public bool CheckRequiredAttribute; // 0x13
+	public bool ValidationSkipped; // 0x14
+	public XmlSchemaContentProcessing ProcessContents; // 0x18
+	public XmlSchemaValidity Validity; // 0x1C
+	public SchemaElementDecl ElementDecl; // 0x20
+	public SchemaElementDecl ElementDeclBeforeXsi; // 0x28
+	public string LocalName; // 0x30
+	public string Namespace; // 0x38
+	public ConstraintStruct[] Constr; // 0x40
+	public StateUnion CurrentState; // 0x48
+	public bool HasMatched; // 0x4C
+	public BitSet[] CurPos; // 0x50
+	public BitSet AllElementsSet; // 0x58
+	public List<RangePositionInfo> RunningPositions; // 0x60
+	public bool TooComplex; // 0x68
+
+	// Methods
+
+	// RVA: 0x1914968 Offset: 0x1914968 VA: 0x1914968
+	public void .ctor() { }
+}
+
+// Namespace: System.Xml.Schema

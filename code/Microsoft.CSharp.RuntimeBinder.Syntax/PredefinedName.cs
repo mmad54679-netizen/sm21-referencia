@@ -1,0 +1,115 @@
+// namespace: Microsoft.CSharp.RuntimeBinder.Syntax
+// kind: enum
+// source: dump.cs lines 368203-368313
+
+internal enum PredefinedName // TypeDefIndex: 6525
+{
+	// Fields
+	public int value__; // 0x0
+	public const PredefinedName PN_CTOR = 0;
+	public const PredefinedName PN_DTOR = 1;
+	public const PredefinedName PN_STATCTOR = 2;
+	public const PredefinedName PN_PTR = 3;
+	public const PredefinedName PN_NUB = 4;
+	public const PredefinedName PN_OUTPARAM = 5;
+	public const PredefinedName PN_REFPARAM = 6;
+	public const PredefinedName PN_ARRAY0 = 7;
+	public const PredefinedName PN_ARRAY1 = 8;
+	public const PredefinedName PN_ARRAY2 = 9;
+	public const PredefinedName PN_GARRAY0 = 10;
+	public const PredefinedName PN_GARRAY1 = 11;
+	public const PredefinedName PN_GARRAY2 = 12;
+	public const PredefinedName PN_INVOKE = 13;
+	public const PredefinedName PN_LENGTH = 14;
+	public const PredefinedName PN_INDEXER = 15;
+	public const PredefinedName PN_INDEXERINTERNAL = 16;
+	public const PredefinedName PN_COMBINE = 17;
+	public const PredefinedName PN_REMOVE = 18;
+	public const PredefinedName PN_OPEXPLICITMN = 19;
+	public const PredefinedName PN_OPIMPLICITMN = 20;
+	public const PredefinedName PN_OPUNARYPLUS = 21;
+	public const PredefinedName PN_OPUNARYMINUS = 22;
+	public const PredefinedName PN_OPCOMPLEMENT = 23;
+	public const PredefinedName PN_OPINCREMENT = 24;
+	public const PredefinedName PN_OPDECREMENT = 25;
+	public const PredefinedName PN_OPPLUS = 26;
+	public const PredefinedName PN_OPMINUS = 27;
+	public const PredefinedName PN_OPMULTIPLY = 28;
+	public const PredefinedName PN_OPDIVISION = 29;
+	public const PredefinedName PN_OPMODULUS = 30;
+	public const PredefinedName PN_OPXOR = 31;
+	public const PredefinedName PN_OPBITWISEAND = 32;
+	public const PredefinedName PN_OPBITWISEOR = 33;
+	public const PredefinedName PN_OPLEFTSHIFT = 34;
+	public const PredefinedName PN_OPRIGHTSHIFT = 35;
+	public const PredefinedName PN_OPEQUALS = 36;
+	public const PredefinedName PN_OPCOMPARE = 37;
+	public const PredefinedName PN_OPEQUALITY = 38;
+	public const PredefinedName PN_OPINEQUALITY = 39;
+	public const PredefinedName PN_OPGREATERTHAN = 40;
+	public const PredefinedName PN_OPLESSTHAN = 41;
+	public const PredefinedName PN_OPGREATERTHANOREQUAL = 42;
+	public const PredefinedName PN_OPLESSTHANOREQUAL = 43;
+	public const PredefinedName PN_OPTRUE = 44;
+	public const PredefinedName PN_OPFALSE = 45;
+	public const PredefinedName PN_OPNEGATION = 46;
+	public const PredefinedName PN_CONCAT = 47;
+	public const PredefinedName PN_ADD = 48;
+	public const PredefinedName PN_GETLENGTH = 49;
+	public const PredefinedName PN_GETCHARS = 50;
+	public const PredefinedName PN_CREATEDELEGATE = 51;
+	public const PredefinedName PN_FIXEDELEMENT = 52;
+	public const PredefinedName PN_HASVALUE = 53;
+	public const PredefinedName PN_GETHASVALUE = 54;
+	public const PredefinedName PN_CAP_VALUE = 55;
+	public const PredefinedName PN_GETVALUE = 56;
+	public const PredefinedName PN_GET_VALUE_OR_DEF = 57;
+	public const PredefinedName PN_MISSING = 58;
+	public const PredefinedName PN_MISSINGSYM = 59;
+	public const PredefinedName PN_LAMBDA = 60;
+	public const PredefinedName PN_PARAMETER = 61;
+	public const PredefinedName PN_CONSTANT = 62;
+	public const PredefinedName PN_CONVERT = 63;
+	public const PredefinedName PN_CONVERTCHECKED = 64;
+	public const PredefinedName PN_ADDCHECKED = 65;
+	public const PredefinedName PN_DIVIDE = 66;
+	public const PredefinedName PN_MODULO = 67;
+	public const PredefinedName PN_MULTIPLY = 68;
+	public const PredefinedName PN_MULTIPLYCHECKED = 69;
+	public const PredefinedName PN_SUBTRACT = 70;
+	public const PredefinedName PN_SUBTRACTCHECKED = 71;
+	public const PredefinedName PN_AND = 72;
+	public const PredefinedName PN_OR = 73;
+	public const PredefinedName PN_EXCLUSIVEOR = 74;
+	public const PredefinedName PN_LEFTSHIFT = 75;
+	public const PredefinedName PN_RIGHTSHIFT = 76;
+	public const PredefinedName PN_ANDALSO = 77;
+	public const PredefinedName PN_ORELSE = 78;
+	public const PredefinedName PN_EQUAL = 79;
+	public const PredefinedName PN_NOTEQUAL = 80;
+	public const PredefinedName PN_GREATERTHANOREQUAL = 81;
+	public const PredefinedName PN_GREATERTHAN = 82;
+	public const PredefinedName PN_LESSTHAN = 83;
+	public const PredefinedName PN_LESSTHANOREQUAL = 84;
+	public const PredefinedName PN_ARRAYINDEX = 85;
+	public const PredefinedName PN_ASSIGN = 86;
+	public const PredefinedName PN_CONDITION = 87;
+	public const PredefinedName PN_CAP_FIELD = 88;
+	public const PredefinedName PN_CALL = 89;
+	public const PredefinedName PN_NEW = 90;
+	public const PredefinedName PN_QUOTE = 91;
+	public const PredefinedName PN_ARRAYLENGTH = 92;
+	public const PredefinedName PN_PLUS = 93;
+	public const PredefinedName PN_NEGATE = 94;
+	public const PredefinedName PN_NEGATECHECKED = 95;
+	public const PredefinedName PN_NOT = 96;
+	public const PredefinedName PN_NEWARRAYINIT = 97;
+	public const PredefinedName PN_EXPRESSION_PROPERTY = 98;
+	public const PredefinedName PN_ADDEVENTHANDLER = 99;
+	public const PredefinedName PN_REMOVEEVENTHANDLER = 100;
+	public const PredefinedName PN_INVOCATIONLIST = 101;
+	public const PredefinedName PN_GETORCREATEEVENTREGISTRATIONTOKENTABLE = 102;
+	public const PredefinedName PN_COUNT = 103;
+}
+
+// Namespace: Microsoft.CSharp.RuntimeBinder.Syntax

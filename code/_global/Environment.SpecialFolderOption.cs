@@ -1,0 +1,14 @@
+// namespace: (global)
+// kind: enum
+// source: dump.cs lines 54603-54612
+
+public enum Environment.SpecialFolderOption // TypeDefIndex: 342
+{
+	// Fields
+	public int value__; // 0x0
+	public const Environment.SpecialFolderOption None = 0;
+	public const Environment.SpecialFolderOption DoNotVerify = 16384;
+	public const Environment.SpecialFolderOption Create = 32768;
+}
+
+// Namespace: System

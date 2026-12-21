@@ -1,0 +1,17 @@
+// namespace: UnityEngine
+// kind: enum
+// source: dump.cs lines 267476-267488
+
+public enum LightType // TypeDefIndex: 3879
+{
+	// Fields
+	public int value__; // 0x0
+	public const LightType Spot = 0;
+	public const LightType Directional = 1;
+	public const LightType Point = 2;
+	public const LightType Area = 3;
+	public const LightType Rectangle = 3;
+	public const LightType Disc = 4;
+}
+
+// Namespace: UnityEngine

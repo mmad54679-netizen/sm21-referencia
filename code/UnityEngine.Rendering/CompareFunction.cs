@@ -1,0 +1,20 @@
+// namespace: UnityEngine.Rendering
+// kind: enum
+// source: dump.cs lines 278784-278799
+
+public enum CompareFunction // TypeDefIndex: 4238
+{
+	// Fields
+	public int value__; // 0x0
+	public const CompareFunction Disabled = 0;
+	public const CompareFunction Never = 1;
+	public const CompareFunction Less = 2;
+	public const CompareFunction Equal = 3;
+	public const CompareFunction LessEqual = 4;
+	public const CompareFunction Greater = 5;
+	public const CompareFunction NotEqual = 6;
+	public const CompareFunction GreaterEqual = 7;
+	public const CompareFunction Always = 8;
+}
+
+// Namespace: UnityEngine.Rendering

@@ -1,0 +1,18 @@
+// namespace: UnityEngine
+// kind: enum
+// source: dump.cs lines 266440-266453
+
+public enum FullScreenMode // TypeDefIndex: 3855
+{
+	// Fields
+	public int value__; // 0x0
+	public const FullScreenMode ExclusiveFullScreen = 0;
+	public const FullScreenMode FullScreenWindow = 1;
+	public const FullScreenMode MaximizedWindow = 2;
+	public const FullScreenMode Windowed = 3;
+}
+
+// Namespace: UnityEngine
+[NativeHeaderAttribute] // RVA: 0xDAD948 Offset: 0xDAD948 VA: 0xDAD948
+[StaticAccessorAttribute] // RVA: 0xDAD948 Offset: 0xDAD948 VA: 0xDAD948
+[NativeHeaderAttribute] // RVA: 0xDAD948 Offset: 0xDAD948 VA: 0xDAD948

@@ -1,0 +1,1149 @@
+Id,clubId,clubDataId,name,transferTier,rivalclubId1,rivalclubId2,rivalclubId3,rivalclubId4,rivalclubId5,rivalclubId6
+1,567,1,London Rovers,3,582,0,0,0,0,0
+2,568,2,Birmingham Argyle,7,802,0,0,0,0,0
+3,801,3,Barnsley Victoria,8,0,0,0,0,0,0
+4,802,4,Birmingham Albion,8,568,0,0,0,0,0
+5,587,5,Blackburn North End,8,0,0,0,0,0,0
+6,828,6,Blackpool Invicta,11,0,0,0,0,0,0
+7,827,7,Bolton Forest,11,0,0,0,0,0,0
+8,566,9,Bournemouth Olympic,7,0,0,0,0,0,0
+9,826,10,Bradford County,12,0,0,0,0,0,0
+10,803,11,London Sports,8,0,0,0,0,0,0
+11,569,12,Brighton and Hove North End,7,572,0,0,0,0,0
+12,804,13,Bristol Rangers,8,0,0,0,0,0,0
+13,897,14,Bristol Town,11,0,0,0,0,0,0
+14,570,15,Burnley Spartans,7,587,0,0,0,0,0
+15,823,16,Bury Wanderers,11,0,0,0,0,0,0
+16,921,17,Cambridge County,12,0,0,0,0,0,0
+17,805,18,Cardiff Blues,8,820,0,0,0,0,0
+18,916,19,Carlisle Town,12,0,0,0,0,0,0
+19,806,20,London Swifts,8,0,0,0,0,0,0
+20,571,21,London Athletic,2,0,0,0,0,0,0
+21,964,22,Cheltenham Rangers,12,0,0,0,0,0,0
+22,977,23,Chesterfield Invicta,13,0,0,0,0,0,0
+23,965,24,Colchester Athletic,12,0,0,0,0,0,0
+24,899,25,Coventry Hotspur,11,0,0,0,0,0,0
+25,967,26,Crewe Hotspur,12,0,0,0,0,0,0
+26,572,27,London Trinity,7,569,0,0,0,0,0
+27,807,29,Derby Trinity,8,0,0,0,0,0,0
+28,900,30,Doncaster Argyle,11,0,0,0,0,0,0
+29,573,31,Liverpool County,5,575,0,0,0,0,0
+30,808,32,London Spartans,8,0,0,0,0,0,0
+31,902,33,Gillingham FC,11,0,0,0,0,0,0
+32,825,34,Cleethorpes Rangers,12,0,0,0,0,0,0
+33,1000,35,Hartlepool Olympic,13,0,0,0,0,0,0
+34,809,36,Huddersfield Casuals,8,0,0,0,0,0,0
+35,810,37,Kingston upon Hull Sports,8,0,0,0,0,0,0
+36,829,38,Ipswich Athletic,11,0,0,0,0,0,0
+37,586,40,Leeds Hotspur,8,0,0,0,0,0,0
+38,574,41,Leicester Albion,5,0,0,0,0,0,0
+39,917,42,London FC,12,0,0,0,0,0,0
+40,903,43,Lincoln Rovers,11,0,0,0,0,0,0
+41,575,44,Liverpool Victoria,2,577,573,0,0,0,0
+42,811,45,Luton North End,8,0,0,0,0,0,0
+43,970,46,Macclesfield North End,12,0,0,0,0,0,0
+44,576,47,Manchester Hotspur,2,577,0,0,0,0,0
+45,919,48,Mansfield Forest,12,0,0,0,0,0,0
+46,577,49,Manchester Argyle,2,575,576,0,0,0,0
+47,812,50,Middlesbrough Argyle,8,0,0,0,0,0,0
+48,813,51,London Argyle,8,0,0,0,0,0,0
+49,578,52,Newcastle upon Tyne Harriers,7,830,0,0,0,0,0
+50,915,53,Northampton Victoria,12,0,0,0,0,0,0
+51,579,54,Norwich AFC,7,0,0,0,0,0,0
+52,814,55,Nottingham North End,8,0,0,0,0,0,0
+53,824,56,Nottingham Trinity,13,0,0,0,0,0,0
+54,832,57,Oldham Argyle,12,0,0,0,0,0,0
+55,831,58,Oxford Hotspur,11,0,0,0,0,0,0
+56,905,59,Peterborough Spartans,11,0,0,0,0,0,0
+57,914,60,Plymouth AFC,12,0,0,0,0,0,0
+58,815,61,Preston Trinity,8,0,0,0,0,0,0
+59,833,62,Portsmouth Olympic,11,0,0,0,0,0,0
+60,973,63,Stoke-on-Trent. Victoria,12,0,0,0,0,0,0
+61,816,64,London Forest,8,0,0,0,0,0,0
+62,817,65,Reading City,8,0,0,0,0,0,0
+63,906,66,Rochdale Rangers,11,0,0,0,0,0,0
+64,907,67,Rotherham Invicta,11,0,0,0,0,0,0
+65,923,69,Scunthorpe FC,12,0,0,0,0,0,0
+66,580,70,Sheffield County,7,0,0,0,0,0,0
+67,818,71,Sheffield Hotspur,8,0,0,0,0,0,0
+68,581,72,Southampton Town,7,833,0,0,0,0,0
+69,909,73,Southend-on-Sea Invicta,11,0,0,0,0,0,0
+70,912,74,Stockport Spartans,13,0,0,0,0,0,0
+71,819,75,Stoke-on-Trent AFC,8,0,0,0,0,0,0
+72,830,76,Sunderland Olympic,11,0,0,0,0,0,0
+73,820,77,Swansea Whites,8,0,0,0,0,0,0
+74,922,78,Swindon Spartans,12,0,0,0,0,0,0
+75,1004,79,Torquay Rovers,13,0,0,0,0,0,0
+76,582,80,London Victoria,3,567,0,0,0,0,0
+77,910,81,Birkenhead Hotspur,11,0,0,0,0,0,0
+78,976,82,Walsall Swifts,12,0,0,0,0,0,0
+79,583,83,Watford Town,7,0,0,0,0,0,0
+80,821,84,West Bromwich Spartans,8,0,0,0,0,0,0
+81,584,85,London Casuals,5,0,0,0,0,0,0
+82,822,86,Wigan United,8,0,0,0,0,0,0
+83,904,87,Milton Keynes Borough,11,0,0,0,0,0,0
+84,585,88,Wolverhampton Hotspur,5,821,0,0,0,0,0
+85,920,89,Wrexham Reds,13,0,0,0,0,0,0
+86,911,90,High Wycombe North End,11,0,0,0,0,0,0
+87,980,91,Yeovil Rangers,13,0,0,0,0,0,0
+88,739,95,SF Ascoli Piceno,9,0,0,0,0,0,0
+89,149,96,SS Bergamo,6,0,0,0,0,0,0
+90,150,98,Calcio Bologna,8,0,0,0,0,0,0
+91,151,99,Aurora Brescia,8,0,0,0,0,0,0
+92,152,100,AC Cagliari,8,0,0,0,0,0,0
+93,741,104,FBC Verona,9,0,0,0,0,0,0
+94,744,105,Unicusano Crotone,9,0,0,0,0,0,0
+95,743,106,AC Empoli,9,0,0,0,0,0,0
+96,147,107,Sport Firenze,6,0,0,0,0,0,0
+97,153,108,CFC Genoa,8,158,0,0,0,0,0
+98,155,109,ASD Milano,4,146,0,0,0,0,0
+99,156,110,Virtus Turin,3,163,0,0,0,0,0
+100,161,111,SS Rome,5,148,0,0,0,0,0
+101,165,112,Atletico Lecce,8,0,0,0,0,0,0
+102,738,113,Virtus Livorno,9,0,0,0,0,0,0
+103,146,115,FBC Milano,4,155,0,0,0,0,0
+104,157,118,Calcio Parma,8,0,0,0,0,0,0
+105,735,119,Esperia Perugia,9,0,0,0,0,0,0
+106,746,120,Calcio Pescara,9,0,0,0,0,0,0
+107,148,123,Aurora Rome,4,161,0,0,0,0,0
+108,752,124,SS Salerno,9,0,0,0,0,0,0
+109,158,125,FBC Genoa,7,153,0,0,0,0,0
+110,163,128,ACD Torino,7,0,0,0,0,0,0
+111,164,131,ACD Udine,8,0,0,0,0,0,0
+112,753,132,AC Venezia,9,0,0,0,0,0,0
+113,154,133,AC Verona,8,0,0,0,0,0,0
+114,117,135,Club Vitoria-Gasteiz,8,0,0,0,0,0,0
+115,620,136,Club Albacete,9,0,0,0,0,0,0
+116,638,137,CF Almería,9,0,0,0,0,0,0
+117,111,138,Deportivo Bilbao,8,125,0,0,0,0,0
+118,112,139,Union Madrid,3,124,0,0,0,0,0
+119,113,140,Racing Barcelona,1,124,121,0,0,0,0
+120,116,141,Real Vigo,8,0,0,0,0,0,0
+121,119,142,Sport Granada,8,0,0,0,0,0,0
+122,621,143,Real Cádiz,9,0,0,0,0,0,0
+123,131,145,Real A Coruña,9,0,0,0,0,0,0
+124,127,146,FC Eibar,8,0,0,0,0,0,0
+125,627,147,AD Elche,9,0,0,0,0,0,0
+126,121,148,Club Barcelona,8,113,0,0,0,0,0
+127,118,149,UD Madrid,8,0,0,0,0,0,0
+128,120,151,Union Valencia,8,0,0,0,0,0,0
+129,122,153,Real Mallorca,8,0,0,0,0,0,0
+130,630,154,Sport Málaga,9,0,0,0,0,0,0
+131,624,156,Deportivo Soria,9,0,0,0,0,0,0
+132,114,157,Union Pamplona,8,0,0,0,0,0,0
+133,633,161,Sport Santander,9,0,0,0,0,0,0
+134,123,162,Union Sevilla,6,128,0,0,0,0,0
+135,124,163,Racing Madrid,1,113,112,0,0,0,0
+136,125,165,Atletico Donostia-San Sebastián,8,111,0,0,0,0,0
+137,128,168,Deportivo Seville,5,123,0,0,0,0,0
+138,634,169,UD Gijón,9,0,0,0,0,0,0
+139,625,170,Racing Tenerife,9,0,0,0,0,0,0
+140,129,172,Club Valencia,5,0,0,0,0,0,0
+141,126,173,Atletico Valladolid,8,0,0,0,0,0,0
+142,130,174,Club Villarreal,6,0,0,0,0,0,0
+143,635,176,Gimnastic Zaragoza,9,0,0,0,0,0,0
+144,257,177,NEC The Hague,9,0,0,0,0,0,0
+145,259,179,Alkmaar Sport,9,0,0,0,0,0,0
+146,258,180,Fortuna Amsterdam,6,264,0,0,0,0,0
+147,892,181,Leeuwarden Sport,10,0,0,0,0,0,0
+148,882,182,BVV Eindhoven,10,0,0,0,0,0,0
+149,260,183,Sparta Emmen,9,0,0,0,0,0,0
+150,891,184,BVV Rotterdam,10,0,0,0,0,0,0
+151,880,185,ADO 's-Hertogenbosch,10,0,0,0,0,0,0
+152,881,186,Dordrecht City,10,0,0,0,0,0,0
+153,261,187,NEC Groningen,9,0,0,0,0,0,0
+154,262,188,Enschede Eagles,9,0,0,0,0,0,0
+155,263,189,Sparta Utrecht,9,0,0,0,0,0,0
+156,884,190,RKC Volendam,10,0,0,0,0,0,0
+157,267,191,Zwolle Sport,9,0,0,0,0,0,0
+158,264,192,Rotterdam Sport,7,258,0,0,0,0,0
+159,265,193,Sittard City,9,0,0,0,0,0,0
+160,885,194,Deventer Sport,10,0,0,0,0,0,0
+161,886,196,SBV Helmond,10,0,0,0,0,0,0
+162,266,197,Sparta Almelo,9,0,0,0,0,0,0
+163,887,198,Fortuna Maastricht,10,0,0,0,0,0,0
+164,888,199,Breda Sport,10,0,0,0,0,0,0
+165,889,200,Nijmegen Sport,10,0,0,0,0,0,0
+166,268,201,NEC Eindhoven,7,0,0,0,0,0,0
+167,269,203,Waalwijk Eagles,9,0,0,0,0,0,0
+168,890,204,Kerkrade Sport,10,0,0,0,0,0,0
+169,270,205,ADO Heerenveen,9,0,0,0,0,0,0
+170,271,206,SV Rotterdam,9,0,0,0,0,0,0
+171,883,207,ADO Oss,10,0,0,0,0,0,0
+172,893,208,FC Velsen,10,0,0,0,0,0,0
+173,272,209,Arnhem City,9,0,0,0,0,0,0
+174,273,210,SBV Venlo,9,0,0,0,0,0,0
+175,274,212,RKC Tilburg,9,0,0,0,0,0,0
+176,879,213,RKC Doetinchem,10,0,0,0,0,0,0
+177,710,214,Oriental Coimbra,10,0,0,0,0,0,0
+178,171,217,CD Lisboa,9,0,0,0,0,0,0
+179,181,218,SC Lisbon,7,175,182,0,0,0,0
+180,168,219,CD Porto,9,0,0,0,0,0,0
+181,173,220,Sport Clube Vila das Aves,9,0,0,0,0,0,0
+182,718,221,Atletico Chaves,10,0,0,0,0,0,0
+183,719,222,Oriental Estoril,10,0,0,0,0,0,0
+184,175,224,CS Porto,7,181,0,0,0,0,0
+185,713,225,Estrela Santa Maria da Feira,10,0,0,0,0,0,0
+186,176,227,Desportivo Barcelos,9,0,0,0,0,0,0
+187,720,229,CF Matosinhos,10,0,0,0,0,0,0
+188,172,232,Atletico Funchal,9,0,0,0,0,0,0
+189,177,233,GD Moreira de Cónegos,9,0,0,0,0,0,0
+190,715,234,AC Funchal,10,0,0,0,0,0,0
+191,178,238,GD Paços de Ferreira,9,0,0,0,0,0,0
+192,717,239,Sporting Penafiel,10,0,0,0,0,0,0
+193,179,240,SU Portimão,9,0,0,0,0,0,0
+194,180,241,Oriental Vila do Conde,9,0,0,0,0,0,0
+195,169,242,SCU Ponta Delgada,9,0,0,0,0,0,0
+196,183,243,Academica Braga,9,0,0,0,0,0,0
+197,722,244,Estrela Covilhã,10,0,0,0,0,0,0
+198,182,246,Sporting Lisbon,7,181,0,0,0,0,0
+199,725,249,SC Póvoa de Varzim,10,0,0,0,0,0,0
+200,184,250,CS Guimarães,9,0,0,0,0,0,0
+201,185,251,Atletico Setubal,9,0,0,0,0,0,0
+202,311,254,CSKA Moscow,9,0,0,0,0,0,0
+203,312,255,Zenit Moscow,9,0,0,0,0,0,0
+204,319,257,FC Samara,9,0,0,0,0,0,0
+205,320,258,Metallurg Moscow,9,0,0,0,0,0,0
+206,318,259,Metallurg Rostov-on-Don,9,0,0,0,0,0,0
+207,321,260,FC Kazan,9,0,0,0,0,0,0
+208,322,263,Spartak Moscow,9,0,0,0,0,0,0
+209,324,265,Lokomotiv Saint Petersburg,9,0,0,0,0,0,0
+210,1,267,Buenos Aires Juniors,9,0,0,0,0,0,0
+211,2,268,AC Avellaneda,9,0,0,0,0,0,0
+212,4,269,Banfield Unidos,9,0,0,0,0,0,0
+213,5,270,Buenos Aires Unidos,9,20,0,0,0,0,0
+214,10,271,FC Santa Fe,9,0,0,0,0,0,0
+215,12,272,Deportivo La Plata,9,0,0,0,0,0,0
+216,15,274,Buenos Aires Old Boy's,9,0,0,0,0,0,0
+217,16,275,Avellaneda Old Boy's,9,19,13,0,0,0,0
+218,17,277,Lanús Unidos,9,0,0,0,0,0,0
+219,18,278,Rosario Unidos,9,21,0,0,0,0,0
+220,19,281,CSYD Avellaneda,9,16,0,0,0,0,0
+221,20,282,Defensores Buenos Aires,9,5,0,0,0,0,0
+222,21,283,Central Rosario,9,18,0,0,0,0,0
+223,22,284,FC Buenos Aires,9,0,0,0,0,0,0
+224,24,285,CSYD Buenos Aires,9,0,0,0,0,0,0
+225,408,286,Audax Belo Horizonte,9,414,0,0,0,0,0
+226,407,287,Portuguesa Curitiba,9,0,0,0,0,0,0
+227,410,288,Audax Rio de Janeiro,9,0,0,0,0,0,0
+228,413,290,Uniao São Paulo,9,422,0,0,0,0,0
+229,428,291,Esportivo Curitiba,10,0,0,0,0,0,0
+230,414,292,Sport Belo Horizonte,9,408,0,0,0,0,0
+231,784,293,Independente Florianópolis,10,0,0,0,0,0,0
+232,417,294,EC Rio de Janeiro,9,418,426,0,0,0,0
+233,418,295,FC Rio de Janeiro,9,417,0,0,0,0,0
+234,419,296,Esportivo Fortaleza,9,0,0,0,0,0,0
+235,420,297,SC Goiânia,9,0,0,0,0,0,0
+236,425,298,Uniao Porto Alegre,9,421,0,0,0,0,0
+237,422,300,Aguia São Paulo,9,413,0,0,0,0,0
+238,788,301,Independente Paraná,10,0,0,0,0,0,0
+239,789,303,CS Campinas,10,0,0,0,0,0,0
+240,423,304,AD Santos,9,0,0,0,0,0,0
+241,424,306,AD São Paulo,9,0,0,0,0,0,0
+242,426,307,AD Rio de Janeiro,9,417,0,0,0,0,0
+243,834,308,FCO Ajaccio,9,0,0,0,0,0,0
+244,326,309,Amiens Football,8,0,0,0,0,0,0
+245,327,310,Angers Football,8,0,0,0,0,0,0
+246,348,311,Olympique Auxerre,9,0,0,0,0,0,0
+247,333,313,RC Bordeaux,8,0,0,0,0,0,0
+248,342,314,EA Brest,8,0,0,0,0,0,0
+249,848,315,Stade Caen,9,0,0,0,0,0,0
+250,843,316,SCO Châteauroux,9,0,0,0,0,0,0
+251,837,317,Clermont-Ferrand Football,9,0,0,0,0,0,0
+252,952,318,ASM Créteil,12,0,0,0,0,0,0
+253,330,319,AS Dijon,8,0,0,0,0,0,0
+254,842,320,Grenoble Foot,9,0,0,0,0,0,0
+255,838,322,Guingamp Football,9,0,0,0,0,0,0
+256,948,324,ES Laval,12,0,0,0,0,0,0
+257,844,325,HSC Le Havre,9,0,0,0,0,0,0
+258,845,326,RC Le Mans,9,0,0,0,0,0,0
+259,349,327,CS Lens,9,0,0,0,0,0,0
+260,841,328,OSC Lorient,9,0,0,0,0,0,0
+261,338,329,Lyon Foot,5,0,0,0,0,0,0
+262,339,330,Marseille Football,6,340,0,0,0,0,0
+263,331,331,FCO Metz,8,0,0,0,0,0,0
+264,328,332,Monaco Foot,6,0,0,0,0,0,0
+265,335,333,CA Montpellier,8,0,0,0,0,0,0
+266,835,334,Nancy Football,9,0,0,0,0,0,0
+267,332,335,Olympique Nantes,8,0,0,0,0,0,0
+268,337,336,SCO Nice,8,0,0,0,0,0,0
+269,836,337,Niort Foot,9,0,0,0,0,0,0
+270,340,338,Sporting Paris,2,339,0,0,0,0,0
+271,343,339,Reims Football,8,0,0,0,0,0,0
+272,344,340,Rennes Football,8,0,0,0,0,0,0
+273,329,341,Saint-Etienne Football,8,0,0,0,0,0,0
+274,347,343,Sporting Montbéliard,9,0,0,0,0,0,0
+275,341,344,Strasbourg Foot,8,0,0,0,0,0,0
+276,345,345,Toulouse Football,8,0,0,0,0,0,0
+277,839,346,Troyes Foot,9,0,0,0,0,0,0
+278,351,347,Lokomotiv Kiev,7,0,0,0,0,0,0
+279,359,348,Alania Donetsk,7,0,0,0,0,0,0
+280,29,349,İstanbul Whites,8,0,0,0,0,0,0
+281,32,350,İstanbul Blues,9,33,0,0,0,0,0
+282,33,351,Istanbul Reds,8,32,0,0,0,0,0
+283,43,352,Trabzon Clarets,9,0,0,0,0,0,0
+284,397,353,RFC Brussels,9,0,0,0,0,0,0
+285,388,354,KAS Bruges,9,0,0,0,0,0,0
+286,391,355,RFC Genk,9,0,0,0,0,0,0
+287,400,356,AFC Liège,9,0,0,0,0,0,0
+288,378,357,FC Vienna,10,0,0,0,0,0,0
+289,379,358,SV Graz,10,0,0,0,0,0,0
+290,374,359,SC Salzburg,10,0,0,0,0,0,0
+291,458,362,Unido Santiago,10,0,0,0,0,0,0
+292,466,363,Union Santiago,10,0,0,0,0,0,0
+293,467,364,CSyD Santiago,10,0,0,0,0,0,0
+294,513,365,RNK Zagreb,10,0,0,0,0,0,0
+295,514,366,HNK Split,10,0,0,0,0,0,0
+296,610,367,MFK Teplice,10,0,0,0,0,0,0
+297,615,368,FC Prague,10,0,0,0,0,0,0
+298,617,369,SK Prague,10,0,0,0,0,0,0
+299,591,370,FF Brøndby,10,0,0,0,0,0,0
+300,593,371,FF Copenhagen,10,0,0,0,0,0,0
+301,133,372,Iraklis Athens,10,0,0,0,0,0,0
+302,138,373,PAS Piraeus,10,139,0,0,0,0,0
+303,139,374,Ethnikos Athens,10,138,0,0,0,0,0
+304,559,375,Cerro Montevideo,10,560,0,0,0,0,0
+305,560,376,Deportes Montevideo,10,559,0,0,0,0,0
+306,186,380,Radnicki Belgrade,10,192,0,0,0,0,0
+307,192,381,Spartak Belgrade,10,186,0,0,0,0,0
+308,73,382,Club Basel,10,0,0,0,0,0,0
+309,79,383,BSC Zürich,10,0,0,0,0,0,0
+310,46,385,TSV Cologne,8,0,0,0,0,0,0
+311,68,386,Viktoria Nürnberg,9,0,0,0,0,0,0
+312,859,389,VFR Bielefeld,9,0,0,0,0,0,0
+313,49,390,Alemannia Leverkusen,6,0,0,0,0,0,0
+314,50,391,Wacker Munich,2,0,0,0,0,0,0
+315,51,392,Kickers Dortmund,4,55,0,0,0,0,0
+316,52,393,Eintracht Mönchengladbach,7,0,0,0,0,0,0
+317,860,394,Sportfreunde Dresden,9,0,0,0,0,0,0
+318,53,395,Borussia Frankfurt,7,0,0,0,0,0,0
+319,927,396,Borussia Cottbus,11,0,0,0,0,0,0
+320,861,397,Fortuna Aue,9,0,0,0,0,0,0
+321,55,398,FC Gelsenkirchen,6,51,0,0,0,0,0
+322,48,399,Sportfreunde Mainz,8,0,0,0,0,0,0
+323,866,400,VFL Fürth,9,0,0,0,0,0,0
+324,67,401,Dynamo Hamburg,9,0,0,0,0,0,0
+325,65,402,Sportfreunde Hanover,9,0,0,0,0,0,0
+326,876,403,Rot-Weiss Rostock,11,0,0,0,0,0,0
+327,57,404,SC Berlin,8,0,0,0,0,0,0
+328,64,405,Viktoria Kaiserslautern,11,0,0,0,0,0,0
+329,865,406,Wacker Karlsruhe,9,0,0,0,0,0,0
+330,930,408,Viktoria Duisburg,11,0,0,0,0,0,0
+331,59,411,SV Freiburg,8,0,0,0,0,0,0
+332,63,414,MSV Bremen,8,0,0,0,0,0,0
+333,69,415,Rot-Weiss Munich,11,0,0,0,0,0,0
+334,933,416,Fortuna Unterhaching,11,0,0,0,0,0,0
+335,71,417,Eintracht Stuttgart,9,0,0,0,0,0,0
+336,870,418,TSG Bochum,9,0,0,0,0,0,0
+337,62,419,Arminia Wolfsburg,7,0,0,0,0,0,0
+338,275,420,Aberdeen Academy,11,0,0,0,0,0,0
+339,276,421,Glasgow City,8,283,0,0,0,0,0
+340,289,422,Dundee Academical,12,0,0,0,0,0,0
+341,668,423,Dunfermline United,12,0,0,0,0,0,0
+342,278,424,Edinburgh Rovers,11,279,0,0,0,0,0
+343,279,425,Edinburgh United,11,278,0,0,0,0,0
+344,280,426,Kilmarnock FC,11,0,0,0,0,0,0
+345,281,427,Livingston Academical,11,0,0,0,0,0,0
+346,282,428,Motherwell Athletic,11,0,0,0,0,0,0
+347,283,429,Glasgow United,8,276,0,0,0,0,0
+348,334,432,HSC Lille,7,0,0,0,0,0,0
+349,850,434,Valenciennes Football,9,0,0,0,0,0,0
+350,528,438,Washington D.C. Strikers,9,0,0,0,0,0,0
+351,237,439,FC Mexico City,9,0,0,0,0,0,0
+352,235,441,Atletico Guadalajara,9,0,0,0,0,0,0
+353,242,443,Atletico Mexico City,9,0,0,0,0,0,0
+354,245,444,Deportivo Guadalajara,9,0,0,0,0,0,0
+355,248,445,FC Monterrey,9,0,0,0,0,0,0
+356,247,446,FC Morelia,9,0,0,0,0,0,0
+357,250,447,CF Pachuca,9,0,0,0,0,0,0
+358,251,449,Atletico Torreón,9,0,0,0,0,0,0
+359,252,450,Universidad San Nicolás,9,0,0,0,0,0,0
+360,243,451,Universidad Toluca,9,0,0,0,0,0,0
+361,246,452,Club Zacatecas,9,0,0,0,0,0,0
+362,253,453,Deportivo Mexico City,9,0,0,0,0,0,0
+363,254,454,FC Veracruz,9,0,0,0,0,0,0
+364,525,455,Chicago Revolution,9,0,0,0,0,0,0
+365,526,457,Colorado Revolution,9,0,0,0,0,0,0
+366,527,458,"Columbus, OH Strikers",9,0,0,0,0,0,0
+367,530,459,Frisco Rangers,9,0,0,0,0,0,0
+368,545,460,Kansas City Union,9,0,0,0,0,0,0
+369,533,461,Los Angeles United,9,0,0,0,0,0,0
+370,538,462,New Jersey Rowdies,9,0,0,0,0,0,0
+371,536,463,Foxborough Cavalry,9,0,0,0,0,0,0
+372,531,464,Houston Union,9,0,0,0,0,0,0
+373,542,465,Salt Lake City FC,9,0,0,0,0,0,0
+374,298,466,IK Trondheim,10,0,0,0,0,0,0
+375,304,468,BK Oslo,10,0,0,0,0,0,0
+376,305,469,AC Stavanger,10,0,0,0,0,0,0
+377,93,470,FC Stockholm,10,0,0,0,0,0,0
+378,99,471,IF Göteborg,10,0,0,0,0,0,0
+379,96,472,GF Stockholm,10,0,0,0,0,0,0
+380,103,473,GF Malmö,10,0,0,0,0,0,0
+381,751,479,FBC Cremona,9,0,0,0,0,0,0
+382,56,481,Germania Düsseldorf,8,0,0,0,0,0,0
+383,70,482,TSG Braunschweig,11,0,0,0,0,0,0
+384,60,483,VFL Paderborn,8,0,0,0,0,0,0
+385,908,487,Shrewsbury Wanderers,11,0,0,0,0,0,0
+386,300,489,AC Bergen,10,0,0,0,0,0,0
+387,39,490,Kayseri Reds,9,0,0,0,0,0,0
+388,142,491,PAE Thessaloniki,10,0,0,0,0,0,0
+389,145,493,FC Xanthi,10,0,0,0,0,0,0
+390,141,495,AE Athens,10,0,0,0,0,0,0
+391,132,496,PAS Larissa,10,0,0,0,0,0,0
+392,137,497,Asteras Heraklion,10,0,0,0,0,0,0
+393,210,500,United Nagoya,10,0,0,0,0,0,0
+394,670,502,Inverness City,12,0,0,0,0,0,0
+395,679,503,Falkirk FC,13,0,0,0,0,0,0
+396,616,504,Zenit Liberec,10,0,0,0,0,0,0
+397,353,505,FC Mariupol,10,0,0,0,0,0,0
+398,219,506,FC Yokohama,10,0,0,0,0,0,0
+399,598,508,FF Odense,10,0,0,0,0,0,0
+400,35,510,Ankara Reds,9,0,0,0,0,0,0
+401,41,511,Ankara Dark Blues,9,0,0,0,0,0,0
+402,204,516,Jubilo Osaka,10,0,0,0,0,0,0
+403,216,517,United Saitama,10,0,0,0,0,0,0
+404,207,518,Gamba Kashima,10,0,0,0,0,0,0
+405,389,520,Sport Ghent,9,0,0,0,0,0,0
+406,214,523,Diamonds Shizuoka,10,0,0,0,0,0,0
+407,595,525,AC Farum,10,0,0,0,0,0,0
+408,208,527,Azul Kawasaki,10,0,0,0,0,0,0
+409,203,528,Jubilo Tokyo,10,0,0,0,0,0,0
+410,592,529,HB Esbjerg,10,0,0,0,0,0,0
+411,588,531,HB Aalborg,10,0,0,0,0,0,0
+412,600,533,FC Silkeborg,10,0,0,0,0,0,0
+413,206,534,SC Iwata,10,0,0,0,0,0,0
+414,72,535,BSC Berne,10,0,0,0,0,0,0
+415,211,536,Azul Ōita,10,0,0,0,0,0,0
+416,78,537,SC Thun,10,0,0,0,0,0,0
+417,77,538,Club St. Gallen,10,0,0,0,0,0,0
+418,375,539,ATSV Vienna,10,0,0,0,0,0,0
+419,98,542,IF Borås,10,0,0,0,0,0,0
+420,202,554,Azul Osaka,10,0,0,0,0,0,0
+421,213,555,Reysol Hiroshima,10,0,0,0,0,0,0
+422,402,556,FCO Waregem,9,0,0,0,0,0,0
+423,895,557,Accrington Victoria,11,0,0,0,0,0,0
+424,363,558,Adelaide Rovers,10,0,0,0,0,0,0
+425,370,559,Sydney Wanderers,10,0,0,0,0,0,0
+426,369,560,Perth Victory,10,0,0,0,0,0,0
+427,365,561,Gosford United,10,0,0,0,0,0,0
+428,368,562,Newcastle City,10,0,0,0,0,0,0
+429,371,563,Wellington Yellows,10,0,0,0,0,0,0
+430,367,565,Melbourne Wanderers,10,0,0,0,0,0,0
+431,364,566,Brisbane Wanderers,10,0,0,0,0,0,0
+432,136,575,Asteras Peristeri,10,0,0,0,0,0,0
+433,399,588,KVC Charleroi,9,0,0,0,0,0,0
+434,396,592,Union Mouscron,9,0,0,0,0,0,0
+435,387,593,Club Bruges,9,0,0,0,0,0,0
+436,398,594,Union Sint-Truiden,9,0,0,0,0,0,0
+437,401,595,CS Beveren,9,0,0,0,0,0,0
+438,13,600,Independiente La Plata,9,16,0,0,0,0,0
+439,421,602,Sport Porto Alegre,9,425,0,0,0,0,0
+440,989,614,London Town,13,0,0,0,0,0,0
+441,507,618,Once Bogotá,10,0,0,0,0,0,0
+442,508,619,Once Manizales,10,0,0,0,0,0,0
+443,493,620,CD Cali,10,0,0,0,0,0,0
+444,555,623,Unido Montevideo,10,0,0,0,0,0,0
+445,556,624,CA Montevideo,10,0,0,0,0,0,0
+446,381,635,AC Mattersburg,10,0,0,0,0,0,0
+447,373,636,Union Mödling,10,0,0,0,0,0,0
+448,286,638,Paisley United,11,0,0,0,0,0,0
+449,285,639,Perth Rangers,11,0,0,0,0,0,0
+450,277,640,Hamilton County,11,0,0,0,0,0,0
+451,284,641,Dingwall Academical,11,0,0,0,0,0,0
+452,674,642,Cumbernauld Albion,13,0,0,0,0,0,0
+453,673,643,Airdrie Rangers,13,0,0,0,0,0,0
+454,288,644,Dundee Academy,12,0,0,0,0,0,0
+455,672,645,Dumfries Thistle,12,0,0,0,0,0,0
+456,443,649,Concordia Kraków,10,0,0,0,0,0,0
+457,434,650,Ruch Krakow,10,0,0,0,0,0,0
+458,437,651,KS Warsaw,10,0,0,0,0,0,0
+459,444,652,Zaglebie Plock,10,0,0,0,0,0,0
+460,698,653,Ankara Blacks,10,0,0,0,0,0,0
+461,91,663,FF Solna,10,0,0,0,0,0,0
+462,102,664,AC Kalmar,10,0,0,0,0,0,0
+463,249,667,Atletico Aguascalientes,9,0,0,0,0,0,0
+464,97,670,AC Helsingborg,10,0,0,0,0,0,0
+465,92,673,BK Gothenburg,10,0,0,0,0,0,0
+466,232,676,Suwon  United,10,0,0,0,0,0,0
+467,223,677,Seoul FC,10,0,0,0,0,0,0
+468,231,679,Seongnam  FC,10,0,0,0,0,0,0
+469,228,680,Jeonju City,10,0,0,0,0,0,0
+470,233,681,Ulsan United,10,0,0,0,0,0,0
+471,230,682,Sangju City,10,0,0,0,0,0,0
+472,104,686,FF Örebro,10,0,0,0,0,0,0
+473,594,689,FC Herning,10,0,0,0,0,0,0
+474,590,690,FF Horsens,10,0,0,0,0,0,0
+475,293,693,AC Lillestrøm,10,0,0,0,0,0,0
+476,301,694,IK Bekkestua,10,0,0,0,0,0,0
+477,296,695,AC Skien,10,0,0,0,0,0,0
+478,295,697,BK Molde,10,0,0,0,0,0,0
+479,303,698,IF Tromsø,10,0,0,0,0,0,0
+480,518,728,Dinamo Pula,10,0,0,0,0,0,0
+481,522,731,Inter Varaždin,10,0,0,0,0,0,0
+482,599,732,IK Randers,10,0,0,0,0,0,0
+483,898,736,Burton upon Trent United,11,0,0,0,0,0,0
+484,438,738,Gornik Łódź,10,0,0,0,0,0,0
+485,612,739,Viktoria Mladá Boleslav,10,0,0,0,0,0,0
+486,162,746,Atletico Napoli,4,0,0,0,0,0,0
+487,54,750,Eintracht Augsburg,8,0,0,0,0,0,0
+488,75,751,Club Lucerne,10,0,0,0,0,0,0
+489,76,752,Club Sion,10,0,0,0,0,0,0
+490,605,753,Zenit Ostrava,10,0,0,0,0,0,0
+491,988,755,Aldershot Invicta,13,0,0,0,0,0,0
+492,546,758,Toronto Reds,9,0,0,0,0,0,0
+493,671,761,Glasgow Rovers,12,0,0,0,0,0,0
+494,134,762,OFI Thessaloniki,10,0,0,0,0,0,0
+495,669,763,Greenock Athletic,12,0,0,0,0,0,0
+496,676,765,Cowdenbeath City,14,0,0,0,0,0,0
+497,681,766,Stirling United,14,0,0,0,0,0,0
+498,962,767,Brechin Academical,14,0,0,0,0,0,0
+499,667,768,Ayr Academy,12,0,0,0,0,0,0
+500,675,769,Kirkcaldy Academy,13,0,0,0,0,0,0
+501,960,770,Peterhead City,13,0,0,0,0,0,0
+502,961,771,Stranraer United,13,0,0,0,0,0,0
+503,958,772,Forfar United,13,0,0,0,0,0,0
+504,665,773,Alloa County,12,0,0,0,0,0,0
+505,680,774,Methil United,13,0,0,0,0,0,0
+506,986,775,Stenhousemuir United,14,0,0,0,0,0,0
+507,666,776,Arbroath Athletic,12,0,0,0,0,0,0
+508,959,778,Montrose United,13,0,0,0,0,0,0
+509,287,779,Dumbarton Athletic,13,0,0,0,0,0,0
+510,678,780,Coatbridge Rangers,14,0,0,0,0,0,0
+511,985,781,Glasgow Athletic,14,0,0,0,0,0,0
+512,984,783,Elgin  FC,14,0,0,0,0,0,0
+513,925,784,Dynamo Jena,11,0,0,0,0,0,0
+514,748,788,Sport La Spezia,9,0,0,0,0,0,0
+515,639,789,AD Las Palmas de Gran Canaria,9,0,0,0,0,0,0
+516,637,790,Atletico Ponferrada,9,0,0,0,0,0,0
+517,47,792,Germania Berlin,8,0,0,0,0,0,0
+518,61,793,Borussia Sinsheim,8,0,0,0,0,0,0
+519,28,795,Antalya Reds,9,0,0,0,0,0,0
+520,45,797,Bursa Light Greens,10,0,0,0,0,0,0
+521,30,798,Rize Blues,9,0,0,0,0,0,0
+522,31,799,Denizli Whites,9,0,0,0,0,0,0
+523,40,801,Konya Whites,9,0,0,0,0,0,0
+524,42,803,Sivas Reds,9,0,0,0,0,0,0
+525,377,805,FK Altach,10,0,0,0,0,0,0
+526,603,809,MFK Uherské Hradiště,10,0,0,0,0,0,0
+527,607,810,Slovan České Budějovice,10,0,0,0,0,0,0
+528,608,811,Fotbal Zlín,10,0,0,0,0,0,0
+529,609,812,Hradec Jablonec ,10,0,0,0,0,0,0
+530,604,813,Fotbal Příbram,10,0,0,0,0,0,0
+531,614,816,FC Olomouc,10,0,0,0,0,0,0
+532,618,817,Zenit Plzeň,10,0,0,0,0,0,0
+533,966,838,Crawley Forest,12,0,0,0,0,0,0
+534,994,839,Dagenham Swifts,13,0,0,0,0,0,0
+535,968,840,Exeter North End,12,0,0,0,0,0,0
+536,969,841,Nailsworth Rovers,12,0,0,0,0,0,0
+537,997,842,Northfleet Sports,13,0,0,0,0,0,0
+538,998,843,Halifax Olympic,13,0,0,0,0,0,0
+539,971,844,Morecambe AFC,12,0,0,0,0,0,0
+540,975,849,Stevenage Forest,12,0,0,0,0,0,0
+541,1005,852,Woking County,13,0,0,0,0,0,0
+542,506,853,Universitario Barranquilla,10,0,0,0,0,0,0
+543,495,855,CD Neiva,10,0,0,0,0,0,0
+544,745,858,FC Frosinone,9,0,0,0,0,0,0
+545,749,859,Sport Castellammare di Stabia,9,0,0,0,0,0,0
+546,159,862,ASD Sassuolo,8,0,0,0,0,0,0
+547,737,868,CFC Cittadella,9,0,0,0,0,0,0
+548,736,872,ACF Pisa,9,0,0,0,0,0,0
+549,81,883,Club Geneva,10,0,0,0,0,0,0
+550,240,904,Club Santiago de Querétaro,9,0,0,0,0,0,0
+551,494,905,Union Bucaramanga,10,0,0,0,0,0,0
+552,500,906,Once Cali,10,0,0,0,0,0,0
+553,498,908,Independiente Cúcuta,10,0,0,0,0,0,0
+554,501,909,Universitario Pasto,10,0,0,0,0,0,0
+555,502,910,Deportes Envigado,10,0,0,0,0,0,0
+556,503,911,Deportivo Medellín,10,0,0,0,0,0,0
+557,496,912,Union Medellín,10,0,0,0,0,0,0
+558,504,916,Union Bogotá,10,0,0,0,0,0,0
+559,499,917,Once Ibagué,10,0,0,0,0,0,0
+560,435,918,Concordia Poznań,10,0,0,0,0,0,0
+561,557,920,CD Montevideo,10,0,0,0,0,0,0
+562,558,921,Independiente Montevideo,10,0,0,0,0,0,0
+563,429,923,SC Recife,10,0,0,0,0,0,0
+564,14,926,CA Mendoza,9,0,0,0,0,0,0
+565,302,932,FF Drammen,10,0,0,0,0,0,0
+566,516,941,Inter Rijeka,10,0,0,0,0,0,0
+567,521,942,Hajduk Koprivnica,10,0,0,0,0,0,0
+568,520,943,RNK Osijek,10,0,0,0,0,0,0
+569,196,947,Sloga Novi Sad,10,0,0,0,0,0,0
+570,197,951,FK Belgrade,10,0,0,0,0,0,0
+571,463,967,Union Rancagua,10,0,0,0,0,0,0
+572,453,969,Independiente Santiago,10,0,0,0,0,0,0
+573,459,970,Unido Coquimbo,10,0,0,0,0,0,0
+574,468,972,CSyD Concepción,10,0,0,0,0,0,0
+575,461,973,Unido Antofagasta,10,0,0,0,0,0,0
+576,455,974,Union Viña del Mar,10,0,0,0,0,0,0
+577,456,975,Racing Talcahuano ,10,0,0,0,0,0,0
+578,457,976,Audax Santiago,10,0,0,0,0,0,0
+579,464,978,CA Santiago,10,0,0,0,0,0,0
+580,454,979,Municipal El Salvador,10,0,0,0,0,0,0
+581,878,997,PEC Almere,10,0,0,0,0,0,0
+582,563,1011,Universidad Montevideo,10,0,0,0,0,0,0
+583,497,1027,Deportivo Bogotá,10,0,0,0,0,0,0
+584,355,1029,CSKA Lviv,10,0,0,0,0,0,0
+585,972,1057,Newport Yellows,12,0,0,0,0,0,0
+586,229,1059,Pohang FC,10,0,0,0,0,0,0
+587,445,1060,GKS Lubin,10,0,0,0,0,0,0
+588,484,1066,Shanghai Blues,9,0,0,0,0,0,0
+589,483,1068,Jinan Oranges,9,0,0,0,0,0,0
+590,487,1069,Tianjin Whites,9,0,0,0,0,0,0
+591,433,1070,Olimpia Kielce,10,0,0,0,0,0,0
+592,430,1074,Wisla Gdynia,10,0,0,0,0,0,0
+593,431,1075,Concordia Zabrze,10,0,0,0,0,0,0
+594,440,1077,Legia Szczecin,10,0,0,0,0,0,0
+595,218,1079,SC Kobe,10,0,0,0,0,0,0
+596,225,1081,Changwon United,10,0,0,0,0,0,0
+597,222,1082,Daegu United,10,0,0,0,0,0,0
+598,226,1083,Incheon FC,10,0,0,0,0,0,0
+599,227,1085,Seogwipo City,10,0,0,0,0,0,0
+600,562,1095,Municipal Montevideo,10,0,0,0,0,0,0
+601,552,1096,Central Montevideo,10,0,0,0,0,0,0
+602,361,1099,FC Luhansk,10,0,0,0,0,0,0
+603,360,1100,Dynamo Poltava,10,0,0,0,0,0,0
+604,862,1109,FSV Hamburg,9,0,0,0,0,0,0
+605,950,1115,CA Boulogne-sur-Mer,12,0,0,0,0,0,0
+606,871,1122,Eintracht Osnabrück,9,0,0,0,0,0,0
+607,869,1123,Borussia Taunusstein,9,0,0,0,0,0,0
+608,491,1152,Changchun Reds,10,0,0,0,0,0,0
+609,474,1153,Beijing Light Greens,9,0,0,0,0,0,0
+610,489,1154,Wuhan Oranges,9,0,0,0,0,0,0
+611,376,1156,Austria Linz,10,0,0,0,0,0,0
+612,239,1180,Atletico Puebla,9,0,0,0,0,0,0
+613,589,1184,AC Aarhus,10,0,0,0,0,0,0
+614,597,1185,AC Lyngby,10,0,0,0,0,0,0
+615,606,1186,Slavia Prague,10,0,0,0,0,0,0
+616,393,1188,Racing Antwerp,9,0,0,0,0,0,0
+617,80,1189,Stade Neuchâtel,10,0,0,0,0,0,0
+618,198,1197,Radnicki Lučani,10,0,0,0,0,0,0
+619,517,1198,NK Zaprešić,10,0,0,0,0,0,0
+620,100,1208,FB Norrköping,10,0,0,0,0,0,0
+621,290,1209,BK Bodø,10,0,0,0,0,0,0
+622,543,1212,San Jose Galaxy,9,0,0,0,0,0,0
+623,37,1226,İstanbul Oranges,9,0,0,0,0,0,0
+624,135,1227,Ethnikos Tripoli,10,0,0,0,0,0,0
+625,783,1237,Audax Salvador,10,0,0,0,0,0,0
+626,551,1239,Sporting Las Piedras,10,0,0,0,0,0,0
+627,549,1240,CSyD Montevideo,10,0,0,0,0,0,0
+628,550,1241,FC Montevideo,10,0,0,0,0,0,0
+629,187,1243,BSK Čukarica,10,0,0,0,0,0,0
+630,309,1248,Zenit Grozny,9,0,0,0,0,0,0
+631,432,1255,Lechia Białystok,10,0,0,0,0,0,0
+632,95,1268,GF Sundsvall,10,0,0,0,0,0,0
+633,691,1277,Eskisehir Reds,10,0,0,0,0,0,0
+634,392,1281,Standard Kortrijk,9,0,0,0,0,0,0
+635,323,1285,Alania Yekaterinburg,9,0,0,0,0,0,0
+636,877,1287,Viktoria Ingolstadt,11,0,0,0,0,0,0
+637,336,1290,HSC Nimes,8,0,0,0,0,0,0
+638,191,1294,Sloga Kruševac,10,0,0,0,0,0,0
+639,189,1295,Spartak  Ivanjica,10,0,0,0,0,0,0
+640,194,1297,Mladost Belgrade,10,0,0,0,0,0,0
+641,631,1298,CF Madrid,9,0,0,0,0,0,0
+642,439,1301,Pogon Gliwice,10,0,0,0,0,0,0
+643,436,1302,Concordia Gdańsk,10,0,0,0,0,0,0
+644,442,1303,MKS Wroclaw,10,0,0,0,0,0,0
+645,629,1313,Gimnastic Girona,9,0,0,0,0,0,0
+646,601,1315,FB Haderslev,10,0,0,0,0,0,0
+647,981,1320,Annan Academy,14,0,0,0,0,0,0
+648,990,1326,Barrow Olympic,13,0,0,0,0,0,0
+649,636,1334,Sport Huesca,9,0,0,0,0,0,0
+650,544,1336,Seattle SC,9,0,0,0,0,0,0
+651,479,1344,Guangzhou Light Blues,9,0,0,0,0,0,0
+652,205,1348,Diamonds Sapporo,10,0,0,0,0,0,0
+653,409,1414,Portuguesa Florianópolis,9,0,0,0,0,0,0
+654,238,1421,CF León,9,0,0,0,0,0,0
+655,561,1425,Audax Montevideo,10,0,0,0,0,0,0
+656,462,1427,Union Iquique,10,0,0,0,0,0,0
+657,460,1428,Deportes Curicó,10,0,0,0,0,0,0
+658,868,1435,Borussia Sandhausen,9,0,0,0,0,0,0
+659,864,1437,KFC Regensburg,9,0,0,0,0,0,0
+660,896,1445,Kingston upon Thames Rangers,11,0,0,0,0,0,0
+661,778,1447,AD Bragança Paulista,10,0,0,0,0,0,0
+662,38,1449,İstanbul Whites FC,9,0,0,0,0,0,0
+663,723,1456,Academica Oliveira de Azeméis,10,0,0,0,0,0,0
+664,790,1457,AD Goiás,10,0,0,0,0,0,0
+665,411,1458,AA Fortaleza,9,0,0,0,0,0,0
+666,740,1465,Esperia Benevento,9,0,0,0,0,0,0
+667,160,1467,FBC Ferrara,8,0,0,0,0,0,0
+668,390,1471,KSC Eupen,9,0,0,0,0,0,0
+669,416,1473,XV Salvador,9,0,0,0,0,0,0
+670,553,1490,Central Melo,10,0,0,0,0,0,0
+671,23,1496,Atletico Santa Fe,9,0,0,0,0,0,0
+672,8,1497,CA Córdoba,9,0,0,0,0,0,0
+673,863,1512,Arminia Kiel,9,0,0,0,0,0,0
+674,858,1513,TSV Heidenheim,9,0,0,0,0,0,0
+675,224,1514,Gangwon-do United,10,0,0,0,0,0,0
+676,427,1515,Inter Campinas,10,0,0,0,0,0,0
+677,481,1516,Zhengzhou Reds,9,0,0,0,0,0,0
+678,475,1517,Beijing Oranges,9,0,0,0,0,0,0
+679,482,1519,Nanjing Blues,9,0,0,0,0,0,0
+680,664,1520,Hangzhou Light Greens,10,0,0,0,0,0,0
+681,478,1521,Guangzhou Reds,9,0,0,0,0,0,0
+682,519,1548,HNK Zagreb,10,0,0,0,0,0,0
+683,395,1560,Union Antwerp,9,0,0,0,0,0,0
+684,241,1563,FC Tijuana,9,0,0,0,0,0,0
+685,3,1569,Tucumán Unidos,9,0,0,0,0,0,0
+686,540,1572,Philadelphia Kickers,9,0,0,0,0,0,0
+687,11,1573,Club Buenos Aires,9,0,0,0,0,0,0
+688,775,1581,CS Goiânia,10,0,0,0,0,0,0
+689,742,1582,FBC Cosenza,9,0,0,0,0,0,0
+690,366,1589,Melbourne Jets,10,0,0,0,0,0,0
+691,217,1591,Diamonds Sendai,10,0,0,0,0,0,0
+692,215,1592,Reysol Hiratsuka,10,0,0,0,0,0,0
+693,291,1595,AC Haugesund,10,0,0,0,0,0,0
+694,901,1604,Fleetwood Invicta,11,0,0,0,0,0,0
+695,200,1611,Sloga Subotica,10,0,0,0,0,0,0
+696,632,1612,Atletico Oviedo,9,0,0,0,0,0,0
+697,774,1614,Inter Belo Horizonte,10,0,0,0,0,0,0
+698,619,1616,Gimnastic Alcorcón,9,0,0,0,0,0,0
+699,547,1619,Vancouver Whites,9,0,0,0,0,0,0
+700,188,1620,Mladost Inđija,10,0,0,0,0,0,0
+701,541,1654,"Portland, OR Scorpions",9,0,0,0,0,0,0
+702,58,1657,TSV Leipzig,6,0,0,0,0,0,0
+703,926,1660,Eintracht Chemnitz,11,0,0,0,0,0,0
+704,931,1662,Dynamo Münster,11,0,0,0,0,0,0
+705,299,1667,IK Sarpsborg,10,0,0,0,0,0,0
+706,313,1673,CSKA Krasnodar,9,0,0,0,0,0,0
+707,654,1677,Jinzhou Reds,10,0,0,0,0,0,0
+708,622,1681,Deportivo Lugo,9,0,0,0,0,0,0
+709,846,1692,SC Paris,9,0,0,0,0,0,0
+710,689,1710,Bolu Reds,10,0,0,0,0,0,0
+711,140,1717,AEL Agrinio,10,0,0,0,0,0,0
+712,7,1721,Paraná Unidos,9,0,0,0,0,0,0
+713,74,1730,Club Lugano,10,0,0,0,0,0,0
+714,394,1737,RFC Ostend,9,0,0,0,0,0,0
+715,6,1742,CS Mar del Plata,9,0,0,0,0,0,0
+716,354,1748,Lokomotiv Oleksandria,10,0,0,0,0,0,0
+717,867,1751,Viktoria Darmstadt,9,0,0,0,0,0,0
+718,465,1759,Deportes La Calera,10,0,0,0,0,0,0
+719,510,1767,Independiente Rionegro,10,0,0,0,0,0,0
+720,193,1770,Mladost Novi Sad,10,0,0,0,0,0,0
+721,380,1771,Austria St.Pölten,10,0,0,0,0,0,0
+722,780,1772,Uniao Criciúma,10,0,0,0,0,0,0
+723,94,1778,BK Falkenberg,10,0,0,0,0,0,0
+724,535,1790,Montreal Blues,9,0,0,0,0,0,0
+725,750,1795,SEF Trapani,9,0,0,0,0,0,0
+726,212,1804,Diamonds Tosu,10,0,0,0,0,0,0
+727,611,1822,Banik Karviná,10,0,0,0,0,0,0
+728,613,1829,Banik Opava,10,0,0,0,0,0,0
+729,383,1835,SV Wolfsberg,10,0,0,0,0,0,0
+730,36,1849,Izmir Reds FC,9,0,0,0,0,0,0
+731,684,1851,Adana Oranges,10,0,0,0,0,0,0
+732,548,1852,Montevideo Wanderers Light Greens,10,0,0,0,0,0,0
+733,554,1856,Colonia Wanderers,10,0,0,0,0,0,0
+734,685,1859,Akhisar Light Greens,10,0,0,0,0,0,0
+735,174,1871,SCU Famalicão,9,0,0,0,0,0,0
+736,849,1881,Orléans Foot,9,0,0,0,0,0,0
+737,945,1883,Paris Foot,12,0,0,0,0,0,0
+738,953,1889,Le Petit-Quevilly Football,12,0,0,0,0,0,0
+739,623,1891,Sport Miranda de Ebro,9,0,0,0,0,0,0
+740,477,1892,Dalian Blues,9,0,0,0,0,0,0
+741,659,1897,Shanghai Blues FC,10,0,0,0,0,0,0
+742,596,1902,FF Hobro,10,0,0,0,0,0,0
+743,486,1905,Shenzhen Reds,9,0,0,0,0,0,0
+744,693,1933,Giresun Whites,10,0,0,0,0,0,0
+745,199,1936,Radnicki Niš,10,0,0,0,0,0,0
+746,942,1958,SCO Ajaccio,12,0,0,0,0,0,0
+747,34,2012,Gaziantep Whites,9,0,0,0,0,0,0
+748,779,2015,Futebol Maceió,10,0,0,0,0,0,0
+749,476,2031,Chongqing Reds,9,0,0,0,0,0,0
+750,714,2054,Academica Mafra,10,0,0,0,0,0,0
+751,372,2058,Sydney City,10,0,0,0,0,0,0
+752,488,2072,Tianjin Blues,9,0,0,0,0,0,0
+753,115,2085,Club Leganés,8,0,0,0,0,0,0
+754,382,2094,SV Hartberg,10,0,0,0,0,0,0
+755,170,2107,Uniao Tondela,9,0,0,0,0,0,0
+756,539,2116,Orlando Rangers,9,0,0,0,0,0,0
+757,534,2121,Minnesota Strikers,9,0,0,0,0,0,0
+758,626,2149,Gimnastic Fuenlabrada,9,0,0,0,0,0,0
+759,786,2174,Esportivo Itápolis,10,0,0,0,0,0,0
+760,754,2189,FBC Chiavari,9,0,0,0,0,0,0
+761,509,2191,Real Boyacá,10,0,0,0,0,0,0
+762,721,2203,GD Faro,10,0,0,0,0,0,0
+763,492,2233,Union Barrancabermeja,10,0,0,0,0,0,0
+764,929,2249,SpVgg Halle an der Saale,11,0,0,0,0,0,0
+765,317,2287,FK Ufa,9,0,0,0,0,0,0
+766,485,2288,Shanghai Reds,9,0,0,0,0,0,0
+767,511,2289,FC Santa Marta,10,0,0,0,0,0,0
+768,683,2313,Adana Blues,10,0,0,0,0,0,0
+769,209,2323,Jubilo Matsumoto,10,0,0,0,0,0,0
+770,936,2327,Sportfreunde Würzburg,11,0,0,0,0,0,0
+771,686,2356,İzmir Blacks,10,0,0,0,0,0,0
+772,412,2379,Atletico Chapecó,9,0,0,0,0,0,0
+773,650,2400,Beijing Blues,10,0,0,0,0,0,0
+774,781,2416,Inter Cuiabá,10,0,0,0,0,0,0
+775,297,2459,FB Trondheim,10,0,0,0,0,0,0
+776,292,2461,BK Kristiansund,10,0,0,0,0,0,0
+777,294,2462,AC Mjøndalen,10,0,0,0,0,0,0
+778,777,2478,America Pelotas,10,0,0,0,0,0,0
+779,505,2523,FC Montería,10,0,0,0,0,0,0
+780,44,2529,Malatya Yellows,9,0,0,0,0,0,0
+781,935,2589,Dynamo Köln,11,0,0,0,0,0,0
+782,628,2598,Racing Almendralejo,9,0,0,0,0,0,0
+783,310,2607,Spartak Tula,9,0,0,0,0,0,0
+784,711,2610,Desportivo Viseu,10,0,0,0,0,0,0
+785,663,2618,Yanji City Reds,10,0,0,0,0,0,0
+786,314,2619,Alania Orenburg,9,0,0,0,0,0,0
+787,195,2628,FK Surdulica,10,0,0,0,0,0,0
+788,105,2636,FC Östersund,10,0,0,0,0,0,0
+789,688,2690,Balıkesir Reds,10,0,0,0,0,0,0
+790,944,2696,Pau Football,12,0,0,0,0,0,0
+791,932,2697,TSG Aspach,11,0,0,0,0,0,0
+792,934,2702,TUS Meppen,11,0,0,0,0,0,0
+793,236,2720,Universidad San Luis Potosi,9,0,0,0,0,0,0
+794,662,2730,Ürümqi Blues,10,0,0,0,0,0,0
+795,515,2731,HNK Velika Gorica,10,0,0,0,0,0,0
+796,694,2735,Hatay Clarets,10,0,0,0,0,0,0
+797,652,2772,Guiyang Light Greens,10,0,0,0,0,0,0
+798,660,2778,Shijiazhuang Yellows,10,0,0,0,0,0,0
+799,776,2802,SC Ribeirão Preto,10,0,0,0,0,0,0
+800,939,2805,Péronnas Football,12,0,0,0,0,0,0
+801,954,2808,Dunkerque Foot,12,0,0,0,0,0,0
+802,415,2814,Gremio Maceió,9,0,0,0,0,0,0
+803,872,2838,Arminia Mannheim,11,0,0,0,0,0,0
+804,982,2840,Aberdeen FC,14,0,0,0,0,0,0
+805,787,2848,Aguia Ponte Grossa,10,0,0,0,0,0,0
+806,999,2859,Harrogate Victoria,13,0,0,0,0,0,0
+807,991,2876,Borehamwood Invicta,13,0,0,0,0,0,0
+808,785,2881,Gremio Londrina,10,0,0,0,0,0,0
+809,875,2899,Viktoria Krefeld,11,0,0,0,0,0,0
+810,357,2916,CSKA Donetsk,10,0,0,0,0,0,0
+811,350,2917,FC Chernihiv,10,0,0,0,0,0,0
+812,712,2941,Sporting Casa Pia,10,0,0,0,0,0,0
+813,924,2968,Viktoria Magdeburg,11,0,0,0,0,0,0
+814,716,2969,Sporting Almada,10,0,0,0,0,0,0
+815,1003,2976,Sutton Rangers,13,0,0,0,0,0,0
+816,27,2978,Antalya Oranges,9,0,0,0,0,0,0
+817,101,2995,AC Uppsala,10,0,0,0,0,0,0
+818,937,3009,SO Béziers,12,0,0,0,0,0,0
+819,996,3030,Eastleigh United,13,0,0,0,0,0,0
+820,480,3047,Shijiazhuang Reds,9,0,0,0,0,0,0
+821,658,3048,Qingdao Yellows,10,0,0,0,0,0,0
+822,995,3084,Dover Olympic,13,0,0,0,0,0,0
+823,687,3144,İzmir Dark Blues,10,0,0,0,0,0,0
+824,695,3148,Istanbul Yellows,10,0,0,0,0,0,0
+825,384,3161,ATSV Wattens,10,0,0,0,0,0,0
+826,90,3163,GF Eskilstuna,10,0,0,0,0,0,0
+827,993,3209,Chorley Albion,13,0,0,0,0,0,0
+828,537,3210,New York Roughnecks,9,0,0,0,0,0,0
+829,987,3220,Warton Wanderers,13,0,0,0,0,0,0
+830,1002,3224,Solihull Argyle,13,0,0,0,0,0,0
+831,992,3226,Bromley Casuals,13,0,0,0,0,0,0
+832,1001,3232,Maidenhead City,13,0,0,0,0,0,0
+833,840,3297,Chambly Football,9,0,0,0,0,0,0
+834,949,3299,Avranches Football,12,0,0,0,0,0,0
+835,316,3320,Zenit Tambov,9,0,0,0,0,0,0
+836,699,3342,FC İstanbul Reds,10,0,0,0,0,0,0
+837,696,3343,Ankara Purples FC,10,0,0,0,0,0,0
+838,697,3344,İzmir Yellows,10,0,0,0,0,0,0
+839,692,3345,Istanbul Whites,10,0,0,0,0,0,0
+840,747,3354,US Pordenone,9,0,0,0,0,0,0
+841,143,3385,PAS Lamia,10,0,0,0,0,0,0
+842,190,3404,Mladost Šabac,10,0,0,0,0,0,0
+843,657,3443,Taiyuan Whites,10,0,0,0,0,0,0
+844,782,3547,CS Sorocaba,10,0,0,0,0,0,0
+845,441,3606,Concordia Częstochowa,10,0,0,0,0,0,0
+846,951,3653,Concarneau Foot,12,0,0,0,0,0,0
+847,946,3862,OGC Cholet,12,0,0,0,0,0,0
+848,244,3877,Deportivo Chihuahua,9,0,0,0,0,0,0
+849,847,3905,HSC Rodez,9,0,0,0,0,0,0
+850,524,3910,Atlanta Hammerheads,9,0,0,0,0,0,0
+851,655,3912,Meizhou Reds,10,0,0,0,0,0,0
+852,928,3984,TSV Zwickau,11,0,0,0,0,0,0
+853,938,4020,EA Lyon,12,0,0,0,0,0,0
+854,943,4025,OGC Le Puy-en-Velay,12,0,0,0,0,0,0
+855,974,4077,Salford Wanderers,12,0,0,0,0,0,0
+856,356,4139,FK Hlevakha,10,0,0,0,0,0,0
+857,947,4223,Toulon Foot,12,0,0,0,0,0,0
+858,529,4243,Cincinnati Revolution,9,0,0,0,0,0,0
+859,532,4260,Los Angeles Eleven,9,0,0,0,0,0,0
+860,724,4290,Uniao Vila Franca de Xira,10,0,0,0,0,0,0
+861,653,4303,Harbin Blues,10,0,0,0,0,0,0
+862,656,4378,Nantong Blues,10,0,0,0,0,0,0
+863,661,4379,Mianyang Yellows,10,0,0,0,0,0,0
+864,941,4424,Villefranche-sur-Saône Football,12,0,0,0,0,0,0
+865,940,4454,Borgo Football,12,0,0,0,0,0,0
+866,9,4518,AD Santiago del Estero,9,0,0,0,0,0,0
+867,690,4579,Erzurum Blues,10,0,0,0,0,0,0
+868,983,4583,Edinburgh Athletic,14,0,0,0,0,0,0
+869,315,4605,CSKA Sochi,9,0,0,0,0,0,0
+870,651,4874,Meizhou Yellows,10,0,0,0,0,0,0
+871,201,4890,Spartak Bačka Topola,10,0,0,0,0,0,0
+872,358,5119,Zenit Dnipro,10,0,0,0,0,0,0
+873,144,5138,Asteras Volos,10,0,0,0,0,0,0
+874,352,5206,Lokomotiv Lviv,10,0,0,0,0,0,0
+875,1012,8,Boston Swifts,0,0,0,0,0,0,0
+876,913,28,Darlington Swifts,0,0,0,0,0,0,0
+877,1011,39,Kidderminster Victoria,0,0,0,0,0,0,0
+878,1014,92,York Albion,0,0,0,0,0,0,0
+879,1013,480,Chester Spartans,0,0,0,0,0,0,0
+880,918,632,Hereford AFC,0,0,0,0,0,0,0
+881,1006,837,Altrincham Rovers,0,0,0,0,0,0,0
+882,978,846,Southport Spartans,0,0,0,0,0,0,0
+883,1015,847,St Albans Rovers,0,0,0,0,0,0,0
+884,1016,851,Weymouth Olympic,0,0,0,0,0,0,0
+885,1017,1225,Farsley Sports,0,0,0,0,0,0,0
+886,1018,1322,Kettering County,0,0,0,0,0,0,0
+887,1019,1325,Eastbourne Rangers,0,0,0,0,0,0,0
+888,1020,1541,Gateshead Borough,0,0,0,0,0,0,0
+889,1021,1605,Bath Spartans,0,0,0,0,0,0,0
+890,1022,1725,Telford Trinity,0,0,0,0,0,0,0
+891,1023,1726,Alfreton Casuals,0,0,0,0,0,0,0
+892,1024,1727,Braintree United,0,0,0,0,0,0,0
+893,1025,2039,Dartford Forest,0,0,0,0,0,0,0
+894,1026,2213,Guiseley Casuals,0,0,0,0,0,0,0
+895,1027,2404,Welling Albion,0,0,0,0,0,0,0
+896,1028,2857,Chelmsford Hotspur,0,0,0,0,0,0,0
+897,1029,2861,Gloucester Rangers,0,0,0,0,0,0,0
+898,1030,2862,Tonbridge Rangers,0,0,0,0,0,0,0
+899,1031,2900,Havant Town,0,0,0,0,0,0,0
+900,1032,2975,Brackley Borough,0,0,0,0,0,0,0
+901,1033,2977,Bradford FC,0,0,0,0,0,0,0
+902,1034,3222,Whitnash Albion,0,0,0,0,0,0,0
+903,1035,3223,Marston Albion,0,0,0,0,0,0,0
+904,1036,3227,Canvey Island Argyle,0,0,0,0,0,0,0
+905,1037,3230,Hemel Hempstead Harriers,0,0,0,0,0,0,0
+906,1009,3234,Wealdstone Hotspur,0,0,0,0,0,0,0
+907,1038,3565,Blyth Albion,0,0,0,0,0,0,0
+908,1039,3891,Ashton-under-Lyne North End,0,0,0,0,0,0,0
+909,1008,3892,Maidstone County,0,0,0,0,0,0,0
+910,1040,4068,Billericay Casuals,0,0,0,0,0,0,0
+911,1041,4084,King's Lynn Swifts,0,0,0,0,0,0,0
+912,1042,4088,Chippenham Argyle,0,0,0,0,0,0,0
+913,1043,4091,Hungerford AFC,0,0,0,0,0,0,0
+914,1044,4094,London Olympic,0,0,0,0,0,0,0
+915,1045,4095,London Harriers,0,0,0,0,0,0,0
+916,1046,4819,Spennymoor Albion,0,0,0,0,0,0,0
+917,1047,4949,Slough Casuals,0,0,0,0,0,0,0
+918,1048,5369,Dorking Victoria,0,0,0,0,0,0,0
+919,640,488,Sport Alicante,0,0,0,0,0,0,0
+920,643,144,Gimnastic Córdoba,0,0,0,0,0,0,0
+921,648,166,Racing Huelva,0,0,0,0,0,0,0
+922,1049,167,CF Salamanca,0,0,0,0,0,0,0
+923,1050,150,Sport Tarragona,0,0,0,0,0,0,0
+924,641,164,Deportivo Murcia,0,0,0,0,0,0,0
+925,1051,1524,Atletico Cartagena,0,0,0,0,0,0,0
+926,645,747,Club Castellón,0,0,0,0,0,0,0
+927,642,1745,Atletico Sabadell,0,0,0,0,0,0,0
+928,1052,1530,SD Irún,0,0,0,0,0,0,0
+929,1053,1893,Sport Palma de Mallorca,0,0,0,0,0,0,0
+930,1054,3871,Club Majadahonda,0,0,0,0,0,0,0
+931,1055,160,AD Ferrol,0,0,0,0,0,0,0
+932,1056,1978,Racing Guijuelo,0,0,0,0,0,0,0
+933,1057,1656,SD León,0,0,0,0,0,0,0
+934,1058,1739,AD Logroño,0,0,0,0,0,0,0
+935,1059,2168,Sport Sangonera la Verde,0,0,0,0,0,0,0
+936,1060,1955,Atletico Burgos,0,0,0,0,0,0,0
+937,1061,1977,AD Badalona,0,0,0,0,0,0,0
+938,1062,2026,Racing Llagostera,0,0,0,0,0,0,0
+939,1063,2049,Racing Amorebieta-Etxano,0,0,0,0,0,0,0
+940,646,152,AD Lleida,0,0,0,0,0,0,0
+941,1064,1974,Atletico Melilla,0,0,0,0,0,0,0
+942,1065,3340,SD Marbella,0,0,0,0,0,0,0
+943,1066,1842,Racing Coruxo,0,0,0,0,0,0,0
+944,1067,1939,Real Orihuela,0,0,0,0,0,0,0
+945,1068,2152,Deportivo Tudela,0,0,0,0,0,0,0
+946,1069,4968,AD Ibiza Town,0,0,0,0,0,0,0
+947,1070,2087,Racing San Sebastián de los Reyes,0,0,0,0,0,0,0
+948,1071,159,UD Pontevedra,0,0,0,0,0,0,0
+949,1072,93,SSD Bergamo,0,0,0,0,0,0,0
+950,1073,94,FC Arezzo,0,0,0,0,0,0,0
+951,757,97,SEF Bari,0,0,0,0,0,0,0
+952,762,101,Polisportiva Catania,0,0,0,0,0,0,0
+953,1074,102,SS Catanzaro,0,0,0,0,0,0,0
+954,1075,103,SSD Cesena,0,0,0,0,0,0,0
+955,758,116,ACF Modena,0,0,0,0,0,0,0
+956,1076,122,ACF Reggio Calabria,0,0,0,0,0,0,0
+957,772,126,Sport Siena,0,0,0,0,0,0,0
+958,768,127,Polisportiva Terni,0,0,0,0,0,0,0
+959,764,130,SEF Trieste,0,0,0,0,0,0,0
+960,763,134,SS Vicenza,0,0,0,0,0,0,0
+961,1077,476,SF Rimini,0,0,0,0,0,0,0
+962,1078,477,Virtus Avellino,0,0,0,0,0,0,0
+963,1079,856,CFC Padua,0,0,0,0,0,0,0
+964,1080,865,SSD Pistoia,0,0,0,0,0,0,0
+965,1081,867,Union Monza,0,0,0,0,0,0,0
+966,756,871,CFC Novara,0,0,0,0,0,0,0
+967,760,874,Union Busto Arsizio,0,0,0,0,0,0,0
+968,1082,877,Unicusano San Benedetto del Tronto,0,0,0,0,0,0,0
+969,1083,879,Polisportiva Cava de' Tirreni,0,0,0,0,0,0,0
+970,1084,892,CFC Ravenna,0,0,0,0,0,0,0
+971,1085,894,Union Teramo,0,0,0,0,0,0,0
+972,770,1337,SS Reggio Emilia,0,0,0,0,0,0,0
+973,1086,1461,Unicusano Pagani,0,0,0,0,0,0,0
+974,1087,1463,SSD Potenza,0,0,0,0,0,0,0
+975,1088,1464,US Lecco,0,0,0,0,0,0,0
+976,1089,1468,SS Crema,0,0,0,0,0,0,0
+977,759,1586,SS Alessandria,0,0,0,0,0,0,0
+978,1090,1644,FC Gubbio,0,0,0,0,0,0,0
+979,1091,1670,Virtus Bolzano,0,0,0,0,0,0,0
+980,761,1671,SF Como,0,0,0,0,0,0,0
+981,1092,1773,Polisportiva Carrara,0,0,0,0,0,0,0
+982,773,1861,Fortis Carpi,0,0,0,0,0,0,0
+983,166,1874,Virtus Vercelli,0,0,0,0,0,0,0
+984,1093,1932,Atletico Salò (BS) e Lonato del Garda (BS),0,0,0,0,0,0,0
+985,1094,2430,Polisportiva Meda,0,0,0,0,0,0,0
+986,1095,2440,Unicusano Fano,0,0,0,0,0,0,0
+987,1096,2447,ACD Pontedera,0,0,0,0,0,0,0
+988,1097,2749,US Caserta,0,0,0,0,0,0,0
+989,1098,2971,Aurora Verona,0,0,0,0,0,0,0
+990,1099,3353,Fortis Gorgonzola,0,0,0,0,0,0,0
+991,1100,3860,SF Rieti,0,0,0,0,0,0,0
+992,1101,3872,Aurora Pesaro,0,0,0,0,0,0,0
+993,1102,3873,Polisportiva Fermo,0,0,0,0,0,0,0
+994,1103,3919,AC Vibo Valentia,0,0,0,0,0,0,0
+995,1104,3970,Atletico Monopoli,0,0,0,0,0,0,0
+996,1105,4228,FBC Imola,0,0,0,0,0,0,0
+997,1106,4428,Calcio Bisceglie,0,0,0,0,0,0,0
+998,1107,4456,ACF Piancastagnaio,0,0,0,0,0,0,0
+999,1108,4517,SSD Gozzano,0,0,0,0,0,0,0
+1000,1109,4538,Unicusano Francavilla Fontana,0,0,0,0,0,0,0
+1001,1110,4551,Atletico Viterbo,0,0,0,0,0,0,0
+1002,1111,4552,ASD Olbia,0,0,0,0,0,0,0
+1003,1112,4553,FC Piacenza,0,0,0,0,0,0,0
+1004,1113,4711,Fortis Arzignano,0,0,0,0,0,0,0
+1005,1114,4730,Calcio Rende,0,0,0,0,0,0,0
+1006,1115,4880,ACF Lentini,0,0,0,0,0,0,0
+1007,1116,5044,Unicusano Picerno,0,0,0,0,0,0,0
+1008,1117,5232,CFC Turin,0,0,0,0,0,0,0
+1009,854,742,Tours Football,0,0,0,0,0,0,0
+1010,956,1289,Vannes Football,0,0,0,0,0,0,0
+1011,1118,1755,Fréjus Football,0,0,0,0,0,0,0
+1012,852,342,Sedan Football,0,0,0,0,0,0,0
+1013,1119,3298,US Marseille,0,0,0,0,0,0,0
+1014,1120,3863,SCO Les Herbiers,0,0,0,0,0,0,0
+1015,346,436,USL Sète,0,0,0,0,0,0,0
+1016,1121,1956,Olympique Epinal,0,0,0,0,0,0,0
+1017,1122,4021,Saint-Gratien Foot,0,0,0,0,0,0,0
+1018,1123,3539,OGC Bordeaux,0,0,0,0,0,0,0
+1019,1124,3160,Drancy Foot,0,0,0,0,0,0,0
+1020,1125,3544,RC Chasselay,0,0,0,0,0,0,0
+1021,1126,2806,HSC Colomiers,0,0,0,0,0,0,0
+1022,1127,4696,Marignane Football,0,0,0,0,0,0,0
+1023,1128,4983,Fleury-Mérogis Foot,0,0,0,0,0,0,0
+1024,855,4455,Martigues Football,0,0,0,0,0,0,0
+1025,1129,3980,HSC Bergerac,0,0,0,0,0,0,0
+1026,1130,4693,Annecy Foot,0,0,0,0,0,0,0
+1027,1131,4150,Poissy Football,0,0,0,0,0,0,0
+1028,1132,4984,FCO Schiltigheim,0,0,0,0,0,0,0
+1029,1133,4697,EA Saint-Maur-des-Fossés,0,0,0,0,0,0,0
+1030,1134,3540,CA Belfort,0,0,0,0,0,0,0
+1031,1135,4012,Lavans-lès-Saint-Claude Foot,0,0,0,0,0,0,0
+1032,1136,4319,Granville Football,0,0,0,0,0,0,0
+1033,1137,4694,ASM Romorantin-Lanthenay,0,0,0,0,0,0,0
+1034,1138,4704,Stade Andrézieux-Bouthéon,0,0,0,0,0,0,0
+1035,1139,4022,OGC Vitré,0,0,0,0,0,0,0
+1036,1140,4695,Chartres Football,0,0,0,0,0,0,0
+1037,1141,4225,AJ Boulogne-Billancourt,0,0,0,0,0,0,0
+1038,1142,4703,Croix Football,0,0,0,0,0,0,0
+1039,1143,1288,Alemannia Frankfurt,0,0,0,0,0,0,0
+1040,1144,388,TUS Aachen,0,0,0,0,0,0,0
+1041,1145,1434,SV Aalen,0,0,0,0,0,0,0
+1042,1146,387,VFR Saarbrücken,0,0,0,0,0,0,0
+1043,1147,409,VFR Oberhausen,0,0,0,0,0,0,0
+1044,1148,2211,Sportfreunde Köln,0,0,0,0,0,0,0
+1045,1149,486,Eintracht Offenbach am Main,0,0,0,0,0,0,0
+1046,1150,1753,Rot-Weiss Spiesen-Elversberg,0,0,0,0,0,0,0
+1047,66,412,MSV Essen,0,0,0,0,0,0,0
+1048,1151,410,Borussia Erfurt,0,0,0,0,0,0,0
+1049,1152,2056,Rot-Weiss Lotte,0,0,0,0,0,0,0
+1050,1153,484,TUS Burghausen,0,0,0,0,0,0,0
+1051,1154,1438,Rot-Weiss Wuppertal,0,0,0,0,0,0,0
+1052,873,2715,Sportfreunde Homburg,0,0,0,0,0,0,0
+1053,1155,2321,SC Worms,0,0,0,0,0,0,0
+1054,1156,2701,TSV Rehden,0,0,0,0,0,0,0
+1055,1157,2142,Dynamo Oldenburg,0,0,0,0,0,0,0
+1056,1158,3566,VFR Berlin,0,0,0,0,0,0,0
+1057,1159,3277,TSG Nordhausen,0,0,0,0,0,0,0
+1058,1160,2761,Arminia Berlin,0,0,0,0,0,0,0
+1059,700,512,Samsun Whites,0,0,0,0,0,0,0
+1060,707,794,Manisa Whites,0,0,0,0,0,0,0
+1061,1161,796,Gaziantep Blacks,0,0,0,0,0,0,0
+1062,704,802,Adapazarı Light Greens,0,0,0,0,0,0,0
+1063,705,1220,Ankara Purples,0,0,0,0,0,0,0
+1064,702,1606,Karabük Reds,0,0,0,0,0,0,0
+1065,1162,1850,Elazığ Clarets,0,0,0,0,0,0,0
+1066,1163,2083,Şanlıurfa Limes,0,0,0,0,0,0,0
+1067,1164,2457,Istanbul Purples,0,0,0,0,0,0,0
+1068,1165,2530,Tokat Clarets,0,0,0,0,0,0,0
+1069,1166,2736,Ankara Clarets,0,0,0,0,0,0,0
+1070,1167,2740,Bandırma Clarets,0,0,0,0,0,0,0
+1071,1168,2742,İstanbul Reds,0,0,0,0,0,0,0
+1072,1169,2744,Tarsus Yellows,0,0,0,0,0,0,0
+1073,1170,2746,İstanbul Blues FC,0,0,0,0,0,0,0
+1074,1171,2751,Fethiye Blues,0,0,0,0,0,0,0
+1075,1172,2770,Kahramanmaras Whites,0,0,0,0,0,0,0
+1076,1173,2880,Bayrampasa Light Greens,0,0,0,0,0,0,0
+1077,1174,3046,Gümüshane Reds,0,0,0,0,0,0,0
+1078,1175,3106,İnegöl Clarets,0,0,0,0,0,0,0
+1079,1176,3141,Kırklareli Light Greens,0,0,0,0,0,0,0
+1080,1177,3142,Konya Whites FC,0,0,0,0,0,0,0
+1081,1178,3149,Istanbul Blues,0,0,0,0,0,0,0
+1082,1179,3986,Ankara Blues,0,0,0,0,0,0,0
+1083,1180,3988,Diyarbakır Reds,0,0,0,0,0,0,0
+1084,1181,3989,Sivas Reds FC,0,0,0,0,0,0,0
+1085,1182,4291,Niğde Dark Blues,0,0,0,0,0,0,0
+1086,1183,4294,Sancaktepe Reds,0,0,0,0,0,0,0
+1087,1184,4298,Kastamonu Reds,0,0,0,0,0,0,0
+1088,1185,4306,Gebze Yellows,0,0,0,0,0,0,0
+1089,1186,4308,Manisa Light Greens,0,0,0,0,0,0,0
+1090,1187,4555,Zonguldak Reds,0,0,0,0,0,0,0
+1091,1188,4556,Ankara Light Greens,0,0,0,0,0,0,0
+1092,1189,5108,Bodrum Light Greens,0,0,0,0,0,0,0
+1093,1190,5109,Afyonkarahisar Purples,0,0,0,0,0,0,0
+1094,1191,5205,Usak Reds,0,0,0,0,0,0,0
+1095,796,299,EC Caxias do Sul,0,0,0,0,0,0,0
+1096,1192,305,Desportivo São Caetano ,0,0,0,0,0,0,0
+1097,1193,603,Esportivo Recife,0,0,0,0,0,0,0
+1098,1194,3005,America Tombos,0,0,0,0,0,0,0
+1099,1195,922,Futebol Recife,0,0,0,0,0,0,0
+1100,800,2063,FC Joinville,0,0,0,0,0,0,0
+1101,798,289,Futebol Taguatinga,0,0,0,0,0,0,0
+1102,1196,924,CS Natal,0,0,0,0,0,0,0
+1103,795,302,Futebol Belém,0,0,0,0,0,0,0
+1104,1197,1419,America Santo André,0,0,0,0,0,0,0
+1105,1198,3017,AD João Pessoa,0,0,0,0,0,0,0
+1106,799,1232,EC São Paulo,0,0,0,0,0,0,0
+1107,791,2395,Inter São Luís,0,0,0,0,0,0,0
+1108,1199,1785,AD Natal,0,0,0,0,0,0,0
+1109,1200,3506,Atletico Aracaju,0,0,0,0,0,0,0
+1110,1201,1233,CA Ipatinga,0,0,0,0,0,0,0
+1111,1202,2476,CA Belém,0,0,0,0,0,0,0
+1112,1203,2378,Aguia Rio de Janeiro,0,0,0,0,0,0,0
+1113,1204,3018,Futebol Saquarema ,0,0,0,0,0,0,0
+1114,1205,2444,SC Campina Grande,0,0,0,0,0,0,0
+1115,1206,3426,Futebol Araraquara,0,0,0,0,0,0,0
+1116,1207,2815,Futebol Rio de Janeiro,0,0,0,0,0,0,0
+1117,1208,2446,Sport Catalão,0,0,0,0,0,0,0
+1118,1209,3776,Atletico Patos de Minas,0,0,0,0,0,0,0
+1119,1210,3066,CA Taubaté,0,0,0,0,0,0,0
+1120,1211,2396,FC Campina Grande (PB),0,0,0,0,0,0,0
+1121,1212,3067,Sport Juazeiro,0,0,0,0,0,0,0
+1122,1213,3246,Portuguesa Novo Hamburgo,0,0,0,0,0,0,0
+1123,792,3062,Desportivo Mooca,0,0,0,0,0,0,0
+1124,1214,3438,Independente Nova Lima,0,0,0,0,0,0,0
+1125,1215,3057,Portuguesa Cabo Frio (RJ),0,0,0,0,0,0,0
+1126,1216,2475,Sport Volta Redonda,0,0,0,0,0,0,0
+1127,1217,3511,Futebol Alagoinhas,0,0,0,0,0,0,0
+1128,1218,1896,Independente Varginha,0,0,0,0,0,0,0
+1129,1219,1650,CS Duque de Caxias,0,0,0,0,0,0,0
+1130,1220,2850,Atletico Erechim,0,0,0,0,0,0,0
+1131,1221,3523,Portuguesa Maringá,0,0,0,0,0,0,0
+1132,1222,3074,AA Anápolis,0,0,0,0,0,0,0
+1133,1223,3436,AD São José dos Campos,0,0,0,0,0,0,0
+1134,1224,3032,"Portuguesa Fortaleza,CE",0,0,0,0,0,0,0
+1135,1225,377,FC Bucharest,0,0,0,0,0,0,0
+1136,1226,379,Dinamo Bucharest,0,0,0,0,0,0,0
+1137,1227,730,Academica Cluj-Napoca,0,0,0,0,0,0,0
+1138,1228,829,Viitorul Iasi,0,0,0,0,0,0,0
+1139,1229,1300,ACS Medias,0,0,0,0,0,0,0
+1140,1230,1556,FC Giurgiu,0,0,0,0,0,0,0
+1141,1231,1806,ACS Constanţa,0,0,0,0,0,0,0
+1142,1232,1916,Sporting Botosani,0,0,0,0,0,0,0
+1143,1233,2236,Metalul Pitești,0,0,0,0,0,0,0
+1144,1234,2500,CFR Târgoviște,0,0,0,0,0,0,0
+1145,1235,2883,Sporting Craiova,0,0,0,0,0,0,0
+1146,1236,3633,Gloria Voluntari,0,0,0,0,0,0,0
+1147,1237,4550,Gloria Sfântu Gheorghe,0,0,0,0,0,0,0
+1148,1238,4755,CFR Sibiu,0,0,0,0,0,0,0

@@ -1,0 +1,1186 @@
+{
+  "Files": [
+    {
+      "Name": "sharedassets2.assets",
+      "Assets": [
+        {
+          "PathID": 41,
+          "Name": "SM_Player_Hair_02_Normals",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 42,
+          "Name": "SponsorLogoSM",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 43,
+          "Name": "SM_Player_Kit_Mask_Sponsor",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 44,
+          "Name": "sound-off",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 45,
+          "Name": "SM_Player",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 46,
+          "Name": "playerdot",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 47,
+          "Name": "Banner_C",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 48,
+          "Name": "SM_Player_Gloves_Mask",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 49,
+          "Name": "pitch-background",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 50,
+          "Name": "SM21LogoTexture",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 51,
+          "Name": "SponsorBannerSM",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 52,
+          "Name": "PlayerShadow",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 53,
+          "Name": "SM_Player_Hair_02",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 54,
+          "Name": "AngledPlayer",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 55,
+          "Name": "Lightmap-0_comp_light",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 56,
+          "Name": "sm21-banner-5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 57,
+          "Name": "Lightmap-0_comp_dir",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 58,
+          "Name": "MedicCross",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 59,
+          "Name": "SM_Player_Skin_Mask",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 60,
+          "Name": "SM21_Player_Kit_Trim_2",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 61,
+          "Name": "SM_Player_LP_Skin_Normal",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 62,
+          "Name": "SurroundingGrassLarge",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 63,
+          "Name": "CircleFade",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 64,
+          "Name": "SM_Player_Smoothness",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 65,
+          "Name": "Sparkle2",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 66,
+          "Name": "AngledPlayerMask",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 67,
+          "Name": "BallHighlightArea",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 68,
+          "Name": "GoalDotComBanner",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 69,
+          "Name": "Hair_Male_Short_Short_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 70,
+          "Name": "skin_Player_Jacket_Long_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 71,
+          "Name": "Cam",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 72,
+          "Name": "boomMic_LOD2",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 73,
+          "Name": "Hair_Male_Short_Medium_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 74,
+          "Name": "skin_Beard_Goatee_Small_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 75,
+          "Name": "Trophy_build3:polySurface21",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 76,
+          "Name": "Hair_Male_Cropped_VShort_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 77,
+          "Name": "Bottle_LOD1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 78,
+          "Name": "Hair_Male_Cropped_Messy_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 79,
+          "Name": "Manager",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 80,
+          "Name": "Hair_Male_Ponytail_Long_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 81,
+          "Name": "SeatedCamera:polySurface49",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 82,
+          "Name": "pCylinder1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 83,
+          "Name": "Hair_Male_Dreadlocks_Cropped_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 84,
+          "Name": "Hair_Male_Cropped_High_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 85,
+          "Name": "Hair_Male_Afro_Massive_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 86,
+          "Name": "Hair_Male_Cropped_Medium_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 87,
+          "Name": "boomMic_LOD1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 88,
+          "Name": "polySurface14",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 89,
+          "Name": "Hair_Male_Ponytail_Bun_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 90,
+          "Name": "Hair_Male_Cropped_Fringe_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 91,
+          "Name": "SeatedCamera:polySurface48Seated_Camera",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 92,
+          "Name": "skin_Beard_Stubble_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 93,
+          "Name": "Hair_Male_Dreadlocks_Long_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 94,
+          "Name": "polySurface13",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 95,
+          "Name": "Cam",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 96,
+          "Name": "skin_Player_Trousers_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 97,
+          "Name": "skin_Player_Bib_Base2",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 98,
+          "Name": "Hair_Male_Cropped_Short_Base_BS",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 99,
+          "Name": "Body",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 100,
+          "Name": "polySurface16",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 101,
+          "Name": "Body",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 102,
+          "Name": "skin_Player_Bib_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 103,
+          "Name": "skin_Player_Bib_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 104,
+          "Name": "Cube",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 105,
+          "Name": "Body",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 106,
+          "Name": "RefCard",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 107,
+          "Name": "Head",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 108,
+          "Name": "TidyBeard02",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 109,
+          "Name": "Moustache",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 110,
+          "Name": "Goatee02",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 111,
+          "Name": "Stubble02",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 112,
+          "Name": "Stubble02",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 113,
+          "Name": "BushyBeard02",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 114,
+          "Name": "rightGlove",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 115,
+          "Name": "leftGlove",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 116,
+          "Name": "Afro_01",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 117,
+          "Name": "Hair_Medium_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 118,
+          "Name": "Hair_Medium_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 119,
+          "Name": "skin_Player_Trousers_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 120,
+          "Name": "skin_Player_Trousers_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 121,
+          "Name": "skin_Beard_Goatee_Tache_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 122,
+          "Name": "Cam",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 123,
+          "Name": "skin_Player_Trousers_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 124,
+          "Name": "Hair_Male_Long_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 125,
+          "Name": "skin_Player_Jacket_Short_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 126,
+          "Name": "Hair_Male_Long_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 127,
+          "Name": "Hair_Male_Mohican_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 128,
+          "Name": "skin_Beard_Stubble_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 129,
+          "Name": "Hair_Male_Short_High_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 130,
+          "Name": "CamOperator_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 131,
+          "Name": "Cam",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 132,
+          "Name": "Body",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 133,
+          "Name": "Hair_Male_Dreadlocks_Medium_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 134,
+          "Name": "TVCamera_LOD1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 135,
+          "Name": "Cap",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 136,
+          "Name": "TVCamera_LOD2",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 137,
+          "Name": "Body",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 138,
+          "Name": "polySurface21",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 139,
+          "Name": "skin_Player_Bib_Base1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 140,
+          "Name": "Hair_Male_Short_Receeding_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 141,
+          "Name": "Hair_Male_Shaved_Receeding_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 142,
+          "Name": "Hair_Male_Shaved_Receeding_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 143,
+          "Name": "TVCamera_LOD0",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 144,
+          "Name": "skin_Player_Jacket_Short_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 145,
+          "Name": "Hair_Male_Shaved_Receeding_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 146,
+          "Name": "skin_Beard_Tidy_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 147,
+          "Name": "skin_Beard_Goatee_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 148,
+          "Name": "skin_Player_Hoody_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 149,
+          "Name": "Hair_Male_Afro_Normal_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 150,
+          "Name": "Bottle_LOD2",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 151,
+          "Name": "Bottle_LOD0",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 152,
+          "Name": "pCube9",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 153,
+          "Name": "boomMic_LOD0",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 154,
+          "Name": "skin_Beard_Bushy_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 155,
+          "Name": "skin_Beard_Bushy_01_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 156,
+          "Name": "Banner",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 157,
+          "Name": "skin_Player_Trousers_Base",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 475,
+          "Name": "roar02-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 476,
+          "Name": "whistle1-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 477,
+          "Name": "Crowd Clapping and Whistles",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 478,
+          "Name": "crowd2-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 479,
+          "Name": "goal02-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 480,
+          "Name": "Crowd boo",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 481,
+          "Name": "Fireworks",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 482,
+          "Name": "crowdInt2-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 483,
+          "Name": "Crowd clapping",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 484,
+          "Name": "kicks03-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 485,
+          "Name": "miss03-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 486,
+          "Name": "jeer01-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 487,
+          "Name": "Crowd roar",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 488,
+          "Name": "Crowd Celebrating",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 489,
+          "Name": "fmiss04-mon22",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 490,
+          "Name": "ReflectionProbe-0",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 491,
+          "Name": "ReflectionProbe-1",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets3.assets",
+      "Assets": [
+        {
+          "PathID": 3,
+          "Name": "Lightmap-0_comp_light",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 4,
+          "Name": "Lightmap-0_comp_dir",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 5,
+          "Name": "ReflectionProbe-0",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 6,
+          "Name": "ReflectionProbe-1",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 7,
+          "Name": "kloppenheim_02_2k",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets1.assets",
+      "Assets": [
+        {
+          "PathID": 3,
+          "Name": "morale_04",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 4,
+          "Name": "circle-notch",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 5,
+          "Name": "Nochange",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 6,
+          "Name": "grey_arrowUpWhite",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 7,
+          "Name": "morale_09",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 8,
+          "Name": "morale_06",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 9,
+          "Name": "morale_08",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10,
+          "Name": "musicnote",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11,
+          "Name": "check-circle",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 14,
+          "Name": "ReflectionProbe-5",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 15,
+          "Name": "ReflectionProbe-1",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 16,
+          "Name": "ReflectionProbe-4",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 17,
+          "Name": "ReflectionProbe-2",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 18,
+          "Name": "ReflectionProbe-3",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 19,
+          "Name": "green_point_park_2k",
+          "Type": "Cubemap"
+        },
+        {
+          "PathID": 20,
+          "Name": "ReflectionProbe-0",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets6.assets",
+      "Assets": [
+        {
+          "PathID": 6,
+          "Name": "Lightmap-0_comp_light",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 7,
+          "Name": "GradientGlow",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 8,
+          "Name": "Lightmap-0_comp_dir",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 9,
+          "Name": "TopBarImg_Blue_2021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10,
+          "Name": "PodiumBaseTex",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11,
+          "Name": "Hoardings",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 12,
+          "Name": "Circle",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 20,
+          "Name": "ReflectionProbe-0",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets4.assets",
+      "Assets": []
+    },
+    {
+      "Name": "unity_builtin_extra",
+      "Assets": []
+    },
+    {
+      "Name": "unity default resources",
+      "Assets": [
+        {
+          "PathID": 10001,
+          "Name": "Soft",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10103,
+          "Name": "Font Texture",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10200,
+          "Name": "pSphere1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10202,
+          "Name": "Cube",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10203,
+          "Name": "pCylinder1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10204,
+          "Name": "pPlane1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10205,
+          "Name": "polySurface2",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10206,
+          "Name": "Cylinder",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10207,
+          "Name": "Sphere",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10208,
+          "Name": "Capsule",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10209,
+          "Name": "Plane",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10210,
+          "Name": "Quad",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10211,
+          "Name": "Icosphere",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10212,
+          "Name": "icosahedron",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10213,
+          "Name": "pyramid",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10400,
+          "Name": "UnityWatermark-small",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10401,
+          "Name": "EscToExit_back",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10402,
+          "Name": "EscToExit_Text",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10403,
+          "Name": "UnitySplash-cube",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10406,
+          "Name": "UnityWatermark-trial-big",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10407,
+          "Name": "UnityWatermark-trial",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10408,
+          "Name": "UnityWatermark-beta",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10409,
+          "Name": "UnityWatermark-edu",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10410,
+          "Name": "UnityWatermark-dev",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10411,
+          "Name": "WarningSign",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10413,
+          "Name": "UnityWatermark-proto",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10414,
+          "Name": "UnityWatermarkPlugin-beta",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11001,
+          "Name": "box",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11002,
+          "Name": "button active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11003,
+          "Name": "button hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11004,
+          "Name": "button on hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11005,
+          "Name": "button on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11006,
+          "Name": "button",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11007,
+          "Name": "horizontal scrollbar thumb",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11008,
+          "Name": "horizontal scrollbar",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11009,
+          "Name": "horizontalslider",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11010,
+          "Name": "slider thumb active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11011,
+          "Name": "slider thumb",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11012,
+          "Name": "slidert humb hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11013,
+          "Name": "toggle active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11014,
+          "Name": "toggle hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11015,
+          "Name": "toggle on hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11016,
+          "Name": "toggle on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11017,
+          "Name": "toggle on active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11018,
+          "Name": "toggle",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11019,
+          "Name": "vertical scrollbar thumb",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11020,
+          "Name": "vertical scrollbar",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11021,
+          "Name": "verticalslider",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11022,
+          "Name": "window on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11023,
+          "Name": "window",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11024,
+          "Name": "textfield",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11025,
+          "Name": "textfield on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11026,
+          "Name": "textfield hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11993,
+          "Name": "TemplateAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 11995,
+          "Name": "VisualTreeAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 11998,
+          "Name": "StyleSheet",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 12001,
+          "Name": "GUISkin",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 13312,
+          "Name": "Tile",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 13313,
+          "Name": "TileBase",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 15000,
+          "Name": "UnitySplash-HolographicTrackingLoss",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 19000,
+          "Name": "TextSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19001,
+          "Name": "FontAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19002,
+          "Name": "TextSpriteAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19003,
+          "Name": "TextGradientPreset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19004,
+          "Name": "TextStyleSheet",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19100,
+          "Name": "VectorImage",
+          "Type": "MonoScript"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets5.assets",
+      "Assets": []
+    }
+  ]
+}
