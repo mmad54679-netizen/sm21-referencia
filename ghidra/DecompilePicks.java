@@ -27,6 +27,7 @@ public class DecompilePicks extends GhidraScript {
             if (line.isEmpty()) continue;
             if (System.currentTimeMillis() - t0 > budgetMs) {
                 left.addAll(lines.subList(i, lines.size()));
+                Files.write(Paths.get(listPath + ".todo"), left);
                 break;
             }
             done++;
@@ -51,6 +52,7 @@ public class DecompilePicks extends GhidraScript {
                 fail++;
             }
             w.flush();
+            Files.write(Paths.get(listPath + ".todo"), lines.subList(i + 1, lines.size()));
         }
         w.close();
         Files.write(Paths.get(listPath + ".todo"), left);

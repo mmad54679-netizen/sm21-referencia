@@ -1,0 +1,13 @@
+0x109f9c0 cTactics$$.ctor
+0x10a0580 cTactics$$.ctor
+0x125d744 Tactics$$GetFormationPositionName
+0x125d804 Tactics$$GetFormationPosition
+0x125d8c4 Tactics$$GetRoleThreat
+0x125d8e8 Tactics$$GetTacticalPosFromPosition
+0x125da88 Tactics$$GetRoleName
+0x125db14 Tactics$$GetRoleSpriteName
+0x125db7c Tactics$$GetMarkingPosPriority
+0x125dc50 Tactics$$.ctor
+0x125dc58 Tactics$$.cctor
+0x125d4ec TacticInfo$$.ctor
+0x153b424 LiveMatchTacticTeamInfo$$.ctor
