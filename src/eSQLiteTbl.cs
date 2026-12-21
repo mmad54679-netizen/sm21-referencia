@@ -1,0 +1,24 @@
+public enum eSQLiteTbl
+{
+	FixtureTbl,
+	FixtureClubTbl,
+	GameDisciplinaryEventTbl,
+	GameInjuryEventTbl,
+	GameSubEventTbl,
+	GameGoalEventTbl,
+	GameAssistEventTbl,
+	PlayerStaticTbl,
+	CareerItemTbl,
+	PlayerAwardTbl,
+	PlayerInjuryTbl,
+	PlayerInjuryHistoryTbl,
+	RetiredPlayerTbl,
+	BidTbl,
+	ContractInfoTbl,
+	LoanProfileTbl,
+	RatingBandingGroupTbl,
+	SquadProfileTbl,
+	TransferHistoryTbl,
+	TransferProfileTbl,
+	BestTeamAwardTbl
+}

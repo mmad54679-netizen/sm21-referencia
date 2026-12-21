@@ -1,0 +1,21 @@
+public enum TutorialPosition
+{
+	TopLeft,
+	TopCentre,
+	TopRight,
+	MiddleLeft,
+	MiddleCentre,
+	MiddleRight,
+	BottomLeft,
+	BottomCentre,
+	BottomRight,
+	TopLeftSmall,
+	TopCentreSmall,
+	TopRightSmall,
+	MiddleLeftSmall,
+	MiddleCentreSmall,
+	MiddleRightSmall,
+	BottomLeftSmall,
+	BottomCentreSmall,
+	BottomRightSmall
+}

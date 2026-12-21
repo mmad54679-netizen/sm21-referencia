@@ -1,0 +1,19 @@
+public enum ResponseEffectID
+{
+	None,
+	Concern_RefuseRequest,
+	Concern_RefuseRequestAndTransferList,
+	Concern_ClubStatus_BigImprovement,
+	Concern_ClubStatus_ModerateImprovement,
+	Concern_Wage_NewContractImmediately,
+	Concern_Wage_NewContractWithinYear,
+	Concern_GameTime_MoreNextMonths,
+	Concern_GameTime_MoreThisSeason,
+	Concern_GameTime_MoreNextSeason,
+	Concern_SquadStatus_GiveExpected,
+	Concern_SquadStatus_Compromise,
+	Concern_SquadStatus_AtLeastBackup,
+	Concern_TransferRequest_Allow,
+	Concern_TransferRequest_AllowEndOfSeason,
+	Concern_RefuseRequestAndLowerSquadStatus
+}

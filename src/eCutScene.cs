@@ -1,0 +1,21 @@
+public enum eCutScene
+{
+	None,
+	BehindNet,
+	TeamMatchDetails,
+	TunnelEntrance,
+	PrematchLineup,
+	Postmatch,
+	GoalCelebration,
+	PostMatchWin,
+	PostMatchDraw,
+	TrophyCelebration,
+	PenaltyShootout,
+	PenaltyShootout2,
+	Subs,
+	HalfTime,
+	RefereeWarning,
+	RefereeYellowCard,
+	RefereeRedCard,
+	BadFoul
+}

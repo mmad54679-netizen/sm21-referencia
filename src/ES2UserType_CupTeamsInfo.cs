@@ -1,0 +1,22 @@
+public class ES2UserType_CupTeamsInfo : ES2Type
+{
+	public override void Write(object obj, ES2Writer writer)
+	{
+		throw null;
+	}
+
+	public override object Read(ES2Reader reader)
+	{
+		throw null;
+	}
+
+	public override void WriteNonAlloc(ES2Writer writer)
+	{
+		throw null;
+	}
+
+	public ES2UserType_CupTeamsInfo()
+	{
+		throw null;
+	}
+}

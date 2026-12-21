@@ -1,0 +1,11 @@
+public enum formationActions
+{
+	NONE,
+	PRESSURE_POB,
+	MARKING,
+	HOLDING,
+	PRESS_BALL,
+	KEEPER_CHARGE,
+	MAKE_RUN,
+	BREAK_MARKER
+}

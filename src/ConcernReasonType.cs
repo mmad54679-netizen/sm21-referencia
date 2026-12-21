@@ -1,0 +1,21 @@
+public enum ConcernReasonType
+{
+	Null,
+	SquadStatusNotNeeded,
+	SquadStatusTransferListed,
+	SquadStatusLowForAge,
+	SquadStatusBelowExpected,
+	GameTimeHighForSquadStatus,
+	GameTimeLowForSquadStatus,
+	ClubStatusTooLow,
+	ContractWage,
+	ClubResults,
+	PlayerForm,
+	ColourCode,
+	MultipleBrokenPromises,
+	SquadStatusPromiseBroken,
+	GameTimePromiseBroken,
+	ClubStatusPromiseBroken,
+	TransferRequestPromiseBroken,
+	ContractWagePromiseBroken
+}

@@ -1,0 +1,11 @@
+public enum indyTypes
+{
+	NONE,
+	SLIDING,
+	DIVING,
+	THROWIN,
+	PASSING,
+	FALLING,
+	OCCUPIED,
+	INJURED
+}

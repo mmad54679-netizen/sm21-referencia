@@ -1,0 +1,20 @@
+public enum AwardType
+{
+	ClubPlayerMonth,
+	LeaguePlayerMonth,
+	LeagueTeamMonth,
+	ClubPlayerYear,
+	LeaguePlayerYear,
+	LeagueYoungPlayerYear,
+	LeagueGoldenBoot,
+	LeagueGoldenGlove,
+	LeaguePlaymaker,
+	LeagueTeamYear,
+	ContiTeamYear,
+	WorldPlayerYear,
+	WorldGKYear,
+	WorldPlayerYearRunnerUp,
+	WorldGKYearRunnerUp,
+	Goal50,
+	NxGnU19
+}
