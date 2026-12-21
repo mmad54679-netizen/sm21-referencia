@@ -1,0 +1,200 @@
+0x18dbf30 ES2Reader$$ReadDictionary<int, PlayerData>
+0x18dbf30 ES2Reader$$ReadDictionary<int, PlayerShortlist>
+0x18dbf30 ES2Reader$$ReadDictionary<int, PlayerStatusInfo>
+0x18dbf30 ES2Reader$$ReadDictionary<int, PlayerTrainingAttributeReportList>
+0x18dbf30 ES2Reader$$ReadDictionary<int, Scout>
+0x18dbf30 ES2Reader$$ReadDictionary<int, ScoutedAttributesPlayer>
+0x18dbf30 ES2Reader$$ReadDictionary<int, StadiumData>
+0x18dbf30 ES2Reader$$ReadDictionary<int, Staff>
+0x18dbf30 ES2Reader$$ReadDictionary<int, TrainingPlayer>
+0x18dbf30 ES2Reader$$ReadDictionary<int, YouthPredictedRatings>
+0x18dbf30 ES2Reader$$ReadDictionary<int, object>
+0x18dc024 ES2Reader$$ReadDictionary<int, object>
+0x18dc190 ES2Reader$$ReadDictionary<int, float>
+0x18dc284 ES2Reader$$ReadDictionary<int, float>
+0x18dc3ec ES2Reader$$ReadDictionary<object, short>
+0x18dc3ec ES2Reader$$ReadDictionary<string, short>
+0x18dc4e0 ES2Reader$$ReadDictionary<object, short>
+0x18dc64c ES2Reader$$ReadDictionary<object, object>
+0x18dc64c ES2Reader$$ReadDictionary<string, CareerEntryList>
+0x18dc64c ES2Reader$$ReadDictionary<string, SeasonHistory>
+0x18dc64c ES2Reader$$ReadDictionary<string, SeasonStatsContainer>
+0x18dc740 ES2Reader$$ReadDictionary<object, object>
+0x18dc8ac ES2Reader$$ReadDictionary<object, object>
+0x18dc9cc ES2Reader$$ReadEncryptedDictionary<CompStatsInfo, object>
+0x18dcb10 ES2Reader$$ReadEncryptedDictionary<byte, bool>
+0x18dcc54 ES2Reader$$ReadEncryptedDictionary<byte, byte>
+0x18dcd98 ES2Reader$$ReadEncryptedDictionary<byte, object>
+0x18dcedc ES2Reader$$ReadEncryptedDictionary<short, double>
+0x18dd020 ES2Reader$$ReadEncryptedDictionary<short, short>
+0x18dd164 ES2Reader$$ReadEncryptedDictionary<short, object>
+0x18dd2a8 ES2Reader$$ReadEncryptedDictionary<int, DateTime>
+0x18dd3ec ES2Reader$$ReadEncryptedDictionary<int, double>
+0x18dd530 ES2Reader$$ReadEncryptedDictionary<int, short>
+0x18dd674 ES2Reader$$ReadEncryptedDictionary<int, int>
+0x18dd7b8 ES2Reader$$ReadEncryptedDictionary<int, object>
+0x18dd8fc ES2Reader$$ReadEncryptedDictionary<int, float>
+0x18dda40 ES2Reader$$ReadEncryptedDictionary<object, short>
+0x18ddb84 ES2Reader$$ReadEncryptedDictionary<object, object>
+0x18ddcc8 ES2Reader$$ReadPropertyDictionary<object, object>
+0x18de480 ES2Reader$$ReadEncryptedHashSet<object>
+0x18de5b4 ES2Reader$$ReadHashSet<object>
+0x18de684 ES2Reader$$ReadHashSet<object>
+0x18de7a8 ES2Reader$$ReadHashSet<object>
+0x1927d04 ES2Reader$$Read<object>
+0x1927e54 ES2Reader$$Read<ES2AutoSaveManager>
+0x1927e54 ES2Reader$$Read<object>
+0x1927f58 ES2Reader$$Read<Mesh>
+0x1927f58 ES2Reader$$Read<object>
+0x1928030 ES2Reader$$ReadArray<object>
+0x1928124 ES2Reader$$ReadArray<object>
+0x1928228 ES2Reader$$ReadArray<object>
+0x1928300 ES2Reader$$ReadEncrypted<object>
+0x1928434 ES2Reader$$ReadEncryptedArray<object>
+0x1928568 ES2Reader$$ReadEncryptedList<object>
+0x192869c ES2Reader$$ReadList<object>
+0x1928794 ES2Reader$$ReadList<object>
+0x192886c ES2Reader$$ReadList<object>
+0x193ea7c ES2Reader$$Read<ButtonInfo>
+0x193ec10 ES2Reader$$Read<CompStatsInfo>
+0x193eda0 ES2Reader$$Read<CupTeamsInfo>
+0x193ef34 ES2Reader$$Read<bool>
+0x193f004 ES2Reader$$Read<bool>
+0x193f19c ES2Reader$$Read<byte>
+0x193f26c ES2Reader$$Read<byte>
+0x193f3fc ES2Reader$$Read<DateTime>
+0x193f4cc ES2Reader$$Read<DateTime>
+0x193f65c ES2Reader$$Read<double>
+0x193f72c ES2Reader$$Read<double>
+0x193f8bc ES2Reader$$Read<short>
+0x193f98c ES2Reader$$Read<short>
+0x193fb1c ES2Reader$$Read<int>
+0x193fbec ES2Reader$$Read<int>
+0x193fd7c ES2Reader$$Read<AwardType>
+0x193fd7c ES2Reader$$Read<ChallengeLimitations>
+0x193fd7c ES2Reader$$Read<ChallengeOptional>
+0x193fd7c ES2Reader$$Read<ChallengeOptionalModifier>
+0x193fd7c ES2Reader$$Read<ChallengeSubType>
+0x193fd7c ES2Reader$$Read<ChallengeType>
+0x193fd7c ES2Reader$$Read<ClubObjectiveLength>
+0x193fd7c ES2Reader$$Read<ClubObjectiveSubType>
+0x193fd7c ES2Reader$$Read<ClubObjectiveType>
+0x193fd7c ES2Reader$$Read<ConcernReasonType>
+0x193fd7c ES2Reader$$Read<ContinentalCompStatus>
+0x193fd7c ES2Reader$$Read<ContinentalWinnersQualifyStatus>
+0x193fd7c ES2Reader$$Read<CupTypeID>
+0x193fd7c ES2Reader$$Read<Int32Enum>
+0x193fd7c ES2Reader$$Read<MessageButtonType>
+0x193fd7c ES2Reader$$Read<MessageID>
+0x193fd7c ES2Reader$$Read<MessageSubType>
+0x193fd7c ES2Reader$$Read<PlayerPromise.PlayerPromiseStatus>
+0x193fd7c ES2Reader$$Read<ResponseEffectID>
+0x193fd7c ES2Reader$$Read<Sponsor.PaymentType>
+0x193fd7c ES2Reader$$Read<TaskType>
+0x193fd7c ES2Reader$$Read<Training.TrainingSession>
+0x193fe4c ES2Reader$$Read<Int32Enum>
+0x193ffdc ES2Reader$$Read<long>
+0x19400ac ES2Reader$$Read<long>
+0x194023c ES2Reader$$Read<AchievementsTracker>
+0x194023c ES2Reader$$Read<CareerEntryList>
+0x194023c ES2Reader$$Read<ChallengeLimitation>
+0x194023c ES2Reader$$Read<ClubConfidence>
+0x194023c ES2Reader$$Read<ClubMessage>
+0x194023c ES2Reader$$Read<ClubObjectivesList>
+0x194023c ES2Reader$$Read<ConcernsTriggerClubResults>
+0x194023c ES2Reader$$Read<ConcernsTriggerClubStatus>
+0x194023c ES2Reader$$Read<ConcernsTriggerColourCode>
+0x194023c ES2Reader$$Read<ConcernsTriggerContractWage>
+0x194023c ES2Reader$$Read<ConcernsTriggerGameTime>
+0x194023c ES2Reader$$Read<ConcernsTriggerPlayerForm>
+0x194023c ES2Reader$$Read<ConcernsTriggerSquadStatus>
+0x194023c ES2Reader$$Read<ContractInfo>
+0x194023c ES2Reader$$Read<Cup>
+0x194023c ES2Reader$$Read<FacilityManager>
+0x194023c ES2Reader$$Read<FacilityUnlock>
+0x194023c ES2Reader$$Read<FirstFixtureDetails>
+0x194023c ES2Reader$$Read<Fixture>
+0x194023c ES2Reader$$Read<FixtureSetList>
+0x194023c ES2Reader$$Read<GameDaysElapsedShort>
+0x194023c ES2Reader$$Read<JobApplicationManager>
+0x194023c ES2Reader$$Read<LeagueEconomy>
+0x194023c ES2Reader$$Read<MainChallenge>
+0x194023c ES2Reader$$Read<ManagedClubProfile>
+0x194023c ES2Reader$$Read<MatchMessage>
+0x194023c ES2Reader$$Read<Mesh>
+0x194023c ES2Reader$$Read<MessageCup>
+0x194023c ES2Reader$$Read<MessageFixture>
+0x194023c ES2Reader$$Read<PlayerConcernClubResults>
+0x194023c ES2Reader$$Read<PlayerConcernClubStatus>
+0x194023c ES2Reader$$Read<PlayerConcernColourCode>
+0x194023c ES2Reader$$Read<PlayerConcernContractWage>
+0x194023c ES2Reader$$Read<PlayerConcernGameTime>
+0x194023c ES2Reader$$Read<PlayerConcernPlayerForm>
+0x194023c ES2Reader$$Read<PlayerConcernPlayerFormExtra>
+0x194023c ES2Reader$$Read<PlayerConcernSquadStatus>
+0x194023c ES2Reader$$Read<PlayerConcernSquadStatusExtra>
+0x194023c ES2Reader$$Read<PlayerConcernsManagedClub>
+0x194023c ES2Reader$$Read<PlayerConcernsManager>
+0x194023c ES2Reader$$Read<PlayerConcernsPromiseManager>
+0x194023c ES2Reader$$Read<PlayerConcernsScheduler>
+0x194023c ES2Reader$$Read<PlayerHiddenAttributes>
+0x194023c ES2Reader$$Read<PlayerMessage>
+0x194023c ES2Reader$$Read<PlayerRespawnProfile>
+0x194023c ES2Reader$$Read<PlayerTeamCohesion>
+0x194023c ES2Reader$$Read<Schedule>
+0x194023c ES2Reader$$Read<ScoutSearch>
+0x194023c ES2Reader$$Read<Season>
+0x194023c ES2Reader$$Read<Sponsor>
+0x194023c ES2Reader$$Read<Sprite>
+0x194023c ES2Reader$$Read<TacticAction>
+0x194023c ES2Reader$$Read<TacticInfo>
+0x194023c ES2Reader$$Read<TasklistManager>
+0x194023c ES2Reader$$Read<Texture2D>
+0x194023c ES2Reader$$Read<TrainingManager>
+0x194023c ES2Reader$$Read<TrainingReportSummary>
+0x194023c ES2Reader$$Read<Transfers>
+0x194023c ES2Reader$$Read<UsersChallenge>
+0x194023c ES2Reader$$Read<YouthManager>
+0x194023c ES2Reader$$Read<cInstructions>
+0x194023c ES2Reader$$Read<cTactics>
+0x194023c ES2Reader$$Read<object>
+0x194023c ES2Reader$$Read<string>
+0x194030c ES2Reader$$Read<object>
+0x194048c ES2Reader$$Read<object>
+0x1940580 ES2Reader$$Read<sbyte>
+0x1940650 ES2Reader$$Read<sbyte>
+0x19407e0 ES2Reader$$Read<float>
+0x19408b0 ES2Reader$$Read<float>
+0x1940a40 ES2Reader$$Read<ushort>
+0x1940b10 ES2Reader$$Read<ushort>
+0x1940ca0 ES2Reader$$Read<BoneWeight>
+0x1940e4c ES2Reader$$Read<Bounds>
+0x1940f40 ES2Reader$$Read<Bounds>
+0x19410f8 ES2Reader$$Read<Color32>
+0x1941284 ES2Reader$$Read<Color>
+0x1941354 ES2Reader$$Read<Color>
+0x19414ec ES2Reader$$Read<GradientAlphaKey>
+0x1941678 ES2Reader$$Read<GradientColorKey>
+0x1941830 ES2Reader$$Read<Matrix4x4>
+0x19419ec ES2Reader$$Read<Quaternion>
+0x1941abc ES2Reader$$Read<Quaternion>
+0x1941c54 ES2Reader$$Read<Quaternion>
+0x1941d48 ES2Reader$$Read<Rect>
+0x1941e18 ES2Reader$$Read<Rect>
+0x1941fb0 ES2Reader$$Read<Vector2>
+0x1942080 ES2Reader$$Read<Vector2>
+0x194220c ES2Reader$$Read<Vector3>
+0x19422dc ES2Reader$$Read<Vector3>
+0x1942470 ES2Reader$$Read<Vector3>
+0x1942564 ES2Reader$$Read<Vector4>
+0x1942634 ES2Reader$$Read<Vector4>
+0x19427cc ES2Reader$$ReadEncrypted<ButtonInfo>
+0x194290c ES2Reader$$ReadEncrypted<CompStatsInfo>
+0x1942a40 ES2Reader$$ReadEncrypted<CupTeamsInfo>
+0x1942b74 ES2Reader$$ReadEncrypted<bool>
+0x1942ca8 ES2Reader$$ReadEncrypted<byte>
+0x1942ddc ES2Reader$$ReadEncrypted<DateTime>
+0x1942f10 ES2Reader$$ReadEncrypted<double>
+0x194304c ES2Reader$$ReadEncrypted<short>
+0x1943180 ES2Reader$$ReadEncrypted<int>
+0x19432b4 ES2Reader$$ReadEncrypted<Int32Enum>

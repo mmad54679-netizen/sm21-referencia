@@ -1,0 +1,200 @@
+0x1850fc4 UI.<LoadCompletedChallenge>d__225$$MoveNext
+0x1851688 UI.<LoadCompletedChallenge>d__225$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x1851690 UI.<LoadCompletedChallenge>d__225$$System.Collections.IEnumerator.Reset
+0x18516f0 UI.<LoadCompletedChallenge>d__225$$System.Collections.IEnumerator.get_Current
+0x1852040 UI.<NewChallengeCoroutine>d__223$$.ctor
+0x185206c UI.<NewChallengeCoroutine>d__223$$System.IDisposable.Dispose
+0x1852070 UI.<NewChallengeCoroutine>d__223$$MoveNext
+0x18524fc UI.<NewChallengeCoroutine>d__223$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x1852504 UI.<NewChallengeCoroutine>d__223$$System.Collections.IEnumerator.Reset
+0x1852564 UI.<NewChallengeCoroutine>d__223$$System.Collections.IEnumerator.get_Current
+0x185256c UI.<NewGameCoroutine>d__224$$.ctor
+0x1852598 UI.<NewGameCoroutine>d__224$$System.IDisposable.Dispose
+0x185259c UI.<NewGameCoroutine>d__224$$MoveNext
+0x1852d08 UI.<NewGameCoroutine>d__224$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x1852d10 UI.<NewGameCoroutine>d__224$$System.Collections.IEnumerator.Reset
+0x1852d70 UI.<NewGameCoroutine>d__224$$System.Collections.IEnumerator.get_Current
+0x18535e0 UI.<ShowHideSidebar>d__196$$.ctor
+0x185360c UI.<ShowHideSidebar>d__196$$System.IDisposable.Dispose
+0x1853610 UI.<ShowHideSidebar>d__196$$MoveNext
+0x1853844 UI.<ShowHideSidebar>d__196$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x185384c UI.<ShowHideSidebar>d__196$$System.Collections.IEnumerator.Reset
+0x18538ac UI.<ShowHideSidebar>d__196$$System.Collections.IEnumerator.get_Current
+0x22a75f4 oldGUI$$OnGUI
+0x22a77d8 oldGUI$$.ctor
+0x130a9b8 AdGlobalSettingsOBJ$$.ctor
+0x130a9c8 AdGlobalSettingsOBJ$$get_AdLength
+0x130a9d0 AdGlobalSettingsOBJ$$set_AdLength
+0x130a9d8 AdGlobalSettingsOBJ$$get_AdType
+0x130a9e0 AdGlobalSettingsOBJ$$set_AdType
+0x130a9e8 AdGlobalSettingsOBJ$$get_NumAdsToRequest
+0x130a9f0 AdGlobalSettingsOBJ$$set_NumAdsToRequest
+0x130a9f8 AdGlobalSettingsOBJ$$get_OwnAdPercentage
+0x130aa00 AdGlobalSettingsOBJ$$set_OwnAdPercentage
+0x130a9c0 AdGlobalSettingsOBJDesktop$$.ctor
+0x130aa08 AdGlobalSettingsOBJDesktop$$get_AdLength
+0x130aa10 AdGlobalSettingsOBJDesktop$$set_AdLength
+0x130aa18 AdGlobalSettingsOBJDesktop$$get_AdType
+0x130aa20 AdGlobalSettingsOBJDesktop$$set_AdType
+0x130aa28 AdGlobalSettingsOBJDesktop$$get_NumAdsToRequest
+0x130aa30 AdGlobalSettingsOBJDesktop$$set_NumAdsToRequest
+0x130aa38 AdGlobalSettingsOBJDesktop$$get_OwnAdPercentage
+0x130aa40 AdGlobalSettingsOBJDesktop$$set_OwnAdPercentage
+0x130aa48 AdsController$$Awake
+0x130ab68 AdsController$$ShouldShowInterstitial
+0x130ad10 AdsController$$PayingUserInterstitalLogic
+0x130ae3c AdsController$$NonPayingUserInterstitalLogic
+0x130b08c AdsController$$RandomisedFreePackVideoReward
+0x130b318 AdsController$$ShowRewardVideo
+0x130b4bc AdsController$$SetDynamicUserID
+0x130b534 AdsController$$ShowRewardVideoPlacementRandomReward
+0x130b758 AdsController$$ShowRewardVideoPlacement
+0x130b8e8 AdsController$$RegisterUser
+0x130b960 AdsController$$AcceptConsent
+0x130b988 AdsController$$RejectConsent
+0x130b9b0 AdsController$$ResetVariables
+0x130b9c4 AdsController$$GiveMatchReward
+0x130bd78 AdsController$$GiveCashReward
+0x130bef0 AdsController$$GiveTeamFitnessReward
+0x130c090 AdsController$$GiveSuspensionBoostReward
+0x130c618 AdsController$$GiveChemistryBoostReward
+0x130ca08 AdsController$$GiveHealBoostReward
+0x130ccb4 AdsController$$GiveFitnessBoostReward
+0x130cf60 AdsController$$GiveMoraleBoostReward
+0x130d1d8 AdsController$$GiveScoutReportReward
+0x130d3f4 AdsController$$GiveTrainingReward
+0x130d4e8 AdsController$$GiveFacilityUpgradeReduceReward
+0x130d714 AdsController$$GiveStadiumUpgradeReduceReward
+0x130db20 AdsController$$GivePreMatchPlayerBoostReward
+0x130dc38 AdsController$$GiveFreePackReward
+0x130dc6c AdsController$$LoadInterstitial
+0x130ddcc AdsController$$ShowInterstitial
+0x130dea8 AdsController$$RewardVideoFreePackHandle
+0x130df28 AdsController$$Update
+0x130e59c AdsController$$TrackRewardAdWatched
+0x130e7c4 AdsController$$SetBaseAdValues
+0x130e830 AdsController$$Init
+0x130edf4 AdsController$$OnApplicationPause
+0x130ee28 AdsController$$IsRewardVideoAvailable
+0x130ee30 AdsController$$RewardedVideoAdOpenedEvent
+0x130ee90 AdsController$$RewardedVideoAdClosedEvent
+0x130eef0 AdsController$$RewardedVideoAvailabilityChangedEvent
+0x130eefc AdsController$$RewardedVideoAdStartedEvent
+0x130ef00 AdsController$$RewardedVideoAdEndedEvent
+0x130ef04 AdsController$$RewardedVideoAdRewardedEvent
+0x130ef10 AdsController$$RewardedVideoAdShowFailedEvent
+0x130ef7c AdsController$$InterstitialAdLoadFailedEvent
+0x130efe8 AdsController$$InterstitialAdShowSucceededEvent
+0x130f110 AdsController$$InterstitialAdShowFailedEvent
+0x130f17c AdsController$$InterstitialAdClickedEvent
+0x130f180 AdsController$$InterstitialAdClosedEvent
+0x130f1e0 AdsController$$InterstitialAdReadyEvent
+0x130f1e4 AdsController$$InterstitialAdOpenedEvent
+0x130f244 AdsController$$ShowOfferwall
+0x130f44c AdsController$$SendOfferwallOpenedTrackingEvent
+0x130f4e4 AdsController$$OfferwallAvailableEvent
+0x130f4e8 AdsController$$OfferwallOpenedEvent
+0x130f548 AdsController$$OfferwallShowFailedEvent
+0x130f5a8 AdsController$$OfferwallAdCreditedEvent
+0x130f5ac AdsController$$GetOfferwallCreditsFailedEvent
+0x130f5b0 AdsController$$OfferwallClosedEvent
+0x130f610 AdsController$$.ctor
+0x130f628 AdsController$$<GiveSuspensionBoostReward>b__48_0
+0x130f64c AdsController$$<GiveChemistryBoostReward>b__49_0
+0x130f670 AdsController$$<GiveHealBoostReward>b__50_0
+0x130f694 AdsController$$<GiveFitnessBoostReward>b__51_0
+0x130f6b8 AdsController$$<GiveMoraleBoostReward>b__52_0
+0x1346bb0 AudioController.<FadeOut>d__21$$.ctor
+0x1346e88 AudioController.<FadeOut>d__21$$System.IDisposable.Dispose
+0x1346e8c AudioController.<FadeOut>d__21$$MoveNext
+0x1346f88 AudioController.<FadeOut>d__21$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x1346f90 AudioController.<FadeOut>d__21$$System.Collections.IEnumerator.Reset
+0x1346ff0 AudioController.<FadeOut>d__21$$System.Collections.IEnumerator.get_Current
+0x13485d8 BadFoulCutSceneController$$Init
+0x13485dc BadFoulCutSceneController$$Update
+0x13485e0 BadFoulCutSceneController$$.ctor
+0x11f021c CombineRoads$$Update
+0x11f0268 CombineRoads$$CombineAllRoads
+0x11f0818 CombineRoads$$.ctor
+0x166f154 CrashSubmit.<UploadPart>d__9$$.ctor
+0x166f188 CrashSubmit.<UploadPart>d__9$$System.IDisposable.Dispose
+0x166f1b4 CrashSubmit.<UploadPart>d__9$$<>m__Finally1
+0x166f274 CrashSubmit.<UploadPart>d__9$$MoveNext
+0x166f9b0 CrashSubmit.<UploadPart>d__9$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x166f9b8 CrashSubmit.<UploadPart>d__9$$System.Collections.IEnumerator.Reset
+0x166fa18 CrashSubmit.<UploadPart>d__9$$System.Collections.IEnumerator.get_Current
+0x1670a2c CrashSubmitSilent.<UploadPart>d__9$$.ctor
+0x16714b0 CrashSubmitSilent.<UploadPart>d__9$$System.IDisposable.Dispose
+0x16714dc CrashSubmitSilent.<UploadPart>d__9$$<>m__Finally1
+0x167159c CrashSubmitSilent.<UploadPart>d__9$$MoveNext
+0x1671cd8 CrashSubmitSilent.<UploadPart>d__9$$System.Collections.Generic.IEnumerator<System.Object>.get_Current
+0x1671ce0 CrashSubmitSilent.<UploadPart>d__9$$System.Collections.IEnumerator.Reset
+0x1671d40 CrashSubmitSilent.<UploadPart>d__9$$System.Collections.IEnumerator.get_Current
+0xf52bf0 ES2Header$$.ctor
+0x1343e04 ES2Reader$$ReadEncryptedList<ButtonInfo>
+0x1343f38 ES2Reader$$ReadEncryptedList<CupTeamsInfo>
+0x134406c ES2Reader$$ReadEncryptedList<byte>
+0x13441a0 ES2Reader$$ReadEncryptedList<DateTime>
+0x13442d4 ES2Reader$$ReadEncryptedList<short>
+0x1344408 ES2Reader$$ReadEncryptedList<int>
+0x134453c ES2Reader$$ReadEncryptedList<Int32Enum>
+0x1344670 ES2Reader$$ReadEncryptedList<object>
+0x13447a4 ES2Reader$$ReadEncryptedList<sbyte>
+0x13448d8 ES2Reader$$ReadList<ButtonInfo>
+0x13449a8 ES2Reader$$ReadList<ButtonInfo>
+0x1344ad8 ES2Reader$$ReadList<CupTeamsInfo>
+0x1344ba8 ES2Reader$$ReadList<CupTeamsInfo>
+0x1344cdc ES2Reader$$ReadList<byte>
+0x1344dac ES2Reader$$ReadList<byte>
+0x1344ed0 ES2Reader$$ReadList<DateTime>
+0x1344fa0 ES2Reader$$ReadList<DateTime>
+0x13450c4 ES2Reader$$ReadList<short>
+0x1345194 ES2Reader$$ReadList<short>
+0x13452b8 ES2Reader$$ReadList<int>
+0x1345388 ES2Reader$$ReadList<int>
+0x16b2454 ES2Reader$$ReadDictionary<CompStatsInfo, CompetitionStatsContainer>
+0x16b2454 ES2Reader$$ReadDictionary<CompStatsInfo, object>
+0x18da60c ES2Reader$$ReadDictionary<CompStatsInfo, object>
+0x18da778 ES2Reader$$ReadDictionary<byte, bool>
+0x18da86c ES2Reader$$ReadDictionary<byte, bool>
+0x18da9d8 ES2Reader$$ReadDictionary<byte, byte>
+0x18daacc ES2Reader$$ReadDictionary<byte, byte>
+0x18dac38 ES2Reader$$ReadDictionary<byte, object>
+0x18dac38 ES2Reader$$ReadDictionary<byte, string>
+0x18dad2c ES2Reader$$ReadDictionary<byte, object>
+0x18dae98 ES2Reader$$ReadDictionary<short, double>
+0x18daf8c ES2Reader$$ReadDictionary<short, double>
+0x18db0f4 ES2Reader$$ReadDictionary<short, short>
+0x18db1e8 ES2Reader$$ReadDictionary<short, short>
+0x18db354 ES2Reader$$ReadDictionary<short, CareerEntry>
+0x18db354 ES2Reader$$ReadDictionary<short, Club>
+0x18db354 ES2Reader$$ReadDictionary<short, ListInt>
+0x18db354 ES2Reader$$ReadDictionary<short, PlayerSquad>
+0x18db354 ES2Reader$$ReadDictionary<short, StatContainer>
+0x18db354 ES2Reader$$ReadDictionary<short, TrophyList>
+0x18db354 ES2Reader$$ReadDictionary<short, object>
+0x18db448 ES2Reader$$ReadDictionary<short, object>
+0x18db5b4 ES2Reader$$ReadDictionary<int, DateTime>
+0x18db6a8 ES2Reader$$ReadDictionary<int, DateTime>
+0x18db814 ES2Reader$$ReadDictionary<int, double>
+0x18db908 ES2Reader$$ReadDictionary<int, double>
+0x18dba70 ES2Reader$$ReadDictionary<int, short>
+0x18dbb64 ES2Reader$$ReadDictionary<int, short>
+0x18dbcd0 ES2Reader$$ReadDictionary<int, int>
+0x18dbdc4 ES2Reader$$ReadDictionary<int, int>
+0x18dbf30 ES2Reader$$ReadDictionary<int, ArrayInt>
+0x18dbf30 ES2Reader$$ReadDictionary<int, Association>
+0x18dbf30 ES2Reader$$ReadDictionary<int, AssociationSeasonLogList>
+0x18dbf30 ES2Reader$$ReadDictionary<int, AwardsContainer>
+0x18dbf30 ES2Reader$$ReadDictionary<int, CoachReport>
+0x18dbf30 ES2Reader$$ReadDictionary<int, ContinentalComp>
+0x18dbf30 ES2Reader$$ReadDictionary<int, CountryData>
+0x18dbf30 ES2Reader$$ReadDictionary<int, CupData>
+0x18dbf30 ES2Reader$$ReadDictionary<int, CustomFormation>
+0x18dbf30 ES2Reader$$ReadDictionary<int, LeagueData>
+0x18dbf30 ES2Reader$$ReadDictionary<int, LeagueFinances>
+0x18dbf30 ES2Reader$$ReadDictionary<int, ManagedAttributesList>
+0x18dbf30 ES2Reader$$ReadDictionary<int, ManagedRatingList>
+0x18dbf30 ES2Reader$$ReadDictionary<int, ManagerData>
+0x18dbf30 ES2Reader$$ReadDictionary<int, MatchBanHistoryArray>
+0x18dbf30 ES2Reader$$ReadDictionary<int, PlayerCareerStats>
